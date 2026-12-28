@@ -183,7 +183,7 @@
   "course": "csm",
   "key": "17-Quick-Reference-Recap-part-1",
   "title": "CSM Exam Prep #17 — Quick-Reference Recap",
-  "seconds": 547,
+  "seconds": 548,
   "published": "2026-10-25T14:12:34Z",
   "privacy": "public",
   "embeddable": true,
@@ -453,7 +453,7 @@
   "course": "pmp",
   "key": "08-Quality-Resources-Procurement-part-3",
   "title": "PMP Exam Prep #08 Part 3 — Procurement in Depth",
-  "seconds": 895,
+  "seconds": 896,
   "published": "2026-10-23T18:06:43Z",
   "privacy": "public",
   "embeddable": true,
@@ -825,7 +825,7 @@
   "course": "kcna",
   "key": "02-Kubernetes-Architecture-API-Objects-part-2",
   "title": "KCNA Exam Prep Module 2 Part 2 of 2: Kubernetes Distributions, Recap and Practice Questions",
-  "seconds": 615,
+  "seconds": 616,
   "published": "2026-11-01T09:29:55Z",
   "privacy": "public",
   "embeddable": true,
@@ -1702,7 +1702,7 @@
   "course": "kcna",
   "key": "11-Debugging-Applications-part-1",
   "title": "KCNA Exam Prep Module 11: Debugging Kubernetes Applications, Rollouts, OOMKilled and Probes",
-  "seconds": 696,
+  "seconds": 697,
   "published": "2026-11-01T09:35:36Z",
   "privacy": "public",
   "embeddable": true,
@@ -1942,7 +1942,7 @@
   "course": "kcna",
   "key": "15-Quick-Reference-Recap-part-1",
   "title": "KCNA Exam Prep Module 15: Quick Reference Recap and Key Terms for the Whole Course | Kubernetes Exam",
-  "seconds": 530,
+  "seconds": 531,
   "published": "2026-11-01T09:37:08Z",
   "privacy": "public",
   "embeddable": true,
@@ -12212,6 +12212,1522 @@
    ]
   ]
  },
+ "Uxj8QZDbkpg": {
+  "course": "tgp",
+  "key": "00-Exam-Orientation-and-How-to-Study-part-1",
+  "title": "TOGAF Practitioner Exam Prep Introduction: Exam Format, Scoring and Method | TOGAF",
+  "seconds": 521,
+  "published": "2026-12-28T15:38:33Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "The exam at a glance"
+   ],
+   [
+    71,
+    "The exam at a glance, continued"
+   ],
+   [
+    82,
+    "The exam at a glance, continued"
+   ],
+   [
+    121,
+    "The exam at a glance, continued"
+   ],
+   [
+    142,
+    "The exam at a glance, continued"
+   ],
+   [
+    176,
+    "How gradient scoring changes your strategy"
+   ],
+   [
+    197,
+    "How gradient scoring changes your strategy, continued"
+   ],
+   [
+    270,
+    "Using the open book without losing time"
+   ],
+   [
+    336,
+    "The five-step method for reading a scenario"
+   ],
+   [
+    378,
+    "The five-step method for reading a scenario, continued"
+   ],
+   [
+    404,
+    "The 18 modules and the 8 units"
+   ],
+   [
+    456,
+    "The 18 modules and the 8 units, continued"
+   ],
+   [
+    486,
+    "The 18 modules and the 8 units, continued"
+   ]
+  ]
+ },
+ "o3P2yGXCwNk": {
+  "course": "tgp",
+  "key": "00-Exam-Orientation-and-How-to-Study-part-2",
+  "title": "TOGAF Practitioner Exam Prep Introduction: Practice and Recall | TOGAF",
+  "seconds": 450,
+  "published": "2026-12-28T15:38:55Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    300,
+    "Recall check"
+   ],
+   [
+    400,
+    "Module recap"
+   ]
+  ]
+ },
+ "XPv6jB7ISBM": {
+  "course": "tgp",
+  "key": "01-The-Foundation-Knowledge-the-Scenarios-Assume-part-1",
+  "title": "TOGAF Practitioner Exam Prep Module 1 Part 1 of 2: Foundation Knowledge and the ADM | TOGAF",
+  "seconds": 481,
+  "published": "2026-12-28T15:39:15Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Enterprise, architecture and the four domains"
+   ],
+   [
+    76,
+    "Enterprise, architecture and the four domains, continued"
+   ],
+   [
+    89,
+    "Enterprise, architecture and the four domains, continued"
+   ],
+   [
+    122,
+    "Enterprise, architecture and the four domains, continued"
+   ],
+   [
+    171,
+    "The ADM phases in one table"
+   ],
+   [
+    187,
+    "The ADM phases in one table, continued"
+   ],
+   [
+    229,
+    "The ADM phases in one table, continued"
+   ],
+   [
+    264,
+    "The ADM phases in one table, continued"
+   ],
+   [
+    307,
+    "Iteration, scope, principles and the repository"
+   ],
+   [
+    360,
+    "Iteration, scope, principles and the repository, continued"
+   ],
+   [
+    403,
+    "The vocabulary of change"
+   ],
+   [
+    445,
+    "The vocabulary of change, continued"
+   ]
+  ]
+ },
+ "UFxtBiJxlJI": {
+  "course": "tgp",
+  "key": "01-The-Foundation-Knowledge-the-Scenarios-Assume-part-2",
+  "title": "TOGAF Practitioner Exam Prep Module 1 Part 2 of 2: Iteration, Vocabulary and Practice | TOGAF",
+  "seconds": 487,
+  "published": "2026-12-28T15:39:21Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    323,
+    "Recall check"
+   ],
+   [
+    426,
+    "Module recap"
+   ]
+  ]
+ },
+ "lhvmTw6fcHY": {
+  "course": "tgp",
+  "key": "02-The-Context-for-Enterprise-Architecture-Change-Capability-Governance-and-Compliance-part-1",
+  "title": "TOGAF Practitioner Exam Prep Module 2 Part 1 of 2: Capability, Governance, Compliance | TOGAF",
+  "seconds": 495,
+  "published": "2026-12-28T15:39:38Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Why architecture exists and what it looks like"
+   ],
+   [
+    102,
+    "Why architecture exists and what it looks like, continued"
+   ],
+   [
+    114,
+    "Why architecture exists and what it looks like, continued"
+   ],
+   [
+    139,
+    "Why architecture exists and what it looks like, continued"
+   ],
+   [
+    187,
+    "Architecture Capability, governance and the roles"
+   ],
+   [
+    230,
+    "Architecture Capability, governance and the roles, continued"
+   ],
+   [
+    287,
+    "Architecture Compliance, conformance and reviews"
+   ],
+   [
+    322,
+    "Architecture Compliance, conformance and reviews, continued"
+   ],
+   [
+    351,
+    "Architecture Compliance, conformance and reviews, continued"
+   ],
+   [
+    410,
+    "Alignment, Agile and the architecture states"
+   ],
+   [
+    448,
+    "Alignment, Agile and the architecture states, continued"
+   ]
+  ]
+ },
+ "XxQ_LujNcKQ": {
+  "course": "tgp",
+  "key": "02-The-Context-for-Enterprise-Architecture-Change-Capability-Governance-and-Compliance-part-2",
+  "title": "TOGAF Practitioner Exam Prep Module 2 Part 2 of 2: Alignment, Agile and Practice | TOGAF",
+  "seconds": 500,
+  "published": "2026-12-28T15:40:05Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    338,
+    "Recall check"
+   ],
+   [
+    438,
+    "Module recap"
+   ]
+  ]
+ },
+ "IfnspWhy9uw": {
+  "course": "tgp",
+  "key": "03-Security-Risk-Uncertainty-and-the-Digital-Enterprise-in-Context-part-1",
+  "title": "TOGAF Practitioner Exam Prep Module 3 Part 1 of 2: Security, Risk and the Digital Enterprise | TOGAF",
+  "seconds": 493,
+  "published": "2026-12-28T15:40:31Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Enterprise Security Architecture"
+   ],
+   [
+    88,
+    "Enterprise Security Architecture, continued"
+   ],
+   [
+    102,
+    "Enterprise Security Architecture, continued"
+   ],
+   [
+    138,
+    "Enterprise Security Architecture, continued"
+   ],
+   [
+    191,
+    "Security as a cross-cutting concern"
+   ],
+   [
+    239,
+    "Risk, uncertainty and the architect's role"
+   ],
+   [
+    278,
+    "Risk, uncertainty and the architect's role, continued"
+   ],
+   [
+    312,
+    "The digital enterprise and four contexts"
+   ],
+   [
+    330,
+    "The digital enterprise and four contexts, continued"
+   ],
+   [
+    386,
+    "Where risk and security appear in each ADM phase"
+   ],
+   [
+    440,
+    "Where risk and security appear in each ADM phase, continued"
+   ]
+  ]
+ },
+ "IEO4-hfBBlg": {
+  "course": "tgp",
+  "key": "03-Security-Risk-Uncertainty-and-the-Digital-Enterprise-in-Context-part-2",
+  "title": "TOGAF Practitioner Exam Prep Module 3 Part 2 of 2: Risk by Phase and Practice | TOGAF",
+  "seconds": 486,
+  "published": "2026-12-28T15:40:30Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    324,
+    "Recall check"
+   ],
+   [
+    430,
+    "Module recap"
+   ]
+  ]
+ },
+ "eKeCXLgeNTk": {
+  "course": "tgp",
+  "key": "04-Stakeholder-Management-part-1",
+  "title": "TOGAF Practitioner Exam Prep Module 4 Part 1 of 2: Stakeholders, Concerns and Views | TOGAF",
+  "seconds": 534,
+  "published": "2026-12-28T15:41:08Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Stakeholders, concerns, views and communication"
+   ],
+   [
+    80,
+    "Stakeholders, concerns, views and communication, continued"
+   ],
+   [
+    93,
+    "Stakeholders, concerns, views and communication, continued"
+   ],
+   [
+    141,
+    "Stakeholders, concerns, views and communication, continued"
+   ],
+   [
+    181,
+    "Identifying and analyzing stakeholders"
+   ],
+   [
+    227,
+    "Identifying and analyzing stakeholders, continued"
+   ],
+   [
+    256,
+    "Identifying and analyzing stakeholders, continued"
+   ],
+   [
+    287,
+    "Using architecture views"
+   ],
+   [
+    337,
+    "Managing engagement and requirements"
+   ],
+   [
+    380,
+    "Managing engagement and requirements, continued"
+   ],
+   [
+    405,
+    "Trade-off between conflicting concerns"
+   ],
+   [
+    439,
+    "Trade-off between conflicting concerns, continued"
+   ]
+  ]
+ },
+ "bRZXpUTVuhk": {
+  "course": "tgp",
+  "key": "04-Stakeholder-Management-part-2",
+  "title": "TOGAF Practitioner Exam Prep Module 4 Part 2 of 2: Engagement, Trade-offs and Practice | TOGAF",
+  "seconds": 453,
+  "published": "2026-12-28T15:41:22Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    284,
+    "Recall check"
+   ],
+   [
+    393,
+    "Module recap"
+   ]
+  ]
+ },
+ "-dm7l2VCPIg": {
+  "course": "tgp",
+  "key": "05-Phase-A-The-Starting-Point-part-1",
+  "title": "TOGAF Practitioner Exam Prep Module 5 Part 1 of 2: Phase A Purpose, Inputs and Steps | TOGAF",
+  "seconds": 552,
+  "published": "2026-12-28T15:41:46Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Purpose, information needed and iteration"
+   ],
+   [
+    87,
+    "Purpose, information needed and iteration, continued"
+   ],
+   [
+    103,
+    "Purpose, information needed and iteration, continued"
+   ],
+   [
+    138,
+    "Purpose, information needed and iteration, continued"
+   ],
+   [
+    170,
+    "Purpose, information needed and iteration, continued"
+   ],
+   [
+    217,
+    "Steps and outputs"
+   ],
+   [
+    269,
+    "Steps and outputs, continued"
+   ],
+   [
+    311,
+    "Steps and outputs, continued"
+   ],
+   [
+    347,
+    "How to apply Phase A"
+   ],
+   [
+    390,
+    "How to apply Phase A, continued"
+   ],
+   [
+    441,
+    "Security, risk and governance"
+   ],
+   [
+    498,
+    "Judging a scenario"
+   ]
+  ]
+ },
+ "1CNT4E6CVFA": {
+  "course": "tgp",
+  "key": "05-Phase-A-The-Starting-Point-part-2",
+  "title": "TOGAF Practitioner Exam Prep Module 5 Part 2 of 2: Applying Phase A and Practice | TOGAF",
+  "seconds": 500,
+  "published": "2026-12-28T15:41:58Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    344,
+    "Recall check"
+   ],
+   [
+    447,
+    "Module recap"
+   ]
+  ]
+ },
+ "SftBTzNCKZI": {
+  "course": "tgp",
+  "key": "06-Developing-the-Architecture-Steps-for-All-Phases-and-Phase-B-part-1",
+  "title": "TOGAF Practitioner Exam Prep Module 6 Part 1 of 2: Steps for All Phases and Phase B | TOGAF",
+  "seconds": 530,
+  "published": "2026-12-28T15:42:26Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "The steps that apply to all phases"
+   ],
+   [
+    83,
+    "The steps that apply to all phases, continued"
+   ],
+   [
+    99,
+    "The steps that apply to all phases, continued"
+   ],
+   [
+    127,
+    "The steps that apply to all phases, continued"
+   ],
+   [
+    172,
+    "The steps that apply to all phases, continued"
+   ],
+   [
+    204,
+    "The steps that apply to all phases, continued"
+   ],
+   [
+    240,
+    "Risk and security during development"
+   ],
+   [
+    274,
+    "Risk and security during development, continued"
+   ],
+   [
+    312,
+    "Business principles, goals and drivers"
+   ],
+   [
+    365,
+    "Phase B: Business Architecture"
+   ],
+   [
+    384,
+    "Phase B: Business Architecture, continued"
+   ],
+   [
+    421,
+    "Phase B: Business Architecture, continued"
+   ],
+   [
+    472,
+    "Judging a scenario"
+   ]
+  ]
+ },
+ "IGHuZ_74k9Y": {
+  "course": "tgp",
+  "key": "06-Developing-the-Architecture-Steps-for-All-Phases-and-Phase-B-part-2",
+  "title": "TOGAF Practitioner Exam Prep Module 6 Part 2 of 2: Phase B in Scenarios and Practice | TOGAF",
+  "seconds": 480,
+  "published": "2026-12-28T15:42:52Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    321,
+    "Recall check"
+   ],
+   [
+    429,
+    "Module recap"
+   ]
+  ]
+ },
+ "5Pwqamv-yFE": {
+  "course": "tgp",
+  "key": "07-Phase-C-Data-and-Application-Architectures-part-1",
+  "title": "TOGAF Practitioner Exam Prep Module 7 Part 1 of 2: Phase C Data and Applications | TOGAF",
+  "seconds": 538,
+  "published": "2026-12-28T15:43:08Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Purpose, inputs and order"
+   ],
+   [
+    79,
+    "Purpose, inputs and order, continued"
+   ],
+   [
+    94,
+    "Purpose, inputs and order, continued"
+   ],
+   [
+    146,
+    "Purpose, inputs and order, continued"
+   ],
+   [
+    172,
+    "Steps, artifacts and outputs"
+   ],
+   [
+    206,
+    "Steps, artifacts and outputs, continued"
+   ],
+   [
+    236,
+    "Steps, artifacts and outputs, continued"
+   ],
+   [
+    264,
+    "Steps, artifacts and outputs, continued"
+   ],
+   [
+    297,
+    "How to apply Phase C"
+   ],
+   [
+    335,
+    "How to apply Phase C, continued"
+   ],
+   [
+    383,
+    "How to apply Phase C, continued"
+   ],
+   [
+    434,
+    "Risk, security and governance"
+   ],
+   [
+    481,
+    "Judging a scenario"
+   ]
+  ]
+ },
+ "XVaq0W6fB9Y": {
+  "course": "tgp",
+  "key": "07-Phase-C-Data-and-Application-Architectures-part-2",
+  "title": "TOGAF Practitioner Exam Prep Module 7 Part 2 of 2: Applying Phase C and Practice | TOGAF",
+  "seconds": 487,
+  "published": "2026-12-28T15:43:20Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    326,
+    "Recall check"
+   ],
+   [
+    434,
+    "Module recap"
+   ]
+  ]
+ },
+ "ce5RNR2X93M": {
+  "course": "tgp",
+  "key": "08-Phase-D-and-the-Outputs-of-Phases-B-C-and-D-part-1",
+  "title": "TOGAF Practitioner Exam Prep Module 8 Part 1 of 2: Phase D Technology Architecture | TOGAF",
+  "seconds": 521,
+  "published": "2026-12-28T15:44:47Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Purpose and information needed"
+   ],
+   [
+    87,
+    "Purpose and information needed, continued"
+   ],
+   [
+    103,
+    "Purpose and information needed, continued"
+   ],
+   [
+    158,
+    "Steps, techniques and artifacts"
+   ],
+   [
+    188,
+    "Steps, techniques and artifacts, continued"
+   ],
+   [
+    228,
+    "Steps, techniques and artifacts, continued"
+   ],
+   [
+    253,
+    "How to apply Phase D"
+   ],
+   [
+    298,
+    "How to apply Phase D, continued"
+   ],
+   [
+    349,
+    "Outputs of Phases B, C and D"
+   ],
+   [
+    395,
+    "Outputs of Phases B, C and D, continued"
+   ],
+   [
+    434,
+    "Outputs of Phases B, C and D, continued"
+   ],
+   [
+    467,
+    "Judging a scenario"
+   ]
+  ]
+ },
+ "aV2zqTMfygA": {
+  "course": "tgp",
+  "key": "08-Phase-D-and-the-Outputs-of-Phases-B-C-and-D-part-2",
+  "title": "TOGAF Practitioner Exam Prep Module 8 Part 2 of 2: Outputs of Phases B, C and D, Practice | TOGAF",
+  "seconds": 480,
+  "published": "2026-12-28T15:44:04Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    328,
+    "Recall check"
+   ],
+   [
+    427,
+    "Module recap"
+   ]
+  ]
+ },
+ "OtTv8WH9zkQ": {
+  "course": "tgp",
+  "key": "09-Phase-E-Opportunities-and-Solutions-part-1",
+  "title": "TOGAF Practitioner Exam Prep Module 9 Part 1 of 2: Phase E Opportunities and Solutions | TOGAF",
+  "seconds": 554,
+  "published": "2026-12-28T15:44:18Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Purpose, objectives and place in the ADM"
+   ],
+   [
+    94,
+    "Purpose, objectives and place in the ADM, continued"
+   ],
+   [
+    109,
+    "Purpose, objectives and place in the ADM, continued"
+   ],
+   [
+    164,
+    "Inputs, steps and outputs"
+   ],
+   [
+    196,
+    "Inputs, steps and outputs, continued"
+   ],
+   [
+    251,
+    "Inputs, steps and outputs, continued"
+   ],
+   [
+    295,
+    "Inputs, steps and outputs, continued"
+   ],
+   [
+    333,
+    "How to apply Phase E well"
+   ],
+   [
+    361,
+    "How to apply Phase E well, continued"
+   ],
+   [
+    407,
+    "How to apply Phase E well, continued"
+   ],
+   [
+    453,
+    "How to apply Phase E well, continued"
+   ],
+   [
+    498,
+    "Risk, security and governance (Phases E, F and G)"
+   ],
+   [
+    534,
+    "Risk, security and governance (Phases E, F and G), continued"
+   ]
+  ]
+ },
+ "yAHx2U4SvnY": {
+  "course": "tgp",
+  "key": "09-Phase-E-Opportunities-and-Solutions-part-2",
+  "title": "TOGAF Practitioner Exam Prep Module 9 Part 2 of 2: Applying Phase E and Practice | TOGAF",
+  "seconds": 562,
+  "published": "2026-12-28T15:44:38Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    393,
+    "Recall check"
+   ],
+   [
+    499,
+    "Module recap"
+   ]
+  ]
+ },
+ "xes5iwhSswY": {
+  "course": "tgp",
+  "key": "10-Phase-F-Migration-Planning-part-1",
+  "title": "TOGAF Practitioner Exam Prep Module 10 Part 1 of 2: Phase F Migration Planning | TOGAF",
+  "seconds": 562,
+  "published": "2026-12-28T15:44:57Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Purpose, objectives and place in the ADM"
+   ],
+   [
+    90,
+    "Purpose, objectives and place in the ADM, continued"
+   ],
+   [
+    104,
+    "Purpose, objectives and place in the ADM, continued"
+   ],
+   [
+    144,
+    "Inputs, steps and outputs"
+   ],
+   [
+    165,
+    "Inputs, steps and outputs, continued"
+   ],
+   [
+    210,
+    "Inputs, steps and outputs, continued"
+   ],
+   [
+    240,
+    "Inputs, steps and outputs, continued"
+   ],
+   [
+    293,
+    "How to apply Phase F well"
+   ],
+   [
+    336,
+    "How to apply Phase F well, continued"
+   ],
+   [
+    369,
+    "How to apply Phase F well, continued"
+   ],
+   [
+    409,
+    "How to apply Phase F well, continued"
+   ],
+   [
+    452,
+    "Risk, security and governance"
+   ],
+   [
+    497,
+    "Judging a scenario"
+   ],
+   [
+    526,
+    "Judging a scenario, continued"
+   ]
+  ]
+ },
+ "I_p4-KRxDp0": {
+  "course": "tgp",
+  "key": "10-Phase-F-Migration-Planning-part-2",
+  "title": "TOGAF Practitioner Exam Prep Module 10 Part 2 of 2: Applying Phase F and Practice | TOGAF",
+  "seconds": 524,
+  "published": "2026-12-28T15:45:18Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    353,
+    "Recall check"
+   ],
+   [
+    461,
+    "Module recap"
+   ]
+  ]
+ },
+ "DRoX38ekZjI": {
+  "course": "tgp",
+  "key": "11-Phase-G-Implementation-Governance-part-1",
+  "title": "TOGAF Practitioner Exam Prep Module 11 Part 1 of 2: Phase G Implementation Governance | TOGAF",
+  "seconds": 558,
+  "published": "2026-12-28T15:45:44Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Purpose, objectives and place in the ADM"
+   ],
+   [
+    86,
+    "Purpose, objectives and place in the ADM, continued"
+   ],
+   [
+    99,
+    "Purpose, objectives and place in the ADM, continued"
+   ],
+   [
+    139,
+    "Inputs, steps and outputs"
+   ],
+   [
+    168,
+    "Inputs, steps and outputs, continued"
+   ],
+   [
+    231,
+    "Inputs, steps and outputs, continued"
+   ],
+   [
+    272,
+    "How to apply Phase G well"
+   ],
+   [
+    295,
+    "How to apply Phase G well, continued"
+   ],
+   [
+    338,
+    "How to apply Phase G well, continued"
+   ],
+   [
+    379,
+    "How to apply Phase G well, continued"
+   ],
+   [
+    419,
+    "How to apply Phase G well, continued"
+   ],
+   [
+    452,
+    "Risk, security and governance"
+   ],
+   [
+    496,
+    "Judging a scenario"
+   ]
+  ]
+ },
+ "nFnAq0JkIwQ": {
+  "course": "tgp",
+  "key": "11-Phase-G-Implementation-Governance-part-2",
+  "title": "TOGAF Practitioner Exam Prep Module 11 Part 2 of 2: Applying Phase G and Practice | TOGAF",
+  "seconds": 498,
+  "published": "2026-12-28T15:46:05Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    334,
+    "Recall check"
+   ],
+   [
+    440,
+    "Module recap"
+   ]
+  ]
+ },
+ "FXDDqhA6Vko": {
+  "course": "tgp",
+  "key": "12-Phase-H-Architecture-Change-Management-part-1",
+  "title": "TOGAF Practitioner Exam Prep Module 12 Part 1 of 2: Phase H Change Management | TOGAF",
+  "seconds": 554,
+  "published": "2026-12-28T15:46:25Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Purpose, objectives and place in the ADM"
+   ],
+   [
+    90,
+    "Purpose, objectives and place in the ADM, continued"
+   ],
+   [
+    105,
+    "Purpose, objectives and place in the ADM, continued"
+   ],
+   [
+    133,
+    "Inputs, steps and outputs"
+   ],
+   [
+    188,
+    "Inputs, steps and outputs, continued"
+   ],
+   [
+    238,
+    "Inputs, steps and outputs, continued"
+   ],
+   [
+    262,
+    "Inputs, steps and outputs, continued"
+   ],
+   [
+    293,
+    "How to apply Phase H well"
+   ],
+   [
+    326,
+    "How to apply Phase H well, continued"
+   ],
+   [
+    364,
+    "How to apply Phase H well, continued"
+   ],
+   [
+    402,
+    "How to apply Phase H well, continued"
+   ],
+   [
+    442,
+    "How to apply Phase H well, continued"
+   ],
+   [
+    461,
+    "Risk, security and governance"
+   ],
+   [
+    494,
+    "Judging a scenario"
+   ]
+  ]
+ },
+ "4iPqsL6WkeI": {
+  "course": "tgp",
+  "key": "12-Phase-H-Architecture-Change-Management-part-2",
+  "title": "TOGAF Practitioner Exam Prep Module 12 Part 2 of 2: Applying Phase H and Practice | TOGAF",
+  "seconds": 511,
+  "published": "2026-12-28T15:46:47Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    352,
+    "Recall check"
+   ],
+   [
+    454,
+    "Module recap"
+   ]
+  ]
+ },
+ "peL1Ciw4tqk": {
+  "course": "tgp",
+  "key": "13-Requirements-Management-part-1",
+  "title": "TOGAF Practitioner Exam Prep Module 13 Part 1 of 2: Requirements Management Steps | TOGAF",
+  "seconds": 561,
+  "published": "2026-12-28T15:47:07Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Purpose, objectives and place in the ADM"
+   ],
+   [
+    85,
+    "Purpose, objectives and place in the ADM, continued"
+   ],
+   [
+    98,
+    "Purpose, objectives and place in the ADM, continued"
+   ],
+   [
+    145,
+    "Inputs, steps and outputs"
+   ],
+   [
+    196,
+    "Inputs, steps and outputs, continued"
+   ],
+   [
+    232,
+    "Inputs, steps and outputs, continued"
+   ],
+   [
+    254,
+    "Inputs, steps and outputs, continued"
+   ],
+   [
+    297,
+    "How to apply Requirements Management well"
+   ],
+   [
+    332,
+    "How to apply Requirements Management well, continued"
+   ],
+   [
+    382,
+    "How to apply Requirements Management well, continued"
+   ],
+   [
+    420,
+    "How to apply Requirements Management well, continued"
+   ],
+   [
+    453,
+    "Risk, security and governance"
+   ],
+   [
+    500,
+    "Judging a scenario"
+   ]
+  ]
+ },
+ "SvrvgW0bdsM": {
+  "course": "tgp",
+  "key": "13-Requirements-Management-part-2",
+  "title": "TOGAF Practitioner Exam Prep Module 13 Part 2 of 2: Applying Requirements Management | TOGAF",
+  "seconds": 517,
+  "published": "2026-12-28T15:47:23Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    341,
+    "Recall check"
+   ],
+   [
+    455,
+    "Module recap"
+   ]
+  ]
+ },
+ "-_VXkY4ZSNU": {
+  "course": "tgp",
+  "key": "14-Supporting-the-ADM-Work-Part-1-Library-Scenarios-Gap-Analysis-Risk-part-1",
+  "title": "TOGAF Practitioner Exam Prep Module 14 Part 1 of 2: Library, Scenarios and Gap Analysis | TOGAF",
+  "seconds": 540,
+  "published": "2026-12-28T15:47:44Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "The TOGAF Library and the business scenario technique"
+   ],
+   [
+    81,
+    "The TOGAF Library and the business scenario technique, continued"
+   ],
+   [
+    92,
+    "The TOGAF Library and the business scenario technique, continued"
+   ],
+   [
+    128,
+    "The TOGAF Library and the business scenario technique, continued"
+   ],
+   [
+    157,
+    "The TOGAF Library and the business scenario technique, continued"
+   ],
+   [
+    204,
+    "Gap analysis and migration planning"
+   ],
+   [
+    229,
+    "Gap analysis and migration planning, continued"
+   ],
+   [
+    276,
+    "Gap analysis and migration planning, continued"
+   ],
+   [
+    320,
+    "Gap analysis and migration planning, continued"
+   ],
+   [
+    345,
+    "Compliance assessment and risk assessment"
+   ],
+   [
+    384,
+    "Compliance assessment and risk assessment, continued"
+   ],
+   [
+    407,
+    "Compliance assessment and risk assessment, continued"
+   ],
+   [
+    440,
+    "Iteration in architecture practice"
+   ],
+   [
+    468,
+    "Iteration in architecture practice, continued"
+   ],
+   [
+    501,
+    "Judging a scenario"
+   ]
+  ]
+ },
+ "7hokLpO9_RM": {
+  "course": "tgp",
+  "key": "14-Supporting-the-ADM-Work-Part-1-Library-Scenarios-Gap-Analysis-Risk-part-2",
+  "title": "TOGAF Practitioner Exam Prep Module 14 Part 2 of 2: Risk, Compliance, Iteration, Practice | TOGAF",
+  "seconds": 504,
+  "published": "2026-12-28T15:47:53Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    334,
+    "Recall check"
+   ],
+   [
+    446,
+    "Module recap"
+   ]
+  ]
+ },
+ "RSedCJMvQ5I": {
+  "course": "tgp",
+  "key": "15-Supporting-the-ADM-Work-Part-2-Repository-Levels-Building-Blocks-part-1",
+  "title": "TOGAF Practitioner Exam Prep Module 15 Part 1 of 2: Repository, Levels and Building Blocks | TOGAF",
+  "seconds": 566,
+  "published": "2026-12-28T15:48:25Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "The Architecture Repository and what a well-run one looks like"
+   ],
+   [
+    101,
+    "The Architecture Repository and what a well-run one looks like, continued"
+   ],
+   [
+    119,
+    "The Architecture Repository and what a well-run one looks like, continued"
+   ],
+   [
+    182,
+    "The Architecture Repository and what a well-run one looks like, continued"
+   ],
+   [
+    232,
+    "Levels, building blocks and level of detail"
+   ],
+   [
+    300,
+    "Levels, building blocks and level of detail, continued"
+   ],
+   [
+    342,
+    "Business Architecture techniques"
+   ],
+   [
+    382,
+    "Business Architecture techniques, continued"
+   ],
+   [
+    427,
+    "The enterprise metamodel, the Content Framework and the taxonomy"
+   ],
+   [
+    460,
+    "The enterprise metamodel, the Content Framework and the taxonomy, continued"
+   ],
+   [
+    497,
+    "The enterprise metamodel, the Content Framework and the taxonomy, continued"
+   ],
+   [
+    530,
+    "Judging a scenario"
+   ]
+  ]
+ },
+ "F9xKs8yOF3w": {
+  "course": "tgp",
+  "key": "15-Supporting-the-ADM-Work-Part-2-Repository-Levels-Building-Blocks-part-2",
+  "title": "TOGAF Practitioner Exam Prep Module 15 Part 2 of 2: Business Techniques, Metamodel, Practice | TOGAF",
+  "seconds": 517,
+  "published": "2026-12-28T15:48:36Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    350,
+    "Recall check"
+   ],
+   [
+    455,
+    "Module recap"
+   ]
+  ]
+ },
+ "LscAxMMrYKc": {
+  "course": "tgp",
+  "key": "16-Exam-Technique-Reading-Scenarios-Gradient-Scoring-and-the-Open-Book-part-1",
+  "title": "TOGAF Practitioner Exam Prep Module 16 Part 1 of 2: Scoring and Reading Scenarios | TOGAF",
+  "seconds": 484,
+  "published": "2026-12-28T15:48:57Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "How the exam scores you and how to read a scenario"
+   ],
+   [
+    79,
+    "How the exam scores you and how to read a scenario, continued"
+   ],
+   [
+    92,
+    "How the exam scores you and how to read a scenario, continued"
+   ],
+   [
+    131,
+    "How the exam scores you and how to read a scenario, continued"
+   ],
+   [
+    164,
+    "Ranking four options"
+   ],
+   [
+    181,
+    "Ranking four options, continued"
+   ],
+   [
+    217,
+    "Ranking four options, continued"
+   ],
+   [
+    254,
+    "Time and the open book"
+   ],
+   [
+    289,
+    "Time and the open book, continued"
+   ],
+   [
+    328,
+    "Time and the open book, continued"
+   ],
+   [
+    369,
+    "Time and the open book, continued"
+   ],
+   [
+    391,
+    "Traps and tailoring"
+   ],
+   [
+    431,
+    "Traps and tailoring, continued"
+   ],
+   [
+    448,
+    "Traps and tailoring, continued"
+   ]
+  ]
+ },
+ "iq2TMAYI5PU": {
+  "course": "tgp",
+  "key": "16-Exam-Technique-Reading-Scenarios-Gradient-Scoring-and-the-Open-Book-part-2",
+  "title": "TOGAF Practitioner Exam Prep Module 16 Part 2 of 2: Time, Open Book, Traps and Practice | TOGAF",
+  "seconds": 465,
+  "published": "2026-12-28T15:49:05Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    318,
+    "Recall check"
+   ],
+   [
+    414,
+    "Module recap"
+   ]
+  ]
+ },
+ "m90-VIQhBEM": {
+  "course": "tgp",
+  "key": "17-Full-Practice-Exam-Eight-Scenarios-part-1",
+  "title": "TOGAF Practitioner Exam Prep Module 17 Part 1 of 2: How to Sit the Mock Exam | TOGAF",
+  "seconds": 619,
+  "published": "2026-12-28T15:49:27Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "How to sit this mock exam"
+   ],
+   [
+    80,
+    "How to sit this mock exam, continued"
+   ],
+   [
+    125,
+    "How to sit this mock exam, continued"
+   ],
+   [
+    181,
+    "Scoring and what your score means"
+   ],
+   [
+    199,
+    "Scoring and what your score means, continued"
+   ],
+   [
+    231,
+    "Scoring and what your score means, continued"
+   ],
+   [
+    255,
+    "Scoring and what your score means, continued"
+   ],
+   [
+    278,
+    "Unit-by-unit review map"
+   ],
+   [
+    321,
+    "Unit-by-unit review map, continued"
+   ]
+  ]
+ },
+ "7Pn4mfaS4Lc": {
+  "course": "tgp",
+  "key": "17-Full-Practice-Exam-Eight-Scenarios-part-2",
+  "title": "TOGAF Practitioner Exam Prep Module 17 Part 2 of 2: Scenarios 4 to 8, Recall and Recap | TOGAF",
+  "seconds": 602,
+  "published": "2026-12-28T15:49:45Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    437,
+    "Recall check"
+   ],
+   [
+    542,
+    "Module recap"
+   ]
+  ]
+ },
  "kJqqW_LqEfo": {
   "course": "pl300",
   "key": "00-Exam-Orientation-and-How-to-Study-part-1",
@@ -22475,7 +23991,7 @@
   "course": "saa",
   "key": "09-High-Performing-Network-Architectures-part-2",
   "title": "AWS SAA-C03 Exam Prep Module 9 Part 2 of 2: Peering, Transit Gateway, PrivateLink, Load Balancing",
-  "seconds": 425,
+  "seconds": 426,
   "published": "2026-11-06T04:54:07Z",
   "privacy": "public",
   "embeddable": true,
@@ -24945,7 +26461,7 @@
   "course": "dea",
   "key": "14-Authentication-Mechanisms-part-2",
   "title": "AWS DEA-C01 Exam Prep Module 14 Part 2 of 2: Roles, Endpoints, Services and Practice | AWS DEA",
-  "seconds": 542,
+  "seconds": 543,
   "published": "2026-11-07T11:33:30Z",
   "privacy": "public",
   "embeddable": true,
@@ -35687,7 +37203,7 @@
   "course": "az900",
   "key": "09-Identity-and-Access-part-1",
   "title": "AZ-900 Exam Prep Module 9: Microsoft Entra ID, MFA, Conditional Access and RBAC | Azure Fundamentals",
-  "seconds": 860,
+  "seconds": 861,
   "published": "2026-11-12T08:10:56Z",
   "privacy": "public",
   "embeddable": true,
@@ -38752,7 +40268,7 @@
   "course": "aigov",
   "key": "01-AI-Foundations-for-Governance",
   "title": "AI Governance Masterclass #01 — AI Foundations for Governance",
-  "seconds": 468,
+  "seconds": 469,
   "published": "2026-06-26T20:06:30Z",
   "privacy": "public",
   "embeddable": true,

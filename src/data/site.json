@@ -53,7 +53,8 @@
    "full": "The Open Group",
    "mono": "TOG",
    "certs": [
-    "togaf"
+    "togaf",
+    "tgp"
    ]
   },
   {
@@ -545,7 +546,7 @@
        "part": 1,
        "id": "Ci2A6hrnKz4",
        "title": "The whole course on a few pages",
-       "seconds": 547,
+       "seconds": 548,
        "chapters": [],
        "published": "2026-10-25T14:12:34Z",
        "thumb": "img/modules/csm/17-1.jpg"
@@ -553,7 +554,7 @@
      ],
      "deck": "downloads/csm/17-quick-reference-recap.pptx",
      "deck_kb": 1765,
-     "seconds": 547,
+     "seconds": 548,
      "words": 1237
     },
     {
@@ -595,7 +596,7 @@
     "url": "https://www.scrumalliance.org/get-certified/scrum-master-track/certified-scrummaster"
    },
    "videos": 21,
-   "seconds": 13679,
+   "seconds": 13680,
    "notes": [
     {
      "num": "01",
@@ -1450,7 +1451,7 @@
        "part": 3,
        "id": "dXeHMqz5hSI",
        "title": "Procurement in depth",
-       "seconds": 895,
+       "seconds": 896,
        "chapters": [],
        "published": "2026-10-23T18:06:43Z",
        "thumb": "img/modules/pmp/08-3.jpg"
@@ -1458,7 +1459,7 @@
      ],
      "deck": "downloads/pmp/08-quality-resources-and-procurement.pptx",
      "deck_kb": 2060,
-     "seconds": 2603,
+     "seconds": 2604,
      "words": 5568
     },
     {
@@ -1671,7 +1672,7 @@
    ],
    "facts": null,
    "videos": 40,
-   "seconds": 32483,
+   "seconds": 32484,
    "notes": [
     {
      "num": "01",
@@ -3018,7 +3019,7 @@
        "part": 2,
        "id": "aiARYM39i90",
        "title": "Distributions, recap and practice",
-       "seconds": 615,
+       "seconds": 616,
        "chapters": [
         [
          0,
@@ -3079,7 +3080,7 @@
      ],
      "deck": "downloads/kcna/02-kubernetes-architecture-api-and-objects.pptx",
      "deck_kb": 624,
-     "seconds": 1209,
+     "seconds": 1210,
      "words": 2706
     },
     {
@@ -3988,7 +3989,7 @@
        "part": 1,
        "id": "QqDsH0vqUPo",
        "title": "Stuck rollouts, application debugging and practice",
-       "seconds": 696,
+       "seconds": 697,
        "chapters": [
         [
          0,
@@ -4057,7 +4058,7 @@
      ],
      "deck": "downloads/kcna/11-debugging-applications-and-rollouts.pptx",
      "deck_kb": 363,
-     "seconds": 696,
+     "seconds": 697,
      "words": 1507
     },
     {
@@ -4272,7 +4273,7 @@
        "part": 1,
        "id": "Lkbld_qHMGA",
        "title": "The whole course on a few pages",
-       "seconds": 530,
+       "seconds": 531,
        "chapters": [
         [
          0,
@@ -4321,7 +4322,7 @@
      ],
      "deck": "downloads/kcna/15-quick-reference-recap.pptx",
      "deck_kb": 430,
-     "seconds": 530,
+     "seconds": 531,
      "words": 1331
     },
     {
@@ -4391,7 +4392,7 @@
     "url": "https://training.linuxfoundation.org/certification/kubernetes-cloud-native-associate/"
    },
    "videos": 25,
-   "seconds": 13257,
+   "seconds": 13260,
    "notes": [
     {
      "num": "00",
@@ -26276,7 +26277,7 @@
        "part": 2,
        "id": "e51KGLHgHTE",
        "title": "Connecting networks, load balancing and practice",
-       "seconds": 425,
+       "seconds": 426,
        "chapters": [
         [
          0,
@@ -26321,7 +26322,7 @@
      ],
      "deck": "downloads/saa/09-high-performing-network-architectures.pptx",
      "deck_kb": 237,
-     "seconds": 854,
+     "seconds": 855,
      "words": 2014
     },
     {
@@ -27047,7 +27048,7 @@
     "url": "https://aws.amazon.com/certification/"
    },
    "videos": 34,
-   "seconds": 17222,
+   "seconds": 17223,
    "notes": [
     {
      "num": "00",
@@ -29524,7 +29525,7 @@
        "part": 2,
        "id": "dLstDvVI388",
        "title": "Applying IAM Policies to Roles, Endpoints and Services, recap and practice",
-       "seconds": 542,
+       "seconds": 543,
        "chapters": [
         [
          0,
@@ -29581,7 +29582,7 @@
      ],
      "deck": "downloads/dea/14-authentication-mechanisms.pptx",
      "deck_kb": 363,
-     "seconds": 1050,
+     "seconds": 1051,
      "words": 2387
     },
     {
@@ -30253,7 +30254,7 @@
     "url": "https://aws.amazon.com/certification/"
    },
    "videos": 39,
-   "seconds": 22241,
+   "seconds": 22242,
    "notes": [
     {
      "num": "00",
@@ -41886,7 +41887,7 @@
        "part": 1,
        "id": "ApAM5UlPLGE",
        "title": "Authentication and authorization and Directory services, recall and recap",
-       "seconds": 860,
+       "seconds": 861,
        "chapters": [
         [
          0,
@@ -41951,7 +41952,7 @@
      ],
      "deck": "downloads/az900/09-identity-and-access.pptx",
      "deck_kb": 169,
-     "seconds": 860,
+     "seconds": 861,
      "words": 1614
     },
     {
@@ -42357,7 +42358,7 @@
     "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/"
    },
    "videos": 18,
-   "seconds": 12154,
+   "seconds": 12155,
    "notes": [
     {
      "num": "00",
@@ -48977,6 +48978,2289 @@
       "recall": 6,
       "src_sections": 7,
       "sections": 7
+     },
+     "modules": [
+      "17"
+     ],
+     "domain": "",
+     "ref": "Module 17",
+     "tn": "Module 17",
+     "of": 18,
+     "module": "17"
+    }
+   ],
+   "glossary": 0
+  },
+  {
+   "kind": "certification",
+   "topic": null,
+   "slug": "tgp",
+   "institute": "the-open-group",
+   "short": "TOGAF Practitioner",
+   "name": "TOGAF Enterprise Architecture Practitioner",
+   "title": "TOGAF 10 Practitioner Exam Prep Masterclass",
+   "accent": "c-tgp",
+   "desc": "Applying the TOGAF Standard to a business scenario: the ADM phases, stakeholders, governance, risk and security, requirements and the supporting techniques, with scenario questions in which you rank four answers from best to worst.",
+   "audience": "Architects and analysts who know the TOGAF fundamentals (or hold the Foundation level) and are preparing for the open-book TOGAF Enterprise Architecture Part 2 (Practitioner) exam.",
+   "sources": "The official TOGAF Enterprise Architecture Part 2 syllabus (The Open Group, version 4.0) and the TOGAF Standard, 10th Edition; the Standard is the only material allowed in the exam and is not reproduced.",
+   "playlist": "PLM6rGPmnrsSY",
+   "cover": "img/covers/tgp.jpg",
+   "modules": [
+    {
+     "num": "00",
+     "slug": "00-exam-orientation-and-how-to-study",
+     "title": "Exam Orientation and How to Study",
+     "desc": "The exam at a glance",
+     "parts": [
+      {
+       "part": 1,
+       "id": "Uxj8QZDbkpg",
+       "title": "The exam at a glance",
+       "seconds": 521,
+       "chapters": [
+        [
+         0,
+         "The exam at a glance"
+        ],
+        [
+         71,
+         "The exam at a glance, continued"
+        ],
+        [
+         82,
+         "The exam at a glance, continued"
+        ],
+        [
+         121,
+         "The exam at a glance, continued"
+        ],
+        [
+         142,
+         "The exam at a glance, continued"
+        ],
+        [
+         176,
+         "How gradient scoring changes your strategy"
+        ],
+        [
+         197,
+         "How gradient scoring changes your strategy, continued"
+        ],
+        [
+         270,
+         "Using the open book without losing time"
+        ],
+        [
+         336,
+         "The five-step method for reading a scenario"
+        ],
+        [
+         378,
+         "The five-step method for reading a scenario, continued"
+        ],
+        [
+         404,
+         "The 18 modules and the 8 units"
+        ],
+        [
+         456,
+         "The 18 modules and the 8 units, continued"
+        ],
+        [
+         486,
+         "The 18 modules and the 8 units, continued"
+        ]
+       ],
+       "published": "2026-12-28T15:38:33Z",
+       "thumb": "img/modules/tgp/00-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "o3P2yGXCwNk",
+       "title": "Practice Question 1, recall and recap",
+       "seconds": 450,
+       "chapters": [
+        [
+         0,
+         "Practice questions"
+        ],
+        [
+         300,
+         "Recall check"
+        ],
+        [
+         400,
+         "Module recap"
+        ]
+       ],
+       "published": "2026-12-28T15:38:55Z",
+       "thumb": "img/modules/tgp/00-2.jpg"
+      }
+     ],
+     "deck": "downloads/tgp/00-exam-orientation-and-how-to-study.pptx",
+     "deck_kb": 231,
+     "seconds": 971,
+     "words": 1972
+    },
+    {
+     "num": "01",
+     "slug": "01-the-foundation-knowledge-the-scenarios-assume",
+     "title": "The Foundation Knowledge the Scenarios Assume",
+     "desc": "Enterprise, architecture and the four domains",
+     "parts": [
+      {
+       "part": 1,
+       "id": "XPv6jB7ISBM",
+       "title": "Enterprise, architecture and the four domains",
+       "seconds": 481,
+       "chapters": [
+        [
+         0,
+         "Enterprise, architecture and the four domains"
+        ],
+        [
+         76,
+         "Enterprise, architecture and the four domains, continued"
+        ],
+        [
+         89,
+         "Enterprise, architecture and the four domains, continued"
+        ],
+        [
+         122,
+         "Enterprise, architecture and the four domains, continued"
+        ],
+        [
+         171,
+         "The ADM phases in one table"
+        ],
+        [
+         187,
+         "The ADM phases in one table, continued"
+        ],
+        [
+         229,
+         "The ADM phases in one table, continued"
+        ],
+        [
+         264,
+         "The ADM phases in one table, continued"
+        ],
+        [
+         307,
+         "Iteration, scope, principles and the repository"
+        ],
+        [
+         360,
+         "Iteration, scope, principles and the repository, continued"
+        ],
+        [
+         403,
+         "The vocabulary of change"
+        ],
+        [
+         445,
+         "The vocabulary of change, continued"
+        ]
+       ],
+       "published": "2026-12-28T15:39:15Z",
+       "thumb": "img/modules/tgp/01-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "UFxtBiJxlJI",
+       "title": "Practice Question 1, recall and recap",
+       "seconds": 487,
+       "chapters": [
+        [
+         0,
+         "Practice questions"
+        ],
+        [
+         323,
+         "Recall check"
+        ],
+        [
+         426,
+         "Module recap"
+        ]
+       ],
+       "published": "2026-12-28T15:39:21Z",
+       "thumb": "img/modules/tgp/01-2.jpg"
+      }
+     ],
+     "deck": "downloads/tgp/01-the-foundation-knowledge-the-scenarios-assume.pptx",
+     "deck_kb": 176,
+     "seconds": 968,
+     "words": 1908
+    },
+    {
+     "num": "02",
+     "slug": "02-the-context-for-enterprise-architecture-change-capability-governance-and-compliance",
+     "title": "The Context for Enterprise Architecture: Change, Capability, Governance and Compliance",
+     "desc": "Why architecture exists and what it looks like",
+     "parts": [
+      {
+       "part": 1,
+       "id": "lhvmTw6fcHY",
+       "title": "Why architecture exists and what it looks like",
+       "seconds": 495,
+       "chapters": [
+        [
+         0,
+         "Why architecture exists and what it looks like"
+        ],
+        [
+         102,
+         "Why architecture exists and what it looks like, continued"
+        ],
+        [
+         114,
+         "Why architecture exists and what it looks like, continued"
+        ],
+        [
+         139,
+         "Why architecture exists and what it looks like, continued"
+        ],
+        [
+         187,
+         "Architecture Capability, governance and the roles"
+        ],
+        [
+         230,
+         "Architecture Capability, governance and the roles, continued"
+        ],
+        [
+         287,
+         "Architecture Compliance, conformance and reviews"
+        ],
+        [
+         322,
+         "Architecture Compliance, conformance and reviews, continued"
+        ],
+        [
+         351,
+         "Architecture Compliance, conformance and reviews, continued"
+        ],
+        [
+         410,
+         "Alignment, Agile and the architecture states"
+        ],
+        [
+         448,
+         "Alignment, Agile and the architecture states, continued"
+        ]
+       ],
+       "published": "2026-12-28T15:39:38Z",
+       "thumb": "img/modules/tgp/02-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "XxQ_LujNcKQ",
+       "title": "Practice Question 1, recall and recap",
+       "seconds": 500,
+       "chapters": [
+        [
+         0,
+         "Practice questions"
+        ],
+        [
+         338,
+         "Recall check"
+        ],
+        [
+         438,
+         "Module recap"
+        ]
+       ],
+       "published": "2026-12-28T15:40:05Z",
+       "thumb": "img/modules/tgp/02-2.jpg"
+      }
+     ],
+     "deck": "downloads/tgp/02-the-context-for-enterprise-architecture-change-capability-governance-and-compliance.pptx",
+     "deck_kb": 154,
+     "seconds": 995,
+     "words": 2000
+    },
+    {
+     "num": "03",
+     "slug": "03-security-risk-uncertainty-and-the-digital-enterprise-in-context",
+     "title": "Security, Risk, Uncertainty and the Digital Enterprise in Context",
+     "desc": "Enterprise Security Architecture",
+     "parts": [
+      {
+       "part": 1,
+       "id": "IfnspWhy9uw",
+       "title": "Enterprise Security Architecture",
+       "seconds": 493,
+       "chapters": [
+        [
+         0,
+         "Enterprise Security Architecture"
+        ],
+        [
+         88,
+         "Enterprise Security Architecture, continued"
+        ],
+        [
+         102,
+         "Enterprise Security Architecture, continued"
+        ],
+        [
+         138,
+         "Enterprise Security Architecture, continued"
+        ],
+        [
+         191,
+         "Security as a cross-cutting concern"
+        ],
+        [
+         239,
+         "Risk, uncertainty and the architect's role"
+        ],
+        [
+         278,
+         "Risk, uncertainty and the architect's role, continued"
+        ],
+        [
+         312,
+         "The digital enterprise and four contexts"
+        ],
+        [
+         330,
+         "The digital enterprise and four contexts, continued"
+        ],
+        [
+         386,
+         "Where risk and security appear in each ADM phase"
+        ],
+        [
+         440,
+         "Where risk and security appear in each ADM phase, continued"
+        ]
+       ],
+       "published": "2026-12-28T15:40:31Z",
+       "thumb": "img/modules/tgp/03-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "IEO4-hfBBlg",
+       "title": "Practice Question 1, recall and recap",
+       "seconds": 486,
+       "chapters": [
+        [
+         0,
+         "Practice questions"
+        ],
+        [
+         324,
+         "Recall check"
+        ],
+        [
+         430,
+         "Module recap"
+        ]
+       ],
+       "published": "2026-12-28T15:40:30Z",
+       "thumb": "img/modules/tgp/03-2.jpg"
+      }
+     ],
+     "deck": "downloads/tgp/03-security-risk-uncertainty-and-the-digital-enterprise-in-context.pptx",
+     "deck_kb": 165,
+     "seconds": 979,
+     "words": 2015
+    },
+    {
+     "num": "04",
+     "slug": "04-stakeholder-management",
+     "title": "Stakeholder Management",
+     "desc": "Stakeholders, concerns, views and communication",
+     "parts": [
+      {
+       "part": 1,
+       "id": "eKeCXLgeNTk",
+       "title": "Stakeholders, concerns, views and communication",
+       "seconds": 534,
+       "chapters": [
+        [
+         0,
+         "Stakeholders, concerns, views and communication"
+        ],
+        [
+         80,
+         "Stakeholders, concerns, views and communication, continued"
+        ],
+        [
+         93,
+         "Stakeholders, concerns, views and communication, continued"
+        ],
+        [
+         141,
+         "Stakeholders, concerns, views and communication, continued"
+        ],
+        [
+         181,
+         "Identifying and analyzing stakeholders"
+        ],
+        [
+         227,
+         "Identifying and analyzing stakeholders, continued"
+        ],
+        [
+         256,
+         "Identifying and analyzing stakeholders, continued"
+        ],
+        [
+         287,
+         "Using architecture views"
+        ],
+        [
+         337,
+         "Managing engagement and requirements"
+        ],
+        [
+         380,
+         "Managing engagement and requirements, continued"
+        ],
+        [
+         405,
+         "Trade-off between conflicting concerns"
+        ],
+        [
+         439,
+         "Trade-off between conflicting concerns, continued"
+        ]
+       ],
+       "published": "2026-12-28T15:41:08Z",
+       "thumb": "img/modules/tgp/04-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "bRZXpUTVuhk",
+       "title": "Practice Question 2, recall and recap",
+       "seconds": 453,
+       "chapters": [
+        [
+         0,
+         "Practice questions"
+        ],
+        [
+         284,
+         "Recall check"
+        ],
+        [
+         393,
+         "Module recap"
+        ]
+       ],
+       "published": "2026-12-28T15:41:22Z",
+       "thumb": "img/modules/tgp/04-2.jpg"
+      }
+     ],
+     "deck": "downloads/tgp/04-stakeholder-management.pptx",
+     "deck_kb": 163,
+     "seconds": 987,
+     "words": 2014
+    },
+    {
+     "num": "05",
+     "slug": "05-phase-a-the-starting-point",
+     "title": "Phase A: The Starting Point",
+     "desc": "Purpose, information needed and iteration",
+     "parts": [
+      {
+       "part": 1,
+       "id": "-dm7l2VCPIg",
+       "title": "Purpose, information needed and iteration",
+       "seconds": 552,
+       "chapters": [
+        [
+         0,
+         "Purpose, information needed and iteration"
+        ],
+        [
+         87,
+         "Purpose, information needed and iteration, continued"
+        ],
+        [
+         103,
+         "Purpose, information needed and iteration, continued"
+        ],
+        [
+         138,
+         "Purpose, information needed and iteration, continued"
+        ],
+        [
+         170,
+         "Purpose, information needed and iteration, continued"
+        ],
+        [
+         217,
+         "Steps and outputs"
+        ],
+        [
+         269,
+         "Steps and outputs, continued"
+        ],
+        [
+         311,
+         "Steps and outputs, continued"
+        ],
+        [
+         347,
+         "How to apply Phase A"
+        ],
+        [
+         390,
+         "How to apply Phase A, continued"
+        ],
+        [
+         441,
+         "Security, risk and governance"
+        ],
+        [
+         498,
+         "Judging a scenario"
+        ]
+       ],
+       "published": "2026-12-28T15:41:46Z",
+       "thumb": "img/modules/tgp/05-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "1CNT4E6CVFA",
+       "title": "Practice Question 1, recall and recap",
+       "seconds": 500,
+       "chapters": [
+        [
+         0,
+         "Practice questions"
+        ],
+        [
+         344,
+         "Recall check"
+        ],
+        [
+         447,
+         "Module recap"
+        ]
+       ],
+       "published": "2026-12-28T15:41:58Z",
+       "thumb": "img/modules/tgp/05-2.jpg"
+      }
+     ],
+     "deck": "downloads/tgp/05-phase-a-the-starting-point.pptx",
+     "deck_kb": 190,
+     "seconds": 1052,
+     "words": 2128
+    },
+    {
+     "num": "06",
+     "slug": "06-developing-the-architecture-steps-for-all-phases-and-phase-b",
+     "title": "Developing the Architecture: Steps for All Phases and Phase B",
+     "desc": "The steps that apply to all phases",
+     "parts": [
+      {
+       "part": 1,
+       "id": "SftBTzNCKZI",
+       "title": "The steps that apply to all phases",
+       "seconds": 530,
+       "chapters": [
+        [
+         0,
+         "The steps that apply to all phases"
+        ],
+        [
+         83,
+         "The steps that apply to all phases, continued"
+        ],
+        [
+         99,
+         "The steps that apply to all phases, continued"
+        ],
+        [
+         127,
+         "The steps that apply to all phases, continued"
+        ],
+        [
+         172,
+         "The steps that apply to all phases, continued"
+        ],
+        [
+         204,
+         "The steps that apply to all phases, continued"
+        ],
+        [
+         240,
+         "Risk and security during development"
+        ],
+        [
+         274,
+         "Risk and security during development, continued"
+        ],
+        [
+         312,
+         "Business principles, goals and drivers"
+        ],
+        [
+         365,
+         "Phase B: Business Architecture"
+        ],
+        [
+         384,
+         "Phase B: Business Architecture, continued"
+        ],
+        [
+         421,
+         "Phase B: Business Architecture, continued"
+        ],
+        [
+         472,
+         "Judging a scenario"
+        ]
+       ],
+       "published": "2026-12-28T15:42:26Z",
+       "thumb": "img/modules/tgp/06-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "IGHuZ_74k9Y",
+       "title": "Practice Question 1, recall and recap",
+       "seconds": 480,
+       "chapters": [
+        [
+         0,
+         "Practice questions"
+        ],
+        [
+         321,
+         "Recall check"
+        ],
+        [
+         429,
+         "Module recap"
+        ]
+       ],
+       "published": "2026-12-28T15:42:52Z",
+       "thumb": "img/modules/tgp/06-2.jpg"
+      }
+     ],
+     "deck": "downloads/tgp/06-developing-the-architecture-steps-for-all-phases-and-phase-b.pptx",
+     "deck_kb": 184,
+     "seconds": 1010,
+     "words": 2030
+    },
+    {
+     "num": "07",
+     "slug": "07-phase-c-data-and-application-architectures",
+     "title": "Phase C: Data and Application Architectures",
+     "desc": "Purpose, inputs and order",
+     "parts": [
+      {
+       "part": 1,
+       "id": "5Pwqamv-yFE",
+       "title": "Purpose, inputs and order",
+       "seconds": 538,
+       "chapters": [
+        [
+         0,
+         "Purpose, inputs and order"
+        ],
+        [
+         79,
+         "Purpose, inputs and order, continued"
+        ],
+        [
+         94,
+         "Purpose, inputs and order, continued"
+        ],
+        [
+         146,
+         "Purpose, inputs and order, continued"
+        ],
+        [
+         172,
+         "Steps, artifacts and outputs"
+        ],
+        [
+         206,
+         "Steps, artifacts and outputs, continued"
+        ],
+        [
+         236,
+         "Steps, artifacts and outputs, continued"
+        ],
+        [
+         264,
+         "Steps, artifacts and outputs, continued"
+        ],
+        [
+         297,
+         "How to apply Phase C"
+        ],
+        [
+         335,
+         "How to apply Phase C, continued"
+        ],
+        [
+         383,
+         "How to apply Phase C, continued"
+        ],
+        [
+         434,
+         "Risk, security and governance"
+        ],
+        [
+         481,
+         "Judging a scenario"
+        ]
+       ],
+       "published": "2026-12-28T15:43:08Z",
+       "thumb": "img/modules/tgp/07-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "XVaq0W6fB9Y",
+       "title": "Practice Question 1, recall and recap",
+       "seconds": 487,
+       "chapters": [
+        [
+         0,
+         "Practice questions"
+        ],
+        [
+         326,
+         "Recall check"
+        ],
+        [
+         434,
+         "Module recap"
+        ]
+       ],
+       "published": "2026-12-28T15:43:20Z",
+       "thumb": "img/modules/tgp/07-2.jpg"
+      }
+     ],
+     "deck": "downloads/tgp/07-phase-c-data-and-application-architectures.pptx",
+     "deck_kb": 166,
+     "seconds": 1025,
+     "words": 1997
+    },
+    {
+     "num": "08",
+     "slug": "08-phase-d-and-the-outputs-of-phases-b-c-and-d",
+     "title": "Phase D and the Outputs of Phases B, C and D",
+     "desc": "Purpose and information needed",
+     "parts": [
+      {
+       "part": 1,
+       "id": "ce5RNR2X93M",
+       "title": "Purpose and information needed",
+       "seconds": 521,
+       "chapters": [
+        [
+         0,
+         "Purpose and information needed"
+        ],
+        [
+         87,
+         "Purpose and information needed, continued"
+        ],
+        [
+         103,
+         "Purpose and information needed, continued"
+        ],
+        [
+         158,
+         "Steps, techniques and artifacts"
+        ],
+        [
+         188,
+         "Steps, techniques and artifacts, continued"
+        ],
+        [
+         228,
+         "Steps, techniques and artifacts, continued"
+        ],
+        [
+         253,
+         "How to apply Phase D"
+        ],
+        [
+         298,
+         "How to apply Phase D, continued"
+        ],
+        [
+         349,
+         "Outputs of Phases B, C and D"
+        ],
+        [
+         395,
+         "Outputs of Phases B, C and D, continued"
+        ],
+        [
+         434,
+         "Outputs of Phases B, C and D, continued"
+        ],
+        [
+         467,
+         "Judging a scenario"
+        ]
+       ],
+       "published": "2026-12-28T15:44:47Z",
+       "thumb": "img/modules/tgp/08-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "aV2zqTMfygA",
+       "title": "Practice Question 1, recall and recap",
+       "seconds": 480,
+       "chapters": [
+        [
+         0,
+         "Practice questions"
+        ],
+        [
+         328,
+         "Recall check"
+        ],
+        [
+         427,
+         "Module recap"
+        ]
+       ],
+       "published": "2026-12-28T15:44:04Z",
+       "thumb": "img/modules/tgp/08-2.jpg"
+      }
+     ],
+     "deck": "downloads/tgp/08-phase-d-and-the-outputs-of-phases-b-c-and-d.pptx",
+     "deck_kb": 193,
+     "seconds": 1001,
+     "words": 1999
+    },
+    {
+     "num": "09",
+     "slug": "09-phase-e-opportunities-and-solutions",
+     "title": "Phase E: Opportunities and Solutions",
+     "desc": "Purpose, objectives and place in the ADM",
+     "parts": [
+      {
+       "part": 1,
+       "id": "OtTv8WH9zkQ",
+       "title": "Purpose, objectives and place in the ADM",
+       "seconds": 554,
+       "chapters": [
+        [
+         0,
+         "Purpose, objectives and place in the ADM"
+        ],
+        [
+         94,
+         "Purpose, objectives and place in the ADM, continued"
+        ],
+        [
+         109,
+         "Purpose, objectives and place in the ADM, continued"
+        ],
+        [
+         164,
+         "Inputs, steps and outputs"
+        ],
+        [
+         196,
+         "Inputs, steps and outputs, continued"
+        ],
+        [
+         251,
+         "Inputs, steps and outputs, continued"
+        ],
+        [
+         295,
+         "Inputs, steps and outputs, continued"
+        ],
+        [
+         333,
+         "How to apply Phase E well"
+        ],
+        [
+         361,
+         "How to apply Phase E well, continued"
+        ],
+        [
+         407,
+         "How to apply Phase E well, continued"
+        ],
+        [
+         453,
+         "How to apply Phase E well, continued"
+        ],
+        [
+         498,
+         "Risk, security and governance (Phases E, F and G)"
+        ],
+        [
+         534,
+         "Risk, security and governance (Phases E, F and G), continued"
+        ]
+       ],
+       "published": "2026-12-28T15:44:18Z",
+       "thumb": "img/modules/tgp/09-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "yAHx2U4SvnY",
+       "title": "Judging a scenario, recall and recap",
+       "seconds": 562,
+       "chapters": [
+        [
+         0,
+         "Practice questions"
+        ],
+        [
+         393,
+         "Recall check"
+        ],
+        [
+         499,
+         "Module recap"
+        ]
+       ],
+       "published": "2026-12-28T15:44:38Z",
+       "thumb": "img/modules/tgp/09-2.jpg"
+      }
+     ],
+     "deck": "downloads/tgp/09-phase-e-opportunities-and-solutions.pptx",
+     "deck_kb": 170,
+     "seconds": 1116,
+     "words": 2248
+    },
+    {
+     "num": "10",
+     "slug": "10-phase-f-migration-planning",
+     "title": "Phase F: Migration Planning",
+     "desc": "Purpose, objectives and place in the ADM",
+     "parts": [
+      {
+       "part": 1,
+       "id": "xes5iwhSswY",
+       "title": "Purpose, objectives and place in the ADM",
+       "seconds": 562,
+       "chapters": [
+        [
+         0,
+         "Purpose, objectives and place in the ADM"
+        ],
+        [
+         90,
+         "Purpose, objectives and place in the ADM, continued"
+        ],
+        [
+         104,
+         "Purpose, objectives and place in the ADM, continued"
+        ],
+        [
+         144,
+         "Inputs, steps and outputs"
+        ],
+        [
+         165,
+         "Inputs, steps and outputs, continued"
+        ],
+        [
+         210,
+         "Inputs, steps and outputs, continued"
+        ],
+        [
+         240,
+         "Inputs, steps and outputs, continued"
+        ],
+        [
+         293,
+         "How to apply Phase F well"
+        ],
+        [
+         336,
+         "How to apply Phase F well, continued"
+        ],
+        [
+         369,
+         "How to apply Phase F well, continued"
+        ],
+        [
+         409,
+         "How to apply Phase F well, continued"
+        ],
+        [
+         452,
+         "Risk, security and governance"
+        ],
+        [
+         497,
+         "Judging a scenario"
+        ],
+        [
+         526,
+         "Judging a scenario, continued"
+        ]
+       ],
+       "published": "2026-12-28T15:44:57Z",
+       "thumb": "img/modules/tgp/10-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "I_p4-KRxDp0",
+       "title": "Practice Question 1, recall and recap",
+       "seconds": 524,
+       "chapters": [
+        [
+         0,
+         "Practice questions"
+        ],
+        [
+         353,
+         "Recall check"
+        ],
+        [
+         461,
+         "Module recap"
+        ]
+       ],
+       "published": "2026-12-28T15:45:18Z",
+       "thumb": "img/modules/tgp/10-2.jpg"
+      }
+     ],
+     "deck": "downloads/tgp/10-phase-f-migration-planning.pptx",
+     "deck_kb": 167,
+     "seconds": 1086,
+     "words": 2248
+    },
+    {
+     "num": "11",
+     "slug": "11-phase-g-implementation-governance",
+     "title": "Phase G: Implementation Governance",
+     "desc": "Purpose, objectives and place in the ADM",
+     "parts": [
+      {
+       "part": 1,
+       "id": "DRoX38ekZjI",
+       "title": "Purpose, objectives and place in the ADM",
+       "seconds": 558,
+       "chapters": [
+        [
+         0,
+         "Purpose, objectives and place in the ADM"
+        ],
+        [
+         86,
+         "Purpose, objectives and place in the ADM, continued"
+        ],
+        [
+         99,
+         "Purpose, objectives and place in the ADM, continued"
+        ],
+        [
+         139,
+         "Inputs, steps and outputs"
+        ],
+        [
+         168,
+         "Inputs, steps and outputs, continued"
+        ],
+        [
+         231,
+         "Inputs, steps and outputs, continued"
+        ],
+        [
+         272,
+         "How to apply Phase G well"
+        ],
+        [
+         295,
+         "How to apply Phase G well, continued"
+        ],
+        [
+         338,
+         "How to apply Phase G well, continued"
+        ],
+        [
+         379,
+         "How to apply Phase G well, continued"
+        ],
+        [
+         419,
+         "How to apply Phase G well, continued"
+        ],
+        [
+         452,
+         "Risk, security and governance"
+        ],
+        [
+         496,
+         "Judging a scenario"
+        ]
+       ],
+       "published": "2026-12-28T15:45:44Z",
+       "thumb": "img/modules/tgp/11-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "nFnAq0JkIwQ",
+       "title": "Practice Question 1, recall and recap",
+       "seconds": 498,
+       "chapters": [
+        [
+         0,
+         "Practice questions"
+        ],
+        [
+         334,
+         "Recall check"
+        ],
+        [
+         440,
+         "Module recap"
+        ]
+       ],
+       "published": "2026-12-28T15:46:05Z",
+       "thumb": "img/modules/tgp/11-2.jpg"
+      }
+     ],
+     "deck": "downloads/tgp/11-phase-g-implementation-governance.pptx",
+     "deck_kb": 165,
+     "seconds": 1056,
+     "words": 2118
+    },
+    {
+     "num": "12",
+     "slug": "12-phase-h-architecture-change-management",
+     "title": "Phase H: Architecture Change Management",
+     "desc": "Purpose, objectives and place in the ADM",
+     "parts": [
+      {
+       "part": 1,
+       "id": "FXDDqhA6Vko",
+       "title": "Purpose, objectives and place in the ADM",
+       "seconds": 554,
+       "chapters": [
+        [
+         0,
+         "Purpose, objectives and place in the ADM"
+        ],
+        [
+         90,
+         "Purpose, objectives and place in the ADM, continued"
+        ],
+        [
+         105,
+         "Purpose, objectives and place in the ADM, continued"
+        ],
+        [
+         133,
+         "Inputs, steps and outputs"
+        ],
+        [
+         188,
+         "Inputs, steps and outputs, continued"
+        ],
+        [
+         238,
+         "Inputs, steps and outputs, continued"
+        ],
+        [
+         262,
+         "Inputs, steps and outputs, continued"
+        ],
+        [
+         293,
+         "How to apply Phase H well"
+        ],
+        [
+         326,
+         "How to apply Phase H well, continued"
+        ],
+        [
+         364,
+         "How to apply Phase H well, continued"
+        ],
+        [
+         402,
+         "How to apply Phase H well, continued"
+        ],
+        [
+         442,
+         "How to apply Phase H well, continued"
+        ],
+        [
+         461,
+         "Risk, security and governance"
+        ],
+        [
+         494,
+         "Judging a scenario"
+        ]
+       ],
+       "published": "2026-12-28T15:46:25Z",
+       "thumb": "img/modules/tgp/12-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "4iPqsL6WkeI",
+       "title": "Practice Question 1, recall and recap",
+       "seconds": 511,
+       "chapters": [
+        [
+         0,
+         "Practice questions"
+        ],
+        [
+         352,
+         "Recall check"
+        ],
+        [
+         454,
+         "Module recap"
+        ]
+       ],
+       "published": "2026-12-28T15:46:47Z",
+       "thumb": "img/modules/tgp/12-2.jpg"
+      }
+     ],
+     "deck": "downloads/tgp/12-phase-h-architecture-change-management.pptx",
+     "deck_kb": 165,
+     "seconds": 1065,
+     "words": 2187
+    },
+    {
+     "num": "13",
+     "slug": "13-requirements-management",
+     "title": "Requirements Management",
+     "desc": "Purpose, objectives and place in the ADM",
+     "parts": [
+      {
+       "part": 1,
+       "id": "peL1Ciw4tqk",
+       "title": "Purpose, objectives and place in the ADM",
+       "seconds": 561,
+       "chapters": [
+        [
+         0,
+         "Purpose, objectives and place in the ADM"
+        ],
+        [
+         85,
+         "Purpose, objectives and place in the ADM, continued"
+        ],
+        [
+         98,
+         "Purpose, objectives and place in the ADM, continued"
+        ],
+        [
+         145,
+         "Inputs, steps and outputs"
+        ],
+        [
+         196,
+         "Inputs, steps and outputs, continued"
+        ],
+        [
+         232,
+         "Inputs, steps and outputs, continued"
+        ],
+        [
+         254,
+         "Inputs, steps and outputs, continued"
+        ],
+        [
+         297,
+         "How to apply Requirements Management well"
+        ],
+        [
+         332,
+         "How to apply Requirements Management well, continued"
+        ],
+        [
+         382,
+         "How to apply Requirements Management well, continued"
+        ],
+        [
+         420,
+         "How to apply Requirements Management well, continued"
+        ],
+        [
+         453,
+         "Risk, security and governance"
+        ],
+        [
+         500,
+         "Judging a scenario"
+        ]
+       ],
+       "published": "2026-12-28T15:47:07Z",
+       "thumb": "img/modules/tgp/13-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "SvrvgW0bdsM",
+       "title": "Practice Question 1, recall and recap",
+       "seconds": 517,
+       "chapters": [
+        [
+         0,
+         "Practice questions"
+        ],
+        [
+         341,
+         "Recall check"
+        ],
+        [
+         455,
+         "Module recap"
+        ]
+       ],
+       "published": "2026-12-28T15:47:23Z",
+       "thumb": "img/modules/tgp/13-2.jpg"
+      }
+     ],
+     "deck": "downloads/tgp/13-requirements-management.pptx",
+     "deck_kb": 176,
+     "seconds": 1078,
+     "words": 2249
+    },
+    {
+     "num": "14",
+     "slug": "14-supporting-the-adm-work-part-1-library-scenarios-gap-analysis-migration-planning-risk-and-iteration",
+     "title": "Supporting the ADM Work, Part 1: Library, Scenarios, Gap Analysis, Migration Planning, Risk and Iteration",
+     "desc": "The TOGAF Library and the business scenario technique",
+     "parts": [
+      {
+       "part": 1,
+       "id": "-_VXkY4ZSNU",
+       "title": "The TOGAF Library and the business scenario technique",
+       "seconds": 540,
+       "chapters": [
+        [
+         0,
+         "The TOGAF Library and the business scenario technique"
+        ],
+        [
+         81,
+         "The TOGAF Library and the business scenario technique, continued"
+        ],
+        [
+         92,
+         "The TOGAF Library and the business scenario technique, continued"
+        ],
+        [
+         128,
+         "The TOGAF Library and the business scenario technique, continued"
+        ],
+        [
+         157,
+         "The TOGAF Library and the business scenario technique, continued"
+        ],
+        [
+         204,
+         "Gap analysis and migration planning"
+        ],
+        [
+         229,
+         "Gap analysis and migration planning, continued"
+        ],
+        [
+         276,
+         "Gap analysis and migration planning, continued"
+        ],
+        [
+         320,
+         "Gap analysis and migration planning, continued"
+        ],
+        [
+         345,
+         "Compliance assessment and risk assessment"
+        ],
+        [
+         384,
+         "Compliance assessment and risk assessment, continued"
+        ],
+        [
+         407,
+         "Compliance assessment and risk assessment, continued"
+        ],
+        [
+         440,
+         "Iteration in architecture practice"
+        ],
+        [
+         468,
+         "Iteration in architecture practice, continued"
+        ],
+        [
+         501,
+         "Judging a scenario"
+        ]
+       ],
+       "published": "2026-12-28T15:47:44Z",
+       "thumb": "img/modules/tgp/14-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "7hokLpO9_RM",
+       "title": "Practice Question 1, recall and recap",
+       "seconds": 504,
+       "chapters": [
+        [
+         0,
+         "Practice questions"
+        ],
+        [
+         334,
+         "Recall check"
+        ],
+        [
+         446,
+         "Module recap"
+        ]
+       ],
+       "published": "2026-12-28T15:47:53Z",
+       "thumb": "img/modules/tgp/14-2.jpg"
+      }
+     ],
+     "deck": "downloads/tgp/14-supporting-the-adm-work-part-1-library-scenarios-gap-analysis-migration-planning-risk-and-iteration.pptx",
+     "deck_kb": 201,
+     "seconds": 1044,
+     "words": 2127
+    },
+    {
+     "num": "15",
+     "slug": "15-supporting-the-adm-work-part-2-repository-levels-building-blocks-business-techniques-and-the-metamodel",
+     "title": "Supporting the ADM Work, Part 2: Repository, Levels, Building Blocks, Business Techniques and the Metamodel",
+     "desc": "The Architecture Repository and what a well-run one looks like",
+     "parts": [
+      {
+       "part": 1,
+       "id": "RSedCJMvQ5I",
+       "title": "The Architecture Repository and what a well-run one looks like",
+       "seconds": 566,
+       "chapters": [
+        [
+         0,
+         "The Architecture Repository and what a well-run one looks like"
+        ],
+        [
+         101,
+         "The Architecture Repository and what a well-run one looks like, continued"
+        ],
+        [
+         119,
+         "The Architecture Repository and what a well-run one looks like, continued"
+        ],
+        [
+         182,
+         "The Architecture Repository and what a well-run one looks like, continued"
+        ],
+        [
+         232,
+         "Levels, building blocks and level of detail"
+        ],
+        [
+         300,
+         "Levels, building blocks and level of detail, continued"
+        ],
+        [
+         342,
+         "Business Architecture techniques"
+        ],
+        [
+         382,
+         "Business Architecture techniques, continued"
+        ],
+        [
+         427,
+         "The enterprise metamodel, the Content Framework and the taxonomy"
+        ],
+        [
+         460,
+         "The enterprise metamodel, the Content Framework and the taxonomy, continued"
+        ],
+        [
+         497,
+         "The enterprise metamodel, the Content Framework and the taxonomy, continued"
+        ],
+        [
+         530,
+         "Judging a scenario"
+        ]
+       ],
+       "published": "2026-12-28T15:48:25Z",
+       "thumb": "img/modules/tgp/15-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "F9xKs8yOF3w",
+       "title": "Practice Question 1, recall and recap",
+       "seconds": 517,
+       "chapters": [
+        [
+         0,
+         "Practice questions"
+        ],
+        [
+         350,
+         "Recall check"
+        ],
+        [
+         455,
+         "Module recap"
+        ]
+       ],
+       "published": "2026-12-28T15:48:36Z",
+       "thumb": "img/modules/tgp/15-2.jpg"
+      }
+     ],
+     "deck": "downloads/tgp/15-supporting-the-adm-work-part-2-repository-levels-building-blocks-business-techniques-and-the-metamodel.pptx",
+     "deck_kb": 188,
+     "seconds": 1083,
+     "words": 2182
+    },
+    {
+     "num": "16",
+     "slug": "16-exam-technique-reading-scenarios-gradient-scoring-and-the-open-book",
+     "title": "Exam Technique: Reading Scenarios, Gradient Scoring and the Open Book",
+     "desc": "How the exam scores you and how to read a scenario",
+     "parts": [
+      {
+       "part": 1,
+       "id": "LscAxMMrYKc",
+       "title": "How the exam scores you and how to read a scenario",
+       "seconds": 484,
+       "chapters": [
+        [
+         0,
+         "How the exam scores you and how to read a scenario"
+        ],
+        [
+         79,
+         "How the exam scores you and how to read a scenario, continued"
+        ],
+        [
+         92,
+         "How the exam scores you and how to read a scenario, continued"
+        ],
+        [
+         131,
+         "How the exam scores you and how to read a scenario, continued"
+        ],
+        [
+         164,
+         "Ranking four options"
+        ],
+        [
+         181,
+         "Ranking four options, continued"
+        ],
+        [
+         217,
+         "Ranking four options, continued"
+        ],
+        [
+         254,
+         "Time and the open book"
+        ],
+        [
+         289,
+         "Time and the open book, continued"
+        ],
+        [
+         328,
+         "Time and the open book, continued"
+        ],
+        [
+         369,
+         "Time and the open book, continued"
+        ],
+        [
+         391,
+         "Traps and tailoring"
+        ],
+        [
+         431,
+         "Traps and tailoring, continued"
+        ],
+        [
+         448,
+         "Traps and tailoring, continued"
+        ]
+       ],
+       "published": "2026-12-28T15:48:57Z",
+       "thumb": "img/modules/tgp/16-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "iq2TMAYI5PU",
+       "title": "Practice Question 1, recall and recap",
+       "seconds": 465,
+       "chapters": [
+        [
+         0,
+         "Practice questions"
+        ],
+        [
+         318,
+         "Recall check"
+        ],
+        [
+         414,
+         "Module recap"
+        ]
+       ],
+       "published": "2026-12-28T15:49:05Z",
+       "thumb": "img/modules/tgp/16-2.jpg"
+      }
+     ],
+     "deck": "downloads/tgp/16-exam-technique-reading-scenarios-gradient-scoring-and-the-open-book.pptx",
+     "deck_kb": 168,
+     "seconds": 949,
+     "words": 1959
+    },
+    {
+     "num": "17",
+     "slug": "17-full-practice-exam-eight-scenarios",
+     "title": "Full Practice Exam: Eight Scenarios",
+     "desc": "How to sit this mock exam",
+     "parts": [
+      {
+       "part": 1,
+       "id": "m90-VIQhBEM",
+       "title": "How to sit this mock exam",
+       "seconds": 619,
+       "chapters": [
+        [
+         0,
+         "How to sit this mock exam"
+        ],
+        [
+         80,
+         "How to sit this mock exam, continued"
+        ],
+        [
+         125,
+         "How to sit this mock exam, continued"
+        ],
+        [
+         181,
+         "Scoring and what your score means"
+        ],
+        [
+         199,
+         "Scoring and what your score means, continued"
+        ],
+        [
+         231,
+         "Scoring and what your score means, continued"
+        ],
+        [
+         255,
+         "Scoring and what your score means, continued"
+        ],
+        [
+         278,
+         "Unit-by-unit review map"
+        ],
+        [
+         321,
+         "Unit-by-unit review map, continued"
+        ]
+       ],
+       "published": "2026-12-28T15:49:27Z",
+       "thumb": "img/modules/tgp/17-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "7Pn4mfaS4Lc",
+       "title": "Practice Question 4, recall and recap",
+       "seconds": 602,
+       "chapters": [
+        [
+         0,
+         "Practice questions"
+        ],
+        [
+         437,
+         "Recall check"
+        ],
+        [
+         542,
+         "Module recap"
+        ]
+       ],
+       "published": "2026-12-28T15:49:45Z",
+       "thumb": "img/modules/tgp/17-2.jpg"
+      }
+     ],
+     "deck": "downloads/tgp/17-full-practice-exam-eight-scenarios.pptx",
+     "deck_kb": 112,
+     "seconds": 1221,
+     "words": 2669
+    }
+   ],
+   "facts": {
+    "questions": "8 scenario questions, ranked answers",
+    "time": "90 min, open book",
+    "passing": "24 of 40 points (60%)",
+    "source": "opengroup.org",
+    "url": "https://www.opengroup.org/certifications/togaf"
+   },
+   "videos": 36,
+   "seconds": 18686,
+   "notes": [
+    {
+     "num": "00",
+     "slug": "00-exam-orientation-and-how-to-study",
+     "title": "Exam Orientation and How to Study",
+     "group": "Start here",
+     "tasks": 0,
+     "los": [],
+     "minutes": 9,
+     "check": {
+      "src_words": 1899,
+      "page_words": 1928,
+      "src_tables": 5,
+      "tables": 5,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 7,
+      "sections": 7
+     },
+     "modules": [
+      "00"
+     ],
+     "domain": "",
+     "ref": "Module 0",
+     "tn": "Module 00",
+     "of": 18,
+     "module": "00"
+    },
+    {
+     "num": "01",
+     "slug": "01-the-foundation-knowledge-the-scenarios-assume",
+     "title": "The Foundation Knowledge the Scenarios Assume",
+     "group": "The foundation the scenarios assume",
+     "tasks": 0,
+     "los": [],
+     "minutes": 9,
+     "check": {
+      "src_words": 1829,
+      "page_words": 1865,
+      "src_tables": 5,
+      "tables": 5,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 6,
+      "sections": 6
+     },
+     "modules": [
+      "01"
+     ],
+     "domain": "",
+     "ref": "Module 1",
+     "tn": "Module 01",
+     "of": 18,
+     "module": "01"
+    },
+    {
+     "num": "02",
+     "slug": "02-the-context-for-enterprise-architecture-change-capability-governance-and-compliance",
+     "title": "The Context for Enterprise Architecture: Change, Capability, Governance and Compliance",
+     "group": "Unit 1: Context for enterprise architecture",
+     "tasks": 0,
+     "los": [],
+     "minutes": 9,
+     "check": {
+      "src_words": 1890,
+      "page_words": 1926,
+      "src_tables": 4,
+      "tables": 4,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 6,
+      "sections": 6
+     },
+     "modules": [
+      "02"
+     ],
+     "domain": "",
+     "ref": "Module 2",
+     "tn": "Module 02",
+     "of": 18,
+     "module": "02"
+    },
+    {
+     "num": "03",
+     "slug": "03-security-risk-uncertainty-and-the-digital-enterprise-in-context",
+     "title": "Security, Risk, Uncertainty and the Digital Enterprise in Context",
+     "group": "Unit 1: Context for enterprise architecture",
+     "tasks": 0,
+     "los": [],
+     "minutes": 9,
+     "check": {
+      "src_words": 1908,
+      "page_words": 1945,
+      "src_tables": 5,
+      "tables": 5,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 7,
+      "sections": 7
+     },
+     "modules": [
+      "03"
+     ],
+     "domain": "",
+     "ref": "Module 3",
+     "tn": "Module 03",
+     "of": 18,
+     "module": "03"
+    },
+    {
+     "num": "04",
+     "slug": "04-stakeholder-management",
+     "title": "Stakeholder Management",
+     "group": "Unit 2: Stakeholder management",
+     "tasks": 0,
+     "los": [],
+     "minutes": 9,
+     "check": {
+      "src_words": 1955,
+      "page_words": 1992,
+      "src_tables": 6,
+      "tables": 6,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 7,
+      "sections": 7
+     },
+     "modules": [
+      "04"
+     ],
+     "domain": "",
+     "ref": "Module 4",
+     "tn": "Module 04",
+     "of": 18,
+     "module": "04"
+    },
+    {
+     "num": "05",
+     "slug": "05-phase-a-the-starting-point",
+     "title": "Phase A: The Starting Point",
+     "group": "Unit 3: Phase A",
+     "tasks": 0,
+     "los": [],
+     "minutes": 10,
+     "check": {
+      "src_words": 2084,
+      "page_words": 2121,
+      "src_tables": 5,
+      "tables": 5,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 7,
+      "sections": 7
+     },
+     "modules": [
+      "05"
+     ],
+     "domain": "",
+     "ref": "Module 5",
+     "tn": "Module 05",
+     "of": 18,
+     "module": "05"
+    },
+    {
+     "num": "06",
+     "slug": "06-developing-the-architecture-steps-for-all-phases-and-phase-b",
+     "title": "Developing the Architecture: Steps for All Phases and Phase B",
+     "group": "Unit 4: Developing the architecture (Phases B, C and D)",
+     "tasks": 0,
+     "los": [],
+     "minutes": 9,
+     "check": {
+      "src_words": 1959,
+      "page_words": 1996,
+      "src_tables": 5,
+      "tables": 5,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 7,
+      "sections": 7
+     },
+     "modules": [
+      "06"
+     ],
+     "domain": "",
+     "ref": "Module 6",
+     "tn": "Module 06",
+     "of": 18,
+     "module": "06"
+    },
+    {
+     "num": "07",
+     "slug": "07-phase-c-data-and-application-architectures",
+     "title": "Phase C: Data and Application Architectures",
+     "group": "Unit 4: Developing the architecture (Phases B, C and D)",
+     "tasks": 0,
+     "los": [],
+     "minutes": 9,
+     "check": {
+      "src_words": 1928,
+      "page_words": 1965,
+      "src_tables": 5,
+      "tables": 5,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 7,
+      "sections": 7
+     },
+     "modules": [
+      "07"
+     ],
+     "domain": "",
+     "ref": "Module 7",
+     "tn": "Module 07",
+     "of": 18,
+     "module": "07"
+    },
+    {
+     "num": "08",
+     "slug": "08-phase-d-and-the-outputs-of-phases-b-c-and-d",
+     "title": "Phase D and the Outputs of Phases B, C and D",
+     "group": "Unit 4: Developing the architecture (Phases B, C and D)",
+     "tasks": 0,
+     "los": [],
+     "minutes": 9,
+     "check": {
+      "src_words": 1917,
+      "page_words": 1954,
+      "src_tables": 4,
+      "tables": 4,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 7,
+      "sections": 7
+     },
+     "modules": [
+      "08"
+     ],
+     "domain": "",
+     "ref": "Module 8",
+     "tn": "Module 08",
+     "of": 18,
+     "module": "08"
+    },
+    {
+     "num": "09",
+     "slug": "09-phase-e-opportunities-and-solutions",
+     "title": "Phase E: Opportunities and Solutions",
+     "group": "Unit 5: Implementing the architecture (Phases E, F and G)",
+     "tasks": 0,
+     "los": [],
+     "minutes": 10,
+     "check": {
+      "src_words": 2167,
+      "page_words": 2204,
+      "src_tables": 5,
+      "tables": 5,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 7,
+      "sections": 7
+     },
+     "modules": [
+      "09"
+     ],
+     "domain": "",
+     "ref": "Module 9",
+     "tn": "Module 09",
+     "of": 18,
+     "module": "09"
+    },
+    {
+     "num": "10",
+     "slug": "10-phase-f-migration-planning",
+     "title": "Phase F: Migration Planning",
+     "group": "Unit 5: Implementing the architecture (Phases E, F and G)",
+     "tasks": 0,
+     "los": [],
+     "minutes": 10,
+     "check": {
+      "src_words": 2170,
+      "page_words": 2207,
+      "src_tables": 3,
+      "tables": 3,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 7,
+      "sections": 7
+     },
+     "modules": [
+      "10"
+     ],
+     "domain": "",
+     "ref": "Module 10",
+     "tn": "Module 10",
+     "of": 18,
+     "module": "10"
+    },
+    {
+     "num": "11",
+     "slug": "11-phase-g-implementation-governance",
+     "title": "Phase G: Implementation Governance",
+     "group": "Unit 5: Implementing the architecture (Phases E, F and G)",
+     "tasks": 0,
+     "los": [],
+     "minutes": 10,
+     "check": {
+      "src_words": 2064,
+      "page_words": 2101,
+      "src_tables": 4,
+      "tables": 4,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 7,
+      "sections": 7
+     },
+     "modules": [
+      "11"
+     ],
+     "domain": "",
+     "ref": "Module 11",
+     "tn": "Module 11",
+     "of": 18,
+     "module": "11"
+    },
+    {
+     "num": "12",
+     "slug": "12-phase-h-architecture-change-management",
+     "title": "Phase H: Architecture Change Management",
+     "group": "Unit 6: Phase H",
+     "tasks": 0,
+     "los": [],
+     "minutes": 10,
+     "check": {
+      "src_words": 2114,
+      "page_words": 2151,
+      "src_tables": 5,
+      "tables": 5,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 7,
+      "sections": 7
+     },
+     "modules": [
+      "12"
+     ],
+     "domain": "",
+     "ref": "Module 12",
+     "tn": "Module 12",
+     "of": 18,
+     "module": "12"
+    },
+    {
+     "num": "13",
+     "slug": "13-requirements-management",
+     "title": "Requirements Management",
+     "group": "Unit 7: Requirements management",
+     "tasks": 0,
+     "los": [],
+     "minutes": 10,
+     "check": {
+      "src_words": 2166,
+      "page_words": 2203,
+      "src_tables": 4,
+      "tables": 4,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 7,
+      "sections": 7
+     },
+     "modules": [
+      "13"
+     ],
+     "domain": "",
+     "ref": "Module 13",
+     "tn": "Module 13",
+     "of": 18,
+     "module": "13"
+    },
+    {
+     "num": "14",
+     "slug": "14-supporting-the-adm-work-part-1-library-scenarios-gap-analysis-migration-planning-risk-and-iteration",
+     "title": "Supporting the ADM Work, Part 1: Library, Scenarios, Gap Analysis, Migration Planning, Risk and Iteration",
+     "group": "Unit 8: Supporting the ADM work",
+     "tasks": 0,
+     "los": [],
+     "minutes": 10,
+     "check": {
+      "src_words": 2048,
+      "page_words": 2085,
+      "src_tables": 6,
+      "tables": 6,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 7,
+      "sections": 7
+     },
+     "modules": [
+      "14"
+     ],
+     "domain": "",
+     "ref": "Module 14",
+     "tn": "Module 14",
+     "of": 18,
+     "module": "14"
+    },
+    {
+     "num": "15",
+     "slug": "15-supporting-the-adm-work-part-2-repository-levels-building-blocks-business-techniques-and-the-metamodel",
+     "title": "Supporting the ADM Work, Part 2: Repository, Levels, Building Blocks, Business Techniques and the Metamodel",
+     "group": "Unit 8: Supporting the ADM work",
+     "tasks": 0,
+     "los": [],
+     "minutes": 10,
+     "check": {
+      "src_words": 1999,
+      "page_words": 2036,
+      "src_tables": 5,
+      "tables": 5,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 7,
+      "sections": 7
+     },
+     "modules": [
+      "15"
+     ],
+     "domain": "",
+     "ref": "Module 15",
+     "tn": "Module 15",
+     "of": 18,
+     "module": "15"
+    },
+    {
+     "num": "16",
+     "slug": "16-exam-technique-reading-scenarios-gradient-scoring-and-the-open-book",
+     "title": "Exam Technique: Reading Scenarios, Gradient Scoring and the Open Book",
+     "group": "Exam technique and practice",
+     "tasks": 0,
+     "los": [],
+     "minutes": 9,
+     "check": {
+      "src_words": 1882,
+      "page_words": 1918,
+      "src_tables": 5,
+      "tables": 5,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 6,
+      "sections": 6
+     },
+     "modules": [
+      "16"
+     ],
+     "domain": "",
+     "ref": "Module 16",
+     "tn": "Module 16",
+     "of": 18,
+     "module": "16"
+    },
+    {
+     "num": "17",
+     "slug": "17-full-practice-exam-eight-scenarios",
+     "title": "Full Practice Exam: Eight Scenarios",
+     "group": "Exam technique and practice",
+     "tasks": 0,
+     "los": [],
+     "minutes": 13,
+     "check": {
+      "src_words": 2799,
+      "page_words": 2840,
+      "src_tables": 5,
+      "tables": 5,
+      "src_images": 0,
+      "images": 0,
+      "src_scenario": 8,
+      "scenario": 8,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 5,
+      "sections": 5
      },
      "modules": [
       "17"
@@ -63801,7 +66085,7 @@
        "part": 1,
        "id": "Nl9ynTZXoAk",
        "title": "AI Foundations for Governance",
-       "seconds": 468,
+       "seconds": 469,
        "chapters": [],
        "published": "2026-06-26T20:06:30Z",
        "thumb": "img/modules/aigov/01-1.jpg"
@@ -63809,7 +66093,7 @@
      ],
      "deck": null,
      "deck_kb": null,
-     "seconds": 468,
+     "seconds": 469,
      "words": 1185
     },
     {
@@ -64025,7 +66309,7 @@
    ],
    "facts": null,
    "videos": 12,
-   "seconds": 7046,
+   "seconds": 7047,
    "notes": null,
    "glossary": 0
   }
