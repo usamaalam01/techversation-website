@@ -77,7 +77,7 @@ def callouts(html):
 # ---------------------------------------------------------------------------------------------------- questions with the answer on demand
 def convert_qa(text):
     out, n_s, n_r = [], 0, 0
-    for b in re.split(r"\n\s*\n", re.sub(r"^(### [^\n]+)\n(?=\S)", r"\1\n\n", text.strip(), flags=re.M)):
+    for b in re.split(r"\n\s*\n", re.sub(r"\n(?=\*\*R\d+\.)", "\n\n", re.sub(r"^(### [^\n]+)\n(?=\S)", r"\1\n\n", text.strip(), flags=re.M))):
         b = b.strip()
         if b.startswith("### "):
             out.append(f"<h3>{inline(b[4:])}</h3>")
@@ -183,7 +183,7 @@ def split_sections(text):
 
 def title_of(path):
     first = path.read_text(encoding="utf-8").splitlines()[0]
-    m = re.match(r"#\s*(Topic|Chapter|Week|Module)\s+(\d+):\s*(.+?)(?:\s+[—-]\s+(?:CSM|PMP|CDMP|KCNA|AIGP|CLF|AIF|SAA|DEA|CCAR-F|CCDV-F|CCAO-F|CCAR-P|CKA|CKAD|PL-300|PRINCE2 Practitioner|TOGAF Practitioner|ISC2 CC|Cloud Digital Leader|Terraform Associate|SC-200|AZ-900|AI-901|SY0-801|SC-900|ITIL Foundation|PRINCE2 Foundation|DVA-C03|AZ-104|N10-009|A\+) Exam Summary|Git and GitHub Summary)?\s*$", first)
+    m = re.match(r"#\s*(Topic|Chapter|Week|Module)\s+(\d+):\s*(.+?)(?:\s+[—-]\s+(?:CSM|PMP|CDMP|KCNA|AIGP|CLF|AIF|SAA|DEA|CCAR-F|CCDV-F|CCAO-F|CCAR-P|CKA|CKAD|PL-300|PRINCE2 Practitioner|TOGAF Practitioner|ISC2 CC|Cloud Digital Leader|Terraform Associate|SC-200|AZ-900|AI-901|SY0-801|SC-900|ITIL Foundation|PRINCE2 Foundation|DVA-C03|AZ-104|N10-009|A\+|CISSP|AI-200|ACE) Exam Summary|Git and GitHub Summary)?\s*$", first)
     if m:
         return m.group(2).zfill(2), m.group(3)
     m = re.match(r"#\s*DMBOK2 Chapter\s+(\d+)\s*[—–-]\s*(.+?)\s*$", first)             # CDMP chapters 1 and 2 use this title line

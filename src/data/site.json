@@ -124,7 +124,8 @@
    "full": "ISC2, the International Information System Security Certification Consortium",
    "mono": "ISC2",
    "certs": [
-    "cc"
+    "cc",
+    "cissp"
    ]
   },
   {
@@ -64510,6 +64511,4323 @@
      "tn": "Module 32",
      "of": 33,
      "module": "32"
+    }
+   ],
+   "glossary": 0
+  },
+  {
+   "kind": "certification",
+   "topic": null,
+   "slug": "cissp",
+   "institute": "isc2",
+   "short": "CISSP",
+   "name": "ISC2 CISSP",
+   "title": "CISSP Exam Prep Masterclass",
+   "accent": "c-cissp",
+   "desc": "All eight CISSP domains in 32 modules, from governance and risk to software security, with exam-style questions, diagrams and a review of each half of the outline.",
+   "audience": "Security practitioners and managers preparing for the CISSP exam who want the manager's point of view: risk first, then the control.",
+   "sources": "The official ISC2 CISSP exam outline.",
+   "playlist": "PLXKuhdQSK6Bg",
+   "cover": "img/covers/cissp.jpg",
+   "modules": [
+    {
+     "num": "00",
+     "slug": "00-exam-orientation-and-how-to-think-like-a-manager",
+     "title": "Exam Orientation and How to Think Like a Manager",
+     "desc": "The Exam and the Eight Domains",
+     "parts": [
+      {
+       "part": 1,
+       "id": "pwDD3oAEIEs",
+       "title": "The Exam and the Eight Domains",
+       "seconds": 671,
+       "chapters": [
+        [
+         0,
+         "The Exam and the Eight Domains"
+        ],
+        [
+         82,
+         "The Exam and the Eight Domains, continued"
+        ],
+        [
+         93,
+         "The Exam and the Eight Domains, continued"
+        ],
+        [
+         146,
+         "The Exam and the Eight Domains, continued"
+        ],
+        [
+         207,
+         "The Exam and the Eight Domains, continued"
+        ],
+        [
+         277,
+         "How the Adaptive Test Works"
+        ],
+        [
+         315,
+         "How the Adaptive Test Works, continued"
+        ],
+        [
+         336,
+         "How the Adaptive Test Works, continued"
+        ],
+        [
+         358,
+         "How the Adaptive Test Works, continued"
+        ],
+        [
+         390,
+         "What Changed, the Experience Requirement and How to Use This Course"
+        ],
+        [
+         440,
+         "What Changed, the Experience Requirement and How to Use This Course, continued"
+        ],
+        [
+         478,
+         "What Changed, the Experience Requirement and How to Use This Course, continued"
+        ],
+        [
+         506,
+         "What Changed, the Experience Requirement and How to Use This Course, continued"
+        ],
+        [
+         543,
+         "The Manager's Mindset"
+        ],
+        [
+         564,
+         "The Manager's Mindset, continued"
+        ],
+        [
+         610,
+         "The Manager's Mindset, continued"
+        ]
+       ],
+       "published": "2026-12-29T15:54:55Z",
+       "thumb": "img/modules/cissp/00-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "TXmPoTNbBpY",
+       "title": "The Manager's Mindset, recall and recap",
+       "seconds": 614,
+       "chapters": [
+        [
+         0,
+         "The Manager's Mindset, continued"
+        ],
+        [
+         27,
+         "The Manager's Mindset, continued"
+        ],
+        [
+         78,
+         "Reading the Question and the Answers"
+        ],
+        [
+         128,
+         "Reading the Question and the Answers, continued"
+        ]
+       ],
+       "published": "2026-12-29T15:55:06Z",
+       "thumb": "img/modules/cissp/00-2.jpg"
+      }
+     ],
+     "deck": "downloads/cissp/00-exam-orientation-and-how-to-think-like-a-manager.pptx",
+     "deck_kb": 334,
+     "seconds": 1285,
+     "words": 2725
+    },
+    {
+     "num": "01",
+     "slug": "01-professional-ethics-and-security-concepts",
+     "title": "Professional Ethics and Security Concepts",
+     "desc": "The ISC2 Code of Professional Ethics",
+     "parts": [
+      {
+       "part": 1,
+       "id": "BYVsSFFsTEs",
+       "title": "The ISC2 Code of Professional Ethics",
+       "seconds": 596,
+       "chapters": [
+        [
+         0,
+         "The ISC2 Code of Professional Ethics"
+        ],
+        [
+         104,
+         "The ISC2 Code of Professional Ethics, continued"
+        ],
+        [
+         116,
+         "The ISC2 Code of Professional Ethics, continued"
+        ],
+        [
+         147,
+         "The ISC2 Code of Professional Ethics, continued"
+        ],
+        [
+         185,
+         "The ISC2 Code of Professional Ethics, continued"
+        ],
+        [
+         233,
+         "Organizational Codes and Ethics in Artificial Intelligence"
+        ],
+        [
+         255,
+         "Organizational Codes and Ethics in Artificial Intelligence, continued"
+        ],
+        [
+         305,
+         "Organizational Codes and Ethics in Artificial Intelligence, continued"
+        ],
+        [
+         351,
+         "Organizational Codes and Ethics in Artificial Intelligence, continued"
+        ],
+        [
+         369,
+         "Organizational Codes and Ethics in Artificial Intelligence, continued"
+        ],
+        [
+         408,
+         "The Five Pillars: Confidentiality, Integrity, Availability, Authenticity and Non-repudiation"
+        ],
+        [
+         474,
+         "The Five Pillars: Confidentiality, Integrity, Availability, Authenticity and Non-repudiation, continued"
+        ],
+        [
+         512,
+         "The Five Pillars: Confidentiality, Integrity, Availability, Authenticity and Non-repudiation, continued"
+        ],
+        [
+         549,
+         "The Five Pillars: Confidentiality, Integrity, Availability, Authenticity and Non-repudiation, continued"
+        ]
+       ],
+       "published": "2026-12-29T15:55:36Z",
+       "thumb": "img/modules/cissp/01-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "z1hwLdSZGEs",
+       "title": "Applying the Concepts, recall and recap",
+       "seconds": 586,
+       "chapters": [
+        [
+         0,
+         "Applying the Concepts"
+        ],
+        [
+         35,
+         "Applying the Concepts, continued"
+        ],
+        [
+         87,
+         "Applying the Concepts, continued"
+        ]
+       ],
+       "published": "2026-12-29T15:55:46Z",
+       "thumb": "img/modules/cissp/01-2.jpg"
+      }
+     ],
+     "deck": "downloads/cissp/01-professional-ethics-and-security-concepts.pptx",
+     "deck_kb": 212,
+     "seconds": 1182,
+     "words": 2473
+    },
+    {
+     "num": "02",
+     "slug": "02-security-governance-principles-and-legal-and-regulatory-compliance",
+     "title": "Security Governance Principles and Legal and Regulatory Compliance",
+     "desc": "Security Governance: Alignment, Processes and Roles",
+     "parts": [
+      {
+       "part": 1,
+       "id": "Bi3oTO7BA70",
+       "title": "Security Governance: Alignment, Processes and Roles",
+       "seconds": 629,
+       "chapters": [
+        [
+         0,
+         "Security Governance: Alignment, Processes and Roles"
+        ],
+        [
+         104,
+         "Security Governance: Alignment, Processes and Roles, continued"
+        ],
+        [
+         117,
+         "Security Governance: Alignment, Processes and Roles, continued"
+        ],
+        [
+         146,
+         "Security Governance: Alignment, Processes and Roles, continued"
+        ],
+        [
+         201,
+         "Security Governance: Alignment, Processes and Roles, continued"
+        ],
+        [
+         250,
+         "Security Governance: Alignment, Processes and Roles, continued"
+        ],
+        [
+         270,
+         "Security Governance: Alignment, Processes and Roles, continued"
+        ],
+        [
+         304,
+         "Control Frameworks, Due Care and Due Diligence"
+        ],
+        [
+         327,
+         "Control Frameworks, Due Care and Due Diligence, continued"
+        ],
+        [
+         386,
+         "Control Frameworks, Due Care and Due Diligence, continued"
+        ],
+        [
+         418,
+         "Control Frameworks, Due Care and Due Diligence, continued"
+        ],
+        [
+         472,
+         "Cybercrime, Intellectual Property, Export Controls and Transborder Data"
+        ],
+        [
+         522,
+         "Cybercrime, Intellectual Property, Export Controls and Transborder Data, continued"
+        ],
+        [
+         573,
+         "Cybercrime, Intellectual Property, Export Controls and Transborder Data, continued"
+        ]
+       ],
+       "published": "2026-12-29T15:56:13Z",
+       "thumb": "img/modules/cissp/02-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "6e_aBEgRGUw",
+       "title": "Cybercrime, Intellectual Property, Export Controls and Transborder Data and Privacy Laws and Compliance Requirements, recall and recap",
+       "seconds": 648,
+       "chapters": [
+        [
+         0,
+         "Cybercrime, Intellectual Property, Export Controls and Transborder Data, continued"
+        ],
+        [
+         53,
+         "Privacy Laws and Compliance Requirements"
+        ],
+        [
+         101,
+         "Privacy Laws and Compliance Requirements, continued"
+        ],
+        [
+         137,
+         "Privacy Laws and Compliance Requirements, continued"
+        ],
+        [
+         157,
+         "Privacy Laws and Compliance Requirements, continued"
+        ]
+       ],
+       "published": "2026-12-29T15:56:39Z",
+       "thumb": "img/modules/cissp/02-2.jpg"
+      }
+     ],
+     "deck": "downloads/cissp/02-security-governance-principles-and-legal-and-regulatory-compliance.pptx",
+     "deck_kb": 202,
+     "seconds": 1277,
+     "words": 2657
+    },
+    {
+     "num": "03",
+     "slug": "03-investigation-types-and-policy-standards-procedures-and-guidelines",
+     "title": "Investigation Types and Policy, Standards, Procedures and Guidelines",
+     "desc": "The Four Investigation Types",
+     "parts": [
+      {
+       "part": 1,
+       "id": "xFc7Rz4jPio",
+       "title": "The Four Investigation Types",
+       "seconds": 577,
+       "chapters": [
+        [
+         0,
+         "The Four Investigation Types"
+        ],
+        [
+         97,
+         "The Four Investigation Types, continued"
+        ],
+        [
+         110,
+         "The Four Investigation Types, continued"
+        ],
+        [
+         148,
+         "The Four Investigation Types, continued"
+        ],
+        [
+         204,
+         "The Four Investigation Types, continued"
+        ],
+        [
+         254,
+         "Requirements for Handling Evidence and Conducting Investigations"
+        ],
+        [
+         294,
+         "Requirements for Handling Evidence and Conducting Investigations, continued"
+        ],
+        [
+         341,
+         "Requirements for Handling Evidence and Conducting Investigations, continued"
+        ],
+        [
+         389,
+         "Requirements for Handling Evidence and Conducting Investigations, continued"
+        ],
+        [
+         432,
+         "The Hierarchy of Governing Documents"
+        ],
+        [
+         484,
+         "The Hierarchy of Governing Documents, continued"
+        ],
+        [
+         521,
+         "The Hierarchy of Governing Documents, continued"
+        ]
+       ],
+       "published": "2026-12-29T15:58:33Z",
+       "thumb": "img/modules/cissp/03-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "iK2JOfqerq8",
+       "title": "Developing, Documenting and Implementing Policy, recall and recap",
+       "seconds": 562,
+       "chapters": [
+        [
+         0,
+         "Developing, Documenting and Implementing Policy"
+        ],
+        [
+         47,
+         "Developing, Documenting and Implementing Policy, continued"
+        ],
+        [
+         73,
+         "Developing, Documenting and Implementing Policy, continued"
+        ]
+       ],
+       "published": "2026-12-29T15:57:25Z",
+       "thumb": "img/modules/cissp/03-2.jpg"
+      }
+     ],
+     "deck": "downloads/cissp/03-investigation-types-and-policy-standards-procedures-and-guidelines.pptx",
+     "deck_kb": 237,
+     "seconds": 1139,
+     "words": 2291
+    },
+    {
+     "num": "04",
+     "slug": "04-business-continuity-requirements-and-personnel-security",
+     "title": "Business Continuity Requirements and Personnel Security",
+     "desc": "Business Continuity Requirements and the BIA",
+     "parts": [
+      {
+       "part": 1,
+       "id": "nL3j1TtXZak",
+       "title": "Business Continuity Requirements and the BIA",
+       "seconds": 583,
+       "chapters": [
+        [
+         0,
+         "Business Continuity Requirements and the BIA"
+        ],
+        [
+         104,
+         "Business Continuity Requirements and the BIA, continued"
+        ],
+        [
+         132,
+         "Business Continuity Requirements and the BIA, continued"
+        ],
+        [
+         154,
+         "Business Continuity Requirements and the BIA, continued"
+        ],
+        [
+         167,
+         "Business Continuity Requirements and the BIA, continued"
+        ],
+        [
+         222,
+         "Business Continuity Requirements and the BIA, continued"
+        ],
+        [
+         260,
+         "Business Continuity Requirements and the BIA, continued"
+        ],
+        [
+         311,
+         "External Dependencies"
+        ],
+        [
+         353,
+         "External Dependencies, continued"
+        ],
+        [
+         400,
+         "Personnel Security: Screening, Agreements, Onboarding, Transfers and Termination"
+        ],
+        [
+         443,
+         "Personnel Security: Screening, Agreements, Onboarding, Transfers and Termination, continued"
+        ],
+        [
+         488,
+         "Personnel Security: Screening, Agreements, Onboarding, Transfers and Termination, continued"
+        ],
+        [
+         525,
+         "Personnel Security: Screening, Agreements, Onboarding, Transfers and Termination, continued"
+        ]
+       ],
+       "published": "2026-12-29T15:57:39Z",
+       "thumb": "img/modules/cissp/04-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "WgWMnCbLaKs",
+       "title": "Vendor, Consultant and Contractor Agreements and Controls, recall and recap",
+       "seconds": 565,
+       "chapters": [
+        [
+         0,
+         "Vendor, Consultant and Contractor Agreements and Controls"
+        ],
+        [
+         45,
+         "Vendor, Consultant and Contractor Agreements and Controls, continued"
+        ],
+        [
+         65,
+         "Vendor, Consultant and Contractor Agreements and Controls, continued"
+        ]
+       ],
+       "published": "2026-12-29T15:58:02Z",
+       "thumb": "img/modules/cissp/04-2.jpg"
+      }
+     ],
+     "deck": "downloads/cissp/04-business-continuity-requirements-and-personnel-security.pptx",
+     "deck_kb": 187,
+     "seconds": 1148,
+     "words": 2525
+    },
+    {
+     "num": "05",
+     "slug": "05-risk-management-concepts",
+     "title": "Risk Management Concepts",
+     "desc": "Risk Basics: Threats, Vulnerabilities, Scope and Identification",
+     "parts": [
+      {
+       "part": 1,
+       "id": "88xzgSqirWQ",
+       "title": "Risk Basics: Threats, Vulnerabilities, Scope and Identification",
+       "seconds": 684,
+       "chapters": [
+        [
+         0,
+         "Risk Basics: Threats, Vulnerabilities, Scope and Identification"
+        ],
+        [
+         105,
+         "Risk Basics: Threats, Vulnerabilities, Scope and Identification, continued"
+        ],
+        [
+         119,
+         "Risk Basics: Threats, Vulnerabilities, Scope and Identification, continued"
+        ],
+        [
+         168,
+         "Risk Basics: Threats, Vulnerabilities, Scope and Identification, continued"
+        ],
+        [
+         211,
+         "Risk Basics: Threats, Vulnerabilities, Scope and Identification, continued"
+        ],
+        [
+         251,
+         "Risk Analysis and Assessment: Qualitative and Quantitative"
+        ],
+        [
+         300,
+         "Risk Analysis and Assessment: Qualitative and Quantitative, continued"
+        ],
+        [
+         335,
+         "Risk Analysis and Assessment: Qualitative and Quantitative, continued"
+        ],
+        [
+         361,
+         "Risk Analysis and Assessment: Qualitative and Quantitative, continued"
+        ],
+        [
+         404,
+         "Risk Analysis and Assessment: Qualitative and Quantitative, continued"
+        ],
+        [
+         442,
+         "Risk Response, Treatment and Controls"
+        ],
+        [
+         488,
+         "Risk Response, Treatment and Controls, continued"
+        ],
+        [
+         525,
+         "Risk Response, Treatment and Controls, continued"
+        ],
+        [
+         567,
+         "Risk Response, Treatment and Controls, continued"
+        ],
+        [
+         615,
+         "Risk Response, Treatment and Controls, continued"
+        ],
+        [
+         651,
+         "Control Assessments, Continuous Monitoring, Reporting and Improvement"
+        ]
+       ],
+       "published": "2026-12-29T15:58:35Z",
+       "thumb": "img/modules/cissp/05-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "CC39CSFzbS0",
+       "title": "Control Assessments, Continuous Monitoring, Reporting and Improvement, recall and recap",
+       "seconds": 628,
+       "chapters": [
+        [
+         0,
+         "Control Assessments, Continuous Monitoring, Reporting and Improvement, continued"
+        ],
+        [
+         43,
+         "Control Assessments, Continuous Monitoring, Reporting and Improvement, continued"
+        ],
+        [
+         97,
+         "Risk Frameworks"
+        ],
+        [
+         151,
+         "Risk Frameworks, continued"
+        ],
+        [
+         181,
+         "Risk Frameworks, continued"
+        ]
+       ],
+       "published": "2026-12-29T15:58:50Z",
+       "thumb": "img/modules/cissp/05-2.jpg"
+      }
+     ],
+     "deck": "downloads/cissp/05-risk-management-concepts.pptx",
+     "deck_kb": 234,
+     "seconds": 1312,
+     "words": 2687
+    },
+    {
+     "num": "06",
+     "slug": "06-threat-modeling-supply-chain-risk-and-security-awareness",
+     "title": "Threat Modeling, Supply Chain Risk and Security Awareness",
+     "desc": "Threat Modeling Concepts",
+     "parts": [
+      {
+       "part": 1,
+       "id": "eSqHfSETKmM",
+       "title": "Threat Modeling Concepts",
+       "seconds": 560,
+       "chapters": [
+        [
+         0,
+         "Threat Modeling Concepts"
+        ],
+        [
+         105,
+         "Threat Modeling Concepts, continued"
+        ],
+        [
+         114,
+         "Threat Modeling Concepts, continued"
+        ],
+        [
+         156,
+         "Threat Modeling Concepts, continued"
+        ],
+        [
+         198,
+         "Threat Modeling Methodologies"
+        ],
+        [
+         246,
+         "Threat Modeling Methodologies, continued"
+        ],
+        [
+         294,
+         "Threat Modeling Methodologies, continued"
+        ],
+        [
+         340,
+         "Supply Chain Risk Management (SCRM)"
+        ],
+        [
+         366,
+         "Supply Chain Risk Management (SCRM), continued"
+        ],
+        [
+         422,
+         "Supply Chain Risk Management (SCRM), continued"
+        ],
+        [
+         463,
+         "Supply Chain Risk Management (SCRM), continued"
+        ],
+        [
+         514,
+         "Security Awareness, Education and Training Program"
+        ]
+       ],
+       "published": "2026-12-29T15:59:04Z",
+       "thumb": "img/modules/cissp/06-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "RXIvVT2KCnU",
+       "title": "Security Awareness, Education and Training Program, recall and recap",
+       "seconds": 605,
+       "chapters": [
+        [
+         0,
+         "Security Awareness, Education and Training Program, continued"
+        ],
+        [
+         52,
+         "Security Awareness, Education and Training Program, continued"
+        ],
+        [
+         92,
+         "Security Awareness, Education and Training Program, continued"
+        ]
+       ],
+       "published": "2026-12-29T15:59:33Z",
+       "thumb": "img/modules/cissp/06-2.jpg"
+      }
+     ],
+     "deck": "downloads/cissp/06-threat-modeling-supply-chain-risk-and-security-awareness.pptx",
+     "deck_kb": 220,
+     "seconds": 1165,
+     "words": 2361
+    },
+    {
+     "num": "07",
+     "slug": "07-information-classification-handling-and-secure-provisioning",
+     "title": "Information Classification, Handling and Secure Provisioning",
+     "desc": "Data Classification and Asset Classification",
+     "parts": [
+      {
+       "part": 1,
+       "id": "xBdVywQkalY",
+       "title": "Data Classification and Asset Classification",
+       "seconds": 594,
+       "chapters": [
+        [
+         0,
+         "Data Classification and Asset Classification"
+        ],
+        [
+         96,
+         "Data Classification and Asset Classification, continued"
+        ],
+        [
+         110,
+         "Data Classification and Asset Classification, continued"
+        ],
+        [
+         141,
+         "Data Classification and Asset Classification, continued"
+        ],
+        [
+         195,
+         "Data Classification and Asset Classification, continued"
+        ],
+        [
+         224,
+         "Data Classification and Asset Classification, continued"
+        ],
+        [
+         275,
+         "Handling Requirements: Physical and Digital"
+        ],
+        [
+         318,
+         "Handling Requirements: Physical and Digital, continued"
+        ],
+        [
+         355,
+         "Handling Requirements: Physical and Digital, continued"
+        ],
+        [
+         403,
+         "Secure Media Destruction and Data Encryption"
+        ],
+        [
+         431,
+         "Secure Media Destruction and Data Encryption, continued"
+        ],
+        [
+         479,
+         "Secure Media Destruction and Data Encryption, continued"
+        ],
+        [
+         539,
+         "Secure Media Destruction and Data Encryption, continued"
+        ]
+       ],
+       "published": "2026-12-29T15:59:55Z",
+       "thumb": "img/modules/cissp/07-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "6hXhGM0JYbI",
+       "title": "Secure Provisioning: Ownership, Inventory and Asset Management, recall and recap",
+       "seconds": 580,
+       "chapters": [
+        [
+         0,
+         "Secure Provisioning: Ownership, Inventory and Asset Management"
+        ],
+        [
+         46,
+         "Secure Provisioning: Ownership, Inventory and Asset Management, continued"
+        ],
+        [
+         74,
+         "Secure Provisioning: Ownership, Inventory and Asset Management, continued"
+        ],
+        [
+         108,
+         "Secure Provisioning: Ownership, Inventory and Asset Management, continued"
+        ]
+       ],
+       "published": "2026-12-29T16:00:25Z",
+       "thumb": "img/modules/cissp/07-2.jpg"
+      }
+     ],
+     "deck": "downloads/cissp/07-information-classification-handling-and-secure-provisioning.pptx",
+     "deck_kb": 205,
+     "seconds": 1174,
+     "words": 2405
+    },
+    {
+     "num": "08",
+     "slug": "08-data-lifecycle-asset-management-and-data-security-controls",
+     "title": "Data Lifecycle, Asset Management and Data Security Controls",
+     "desc": "The Data Lifecycle, Policy and Roles",
+     "parts": [
+      {
+       "part": 1,
+       "id": "9poUfX-VaL4",
+       "title": "The Data Lifecycle, Policy and Roles",
+       "seconds": 634,
+       "chapters": [
+        [
+         0,
+         "The Data Lifecycle, Policy and Roles"
+        ],
+        [
+         96,
+         "The Data Lifecycle, Policy and Roles, continued"
+        ],
+        [
+         107,
+         "The Data Lifecycle, Policy and Roles, continued"
+        ],
+        [
+         156,
+         "The Data Lifecycle, Policy and Roles, continued"
+        ],
+        [
+         201,
+         "The Data Lifecycle, Policy and Roles, continued"
+        ],
+        [
+         237,
+         "Retention, Remanence and Destruction"
+        ],
+        [
+         265,
+         "Retention, Remanence and Destruction, continued"
+        ],
+        [
+         292,
+         "Retention, Remanence and Destruction, continued"
+        ],
+        [
+         354,
+         "Retention, Remanence and Destruction, continued"
+        ],
+        [
+         411,
+         "Asset Management, End of Life and End of Support"
+        ],
+        [
+         441,
+         "Asset Management, End of Life and End of Support, continued"
+        ],
+        [
+         487,
+         "Asset Management, End of Life and End of Support, continued"
+        ],
+        [
+         521,
+         "Asset Management, End of Life and End of Support, continued"
+        ],
+        [
+         556,
+         "Data Security Controls and Compliance Requirements"
+        ],
+        [
+         604,
+         "Data Security Controls and Compliance Requirements, continued"
+        ]
+       ],
+       "published": "2026-12-29T16:00:40Z",
+       "thumb": "img/modules/cissp/08-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "oNeZmnCak20",
+       "title": "Data Security Controls and Compliance Requirements, recall and recap",
+       "seconds": 597,
+       "chapters": [
+        [
+         0,
+         "Data Security Controls and Compliance Requirements, continued"
+        ],
+        [
+         33,
+         "Data Security Controls and Compliance Requirements, continued"
+        ],
+        [
+         69,
+         "Data Security Controls and Compliance Requirements, continued"
+        ],
+        [
+         99,
+         "Data Security Controls and Compliance Requirements, continued"
+        ]
+       ],
+       "published": "2026-12-29T16:01:02Z",
+       "thumb": "img/modules/cissp/08-2.jpg"
+      }
+     ],
+     "deck": "downloads/cissp/08-data-lifecycle-asset-management-and-data-security-controls.pptx",
+     "deck_kb": 210,
+     "seconds": 1231,
+     "words": 2633
+    },
+    {
+     "num": "09",
+     "slug": "09-secure-design-principles-and-security-models",
+     "title": "Secure Design Principles and Security Models",
+     "desc": "Core Secure Design Principles",
+     "parts": [
+      {
+       "part": 1,
+       "id": "RhBeruSuufc",
+       "title": "Core Secure Design Principles",
+       "seconds": 635,
+       "chapters": [
+        [
+         0,
+         "Core Secure Design Principles"
+        ],
+        [
+         88,
+         "Core Secure Design Principles, continued"
+        ],
+        [
+         100,
+         "Core Secure Design Principles, continued"
+        ],
+        [
+         139,
+         "Core Secure Design Principles, continued"
+        ],
+        [
+         160,
+         "Core Secure Design Principles, continued"
+        ],
+        [
+         190,
+         "Core Secure Design Principles, continued"
+        ],
+        [
+         232,
+         "Core Secure Design Principles, continued"
+        ],
+        [
+         268,
+         "Zero Trust, SASE, Shared Responsibility and Privacy"
+        ],
+        [
+         323,
+         "Zero Trust, SASE, Shared Responsibility and Privacy, continued"
+        ],
+        [
+         364,
+         "Zero Trust, SASE, Shared Responsibility and Privacy, continued"
+        ],
+        [
+         396,
+         "Zero Trust, SASE, Shared Responsibility and Privacy, continued"
+        ],
+        [
+         442,
+         "Zero Trust, SASE, Shared Responsibility and Privacy, continued"
+        ],
+        [
+         498,
+         "Security Models: The Foundations"
+        ],
+        [
+         522,
+         "Security Models: The Foundations, continued"
+        ],
+        [
+         558,
+         "Security Models: The Foundations, continued"
+        ],
+        [
+         582,
+         "Security Models: The Foundations, continued"
+        ]
+       ],
+       "published": "2026-12-29T16:01:36Z",
+       "thumb": "img/modules/cissp/09-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "fYrhnZ2fqvk",
+       "title": "Security Models: The Foundations and Commercial, Conflict and Rights Models, recall and recap",
+       "seconds": 653,
+       "chapters": [
+        [
+         0,
+         "Security Models: The Foundations, continued"
+        ],
+        [
+         30,
+         "Commercial, Conflict and Rights Models"
+        ],
+        [
+         76,
+         "Commercial, Conflict and Rights Models, continued"
+        ],
+        [
+         101,
+         "Commercial, Conflict and Rights Models, continued"
+        ],
+        [
+         123,
+         "Commercial, Conflict and Rights Models, continued"
+        ],
+        [
+         153,
+         "Commercial, Conflict and Rights Models, continued"
+        ]
+       ],
+       "published": "2026-12-29T16:02:05Z",
+       "thumb": "img/modules/cissp/09-2.jpg"
+      }
+     ],
+     "deck": "downloads/cissp/09-secure-design-principles-and-security-models.pptx",
+     "deck_kb": 260,
+     "seconds": 1288,
+     "words": 2648
+    },
+    {
+     "num": "10",
+     "slug": "10-selecting-controls-and-system-security-capabilities",
+     "title": "Selecting Controls and System Security Capabilities",
+     "desc": "Selecting Controls from System Security Requirements",
+     "parts": [
+      {
+       "part": 1,
+       "id": "u4PZEcMnZhw",
+       "title": "Selecting Controls from System Security Requirements",
+       "seconds": 647,
+       "chapters": [
+        [
+         0,
+         "Selecting Controls from System Security Requirements"
+        ],
+        [
+         87,
+         "Selecting Controls from System Security Requirements, continued"
+        ],
+        [
+         99,
+         "Selecting Controls from System Security Requirements, continued"
+        ],
+        [
+         121,
+         "Selecting Controls from System Security Requirements, continued"
+        ],
+        [
+         180,
+         "Selecting Controls from System Security Requirements, continued"
+        ],
+        [
+         224,
+         "Selecting Controls from System Security Requirements, continued"
+        ],
+        [
+         266,
+         "Selecting Controls from System Security Requirements, continued"
+        ],
+        [
+         323,
+         "Memory Protection"
+        ],
+        [
+         364,
+         "Memory Protection, continued"
+        ],
+        [
+         387,
+         "Memory Protection, continued"
+        ],
+        [
+         433,
+         "TPM, HSM and Secure Boot"
+        ],
+        [
+         478,
+         "TPM, HSM and Secure Boot, continued"
+        ],
+        [
+         525,
+         "TPM, HSM and Secure Boot, continued"
+        ],
+        [
+         598,
+         "Trusted Computing Base, Reference Monitor and Trusted Platforms"
+        ]
+       ],
+       "published": "2026-12-29T16:02:23Z",
+       "thumb": "img/modules/cissp/10-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "Xr69yWvTGKY",
+       "title": "Trusted Computing Base, Reference Monitor and Trusted Platforms, recall and recap",
+       "seconds": 653,
+       "chapters": [
+        [
+         0,
+         "Trusted Computing Base, Reference Monitor and Trusted Platforms, continued"
+        ],
+        [
+         43,
+         "Trusted Computing Base, Reference Monitor and Trusted Platforms, continued"
+        ],
+        [
+         89,
+         "Encryption and Decryption as a System Capability"
+        ],
+        [
+         137,
+         "Encryption and Decryption as a System Capability, continued"
+        ],
+        [
+         180,
+         "Encryption and Decryption as a System Capability, continued"
+        ]
+       ],
+       "published": "2026-12-29T16:02:36Z",
+       "thumb": "img/modules/cissp/10-2.jpg"
+      }
+     ],
+     "deck": "downloads/cissp/10-selecting-controls-and-system-security-capabilities.pptx",
+     "deck_kb": 181,
+     "seconds": 1300,
+     "words": 2767
+    },
+    {
+     "num": "11",
+     "slug": "11-vulnerabilities-of-architectures-designs-and-solution-elements",
+     "title": "Vulnerabilities of Architectures, Designs and Solution Elements",
+     "desc": "Clients, Servers, Databases and Cryptographic Systems",
+     "parts": [
+      {
+       "part": 1,
+       "id": "Tt1b-8wgrbs",
+       "title": "Clients, Servers, Databases and Cryptographic Systems",
+       "seconds": 748,
+       "chapters": [
+        [
+         0,
+         "Clients, Servers, Databases and Cryptographic Systems"
+        ],
+        [
+         103,
+         "Clients, Servers, Databases and Cryptographic Systems, continued"
+        ],
+        [
+         116,
+         "Clients, Servers, Databases and Cryptographic Systems, continued"
+        ],
+        [
+         155,
+         "Clients, Servers, Databases and Cryptographic Systems, continued"
+        ],
+        [
+         194,
+         "Clients, Servers, Databases and Cryptographic Systems, continued"
+        ],
+        [
+         238,
+         "Clients, Servers, Databases and Cryptographic Systems, continued"
+        ],
+        [
+         291,
+         "Operational Technology, IoT, Embedded and Autonomous Systems"
+        ],
+        [
+         340,
+         "Operational Technology, IoT, Embedded and Autonomous Systems, continued"
+        ],
+        [
+         393,
+         "Operational Technology, IoT, Embedded and Autonomous Systems, continued"
+        ],
+        [
+         452,
+         "Operational Technology, IoT, Embedded and Autonomous Systems, continued"
+        ],
+        [
+         500,
+         "Cloud, Distributed, Microservices, Containers and Serverless"
+        ],
+        [
+         535,
+         "Cloud, Distributed, Microservices, Containers and Serverless, continued"
+        ],
+        [
+         575,
+         "Cloud, Distributed, Microservices, Containers and Serverless, continued"
+        ],
+        [
+         617,
+         "Cloud, Distributed, Microservices, Containers and Serverless, continued"
+        ],
+        [
+         652,
+         "Cloud, Distributed, Microservices, Containers and Serverless, continued"
+        ],
+        [
+         707,
+         "Virtualized, Edge, High-Performance Computing, Supply Chain and Quantum"
+        ]
+       ],
+       "published": "2026-12-29T16:03:01Z",
+       "thumb": "img/modules/cissp/11-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "XOELhaRXfqA",
+       "title": "Virtualized, Edge, High-Performance Computing, Supply Chain and Quantum, recall and recap",
+       "seconds": 665,
+       "chapters": [
+        [
+         0,
+         "Virtualized, Edge, High-Performance Computing, Supply Chain and Quantum, continued"
+        ],
+        [
+         42,
+         "Virtualized, Edge, High-Performance Computing, Supply Chain and Quantum, continued"
+        ],
+        [
+         66,
+         "Virtualized, Edge, High-Performance Computing, Supply Chain and Quantum, continued"
+        ],
+        [
+         108,
+         "Virtualized, Edge, High-Performance Computing, Supply Chain and Quantum, continued"
+        ],
+        [
+         148,
+         "Virtualized, Edge, High-Performance Computing, Supply Chain and Quantum, continued"
+        ]
+       ],
+       "published": "2026-12-29T16:03:34Z",
+       "thumb": "img/modules/cissp/11-2.jpg"
+      }
+     ],
+     "deck": "downloads/cissp/11-vulnerabilities-of-architectures-designs-and-solution-elements.pptx",
+     "deck_kb": 270,
+     "seconds": 1413,
+     "words": 2792
+    },
+    {
+     "num": "12",
+     "slug": "12-cryptographic-solutions",
+     "title": "Cryptographic Solutions",
+     "desc": "Goals, Terms and How the Methods Fit Together",
+     "parts": [
+      {
+       "part": 1,
+       "id": "qYV02tyktxE",
+       "title": "Goals, Terms and How the Methods Fit Together",
+       "seconds": 623,
+       "chapters": [
+        [
+         0,
+         "Goals, Terms and How the Methods Fit Together"
+        ],
+        [
+         114,
+         "Goals, Terms and How the Methods Fit Together, continued"
+        ],
+        [
+         128,
+         "Goals, Terms and How the Methods Fit Together, continued"
+        ],
+        [
+         202,
+         "The Cryptographic Life Cycle"
+        ],
+        [
+         218,
+         "The Cryptographic Life Cycle, continued"
+        ],
+        [
+         284,
+         "Cryptographic Methods"
+        ],
+        [
+         304,
+         "Cryptographic Methods, continued"
+        ],
+        [
+         340,
+         "Cryptographic Methods, continued"
+        ],
+        [
+         391,
+         "Cryptographic Methods, continued"
+        ],
+        [
+         426,
+         "Cryptographic Methods, continued"
+        ],
+        [
+         458,
+         "Cryptographic Methods, continued"
+        ],
+        [
+         511,
+         "Digital Signatures, MACs, Certificates and PKI"
+        ],
+        [
+         540,
+         "Digital Signatures, MACs, Certificates and PKI, continued"
+        ],
+        [
+         581,
+         "Digital Signatures, MACs, Certificates and PKI, continued"
+        ]
+       ],
+       "published": "2026-12-29T16:04:17Z",
+       "thumb": "img/modules/cissp/12-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "98ku0buoAxc",
+       "title": "Digital Signatures, MACs, Certificates and PKI and Key Management Practices, recall and recap",
+       "seconds": 585,
+       "chapters": [
+        [
+         0,
+         "Digital Signatures, MACs, Certificates and PKI, continued"
+        ],
+        [
+         44,
+         "Key Management Practices"
+        ],
+        [
+         88,
+         "Key Management Practices, continued"
+        ],
+        [
+         105,
+         "Key Management Practices, continued"
+        ]
+       ],
+       "published": "2026-12-29T16:14:14Z",
+       "thumb": "img/modules/cissp/12-2.jpg"
+      }
+     ],
+     "deck": "downloads/cissp/12-cryptographic-solutions.pptx",
+     "deck_kb": 235,
+     "seconds": 1208,
+     "words": 2716
+    },
+    {
+     "num": "13",
+     "slug": "13-cryptanalytic-attacks-site-and-facility-security-and-the-system-lifecycle",
+     "title": "Cryptanalytic Attacks, Site and Facility Security and the System Lifecycle",
+     "desc": "Attacks on Cryptography Itself",
+     "parts": [
+      {
+       "part": 1,
+       "id": "0I6sgNJFhOo",
+       "title": "Attacks on Cryptography Itself",
+       "seconds": 659,
+       "chapters": [
+        [
+         0,
+         "Attacks on Cryptography Itself"
+        ],
+        [
+         88,
+         "Attacks on Cryptography Itself, continued"
+        ],
+        [
+         101,
+         "Attacks on Cryptography Itself, continued"
+        ],
+        [
+         154,
+         "Attacks on Cryptography Itself, continued"
+        ],
+        [
+         202,
+         "Attacks on Cryptography Itself, continued"
+        ],
+        [
+         213,
+         "Attacks on Cryptography Itself, continued"
+        ],
+        [
+         238,
+         "Attacks on Credentials, Sessions and Systems"
+        ],
+        [
+         285,
+         "Attacks on Credentials, Sessions and Systems, continued"
+        ],
+        [
+         323,
+         "Attacks on Credentials, Sessions and Systems, continued"
+        ],
+        [
+         353,
+         "Attacks on Credentials, Sessions and Systems, continued"
+        ],
+        [
+         394,
+         "Site and Facility Security: Principles and Controls"
+        ],
+        [
+         444,
+         "Site and Facility Security: Principles and Controls, continued"
+        ],
+        [
+         485,
+         "Site and Facility Security: Principles and Controls, continued"
+        ],
+        [
+         514,
+         "Site and Facility Security: Principles and Controls, continued"
+        ],
+        [
+         551,
+         "Environmental Issues, Fire and Power"
+        ],
+        [
+         577,
+         "Environmental Issues, Fire and Power, continued"
+        ],
+        [
+         634,
+         "Environmental Issues, Fire and Power, continued"
+        ]
+       ],
+       "published": "2026-12-29T16:04:43Z",
+       "thumb": "img/modules/cissp/13-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "qagM6WgR11o",
+       "title": "Environmental Issues, Fire and Power and Managing the Information System Lifecycle, recall and recap",
+       "seconds": 627,
+       "chapters": [
+        [
+         0,
+         "Environmental Issues, Fire and Power, continued"
+        ],
+        [
+         52,
+         "Managing the Information System Lifecycle"
+        ],
+        [
+         99,
+         "Managing the Information System Lifecycle, continued"
+        ],
+        [
+         147,
+         "Managing the Information System Lifecycle, continued"
+        ]
+       ],
+       "published": "2026-12-29T16:05:07Z",
+       "thumb": "img/modules/cissp/13-2.jpg"
+      }
+     ],
+     "deck": "downloads/cissp/13-cryptanalytic-attacks-site-and-facility-security-and-the-system-lifecycle.pptx",
+     "deck_kb": 234,
+     "seconds": 1286,
+     "words": 2528
+    },
+    {
+     "num": "14",
+     "slug": "14-secure-network-architecture-and-design",
+     "title": "Secure Network Architecture and Design",
+     "desc": "The OSI and TCP/IP Models and IP Addressing",
+     "parts": [
+      {
+       "part": 1,
+       "id": "LEX0Q4pj7m4",
+       "title": "The OSI and TCP/IP Models and IP Addressing",
+       "seconds": 722,
+       "chapters": [
+        [
+         0,
+         "The OSI and TCP/IP Models and IP Addressing"
+        ],
+        [
+         103,
+         "The OSI and TCP/IP Models and IP Addressing, continued"
+        ],
+        [
+         117,
+         "The OSI and TCP/IP Models and IP Addressing, continued"
+        ],
+        [
+         207,
+         "The OSI and TCP/IP Models and IP Addressing, continued"
+        ],
+        [
+         240,
+         "The OSI and TCP/IP Models and IP Addressing, continued"
+        ],
+        [
+         288,
+         "Secure Protocols, Multilayer Protocols and Converged Protocols"
+        ],
+        [
+         332,
+         "Secure Protocols, Multilayer Protocols and Converged Protocols, continued"
+        ],
+        [
+         393,
+         "Secure Protocols, Multilayer Protocols and Converged Protocols, continued"
+        ],
+        [
+         434,
+         "Secure Protocols, Multilayer Protocols and Converged Protocols, continued"
+        ],
+        [
+         469,
+         "Architecture, Traffic Flows, Segmentation and Edge"
+        ],
+        [
+         508,
+         "Architecture, Traffic Flows, Segmentation and Edge, continued"
+        ],
+        [
+         555,
+         "Architecture, Traffic Flows, Segmentation and Edge, continued"
+        ],
+        [
+         612,
+         "Architecture, Traffic Flows, Segmentation and Edge, continued"
+        ],
+        [
+         665,
+         "Wireless, Cellular and Satellite Networks"
+        ]
+       ],
+       "published": "2026-12-29T16:05:30Z",
+       "thumb": "img/modules/cissp/14-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "t68LevZUMmU",
+       "title": "Wireless, Cellular and Satellite Networks, recall and recap",
+       "seconds": 700,
+       "chapters": [
+        [
+         0,
+         "Wireless, Cellular and Satellite Networks, continued"
+        ],
+        [
+         49,
+         "Wireless, Cellular and Satellite Networks, continued"
+        ],
+        [
+         77,
+         "CDN, SDN, VPC, Monitoring and Software-Defined Security"
+        ],
+        [
+         106,
+         "CDN, SDN, VPC, Monitoring and Software-Defined Security, continued"
+        ],
+        [
+         152,
+         "CDN, SDN, VPC, Monitoring and Software-Defined Security, continued"
+        ],
+        [
+         207,
+         "CDN, SDN, VPC, Monitoring and Software-Defined Security, continued"
+        ]
+       ],
+       "published": "2026-12-29T16:05:43Z",
+       "thumb": "img/modules/cissp/14-2.jpg"
+      }
+     ],
+     "deck": "downloads/cissp/14-secure-network-architecture-and-design.pptx",
+     "deck_kb": 244,
+     "seconds": 1422,
+     "words": 3187
+    },
+    {
+     "num": "15",
+     "slug": "15-securing-network-components",
+     "title": "Securing Network Components",
+     "desc": "Network Components and Where Security Fits",
+     "parts": [
+      {
+       "part": 1,
+       "id": "13y_Gwpi3t4",
+       "title": "Network Components and Where Security Fits",
+       "seconds": 633,
+       "chapters": [
+        [
+         0,
+         "Network Components and Where Security Fits"
+        ],
+        [
+         92,
+         "Network Components and Where Security Fits, continued"
+        ],
+        [
+         104,
+         "Network Components and Where Security Fits, continued"
+        ],
+        [
+         139,
+         "Network Components and Where Security Fits, continued"
+        ],
+        [
+         173,
+         "Network Components and Where Security Fits, continued"
+        ],
+        [
+         210,
+         "Operation of Infrastructure: Redundant Power, Warranty and Support"
+        ],
+        [
+         253,
+         "Operation of Infrastructure: Redundant Power, Warranty and Support, continued"
+        ],
+        [
+         285,
+         "Operation of Infrastructure: Redundant Power, Warranty and Support, continued"
+        ],
+        [
+         334,
+         "Transmission Media"
+        ],
+        [
+         389,
+         "Transmission Media, continued"
+        ],
+        [
+         434,
+         "Transmission Media, continued"
+        ],
+        [
+         480,
+         "Network Access Control (NAC)"
+        ],
+        [
+         510,
+         "Network Access Control (NAC), continued"
+        ],
+        [
+         539,
+         "Network Access Control (NAC), continued"
+        ],
+        [
+         584,
+         "Network Access Control (NAC), continued"
+        ]
+       ],
+       "published": "2026-12-29T16:06:04Z",
+       "thumb": "img/modules/cissp/15-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "zQ8_dDaXiUM",
+       "title": "Endpoint Security, recall and recap",
+       "seconds": 572,
+       "chapters": [
+        [
+         0,
+         "Endpoint Security"
+        ],
+        [
+         20,
+         "Endpoint Security, continued"
+        ],
+        [
+         54,
+         "Endpoint Security, continued"
+        ],
+        [
+         83,
+         "Endpoint Security, continued"
+        ]
+       ],
+       "published": "2026-12-29T16:06:33Z",
+       "thumb": "img/modules/cissp/15-2.jpg"
+      }
+     ],
+     "deck": "downloads/cissp/15-securing-network-components.pptx",
+     "deck_kb": 263,
+     "seconds": 1205,
+     "words": 2608
+    },
+    {
+     "num": "16",
+     "slug": "16-secure-communication-channels",
+     "title": "Secure Communication Channels",
+     "desc": "Voice, Video and Collaboration",
+     "parts": [
+      {
+       "part": 1,
+       "id": "55BrYq0mDt0",
+       "title": "Voice, Video and Collaboration",
+       "seconds": 541,
+       "chapters": [
+        [
+         0,
+         "Voice, Video and Collaboration"
+        ],
+        [
+         94,
+         "Voice, Video and Collaboration, continued"
+        ],
+        [
+         104,
+         "Voice, Video and Collaboration, continued"
+        ],
+        [
+         156,
+         "Voice, Video and Collaboration, continued"
+        ],
+        [
+         193,
+         "Voice, Video and Collaboration, continued"
+        ],
+        [
+         224,
+         "Voice, Video and Collaboration, continued"
+        ],
+        [
+         268,
+         "Remote Access"
+        ],
+        [
+         308,
+         "Remote Access, continued"
+        ],
+        [
+         338,
+         "Remote Access, continued"
+        ],
+        [
+         374,
+         "Remote Access, continued"
+        ],
+        [
+         403,
+         "Remote Access, continued"
+        ],
+        [
+         456,
+         "Data Communications"
+        ],
+        [
+         496,
+         "Data Communications, continued"
+        ]
+       ],
+       "published": "2026-12-29T16:06:52Z",
+       "thumb": "img/modules/cissp/16-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "RcsXmnFg-2s",
+       "title": "Data Communications and Third-Party Connectivity, recall and recap",
+       "seconds": 597,
+       "chapters": [
+        [
+         0,
+         "Data Communications, continued"
+        ],
+        [
+         49,
+         "Third-Party Connectivity"
+        ],
+        [
+         72,
+         "Third-Party Connectivity, continued"
+        ],
+        [
+         123,
+         "Third-Party Connectivity, continued"
+        ]
+       ],
+       "published": "2026-12-29T16:07:15Z",
+       "thumb": "img/modules/cissp/16-2.jpg"
+      }
+     ],
+     "deck": "downloads/cissp/16-secure-communication-channels.pptx",
+     "deck_kb": 198,
+     "seconds": 1138,
+     "words": 2529
+    },
+    {
+     "num": "17",
+     "slug": "17-physical-and-logical-access-identification-and-authentication",
+     "title": "Physical and Logical Access, Identification and Authentication",
+     "desc": "Managing Physical and Logical Access",
+     "parts": [
+      {
+       "part": 1,
+       "id": "BkWRxxfZ7yg",
+       "title": "Managing Physical and Logical Access",
+       "seconds": 624,
+       "chapters": [
+        [
+         0,
+         "Managing Physical and Logical Access"
+        ],
+        [
+         97,
+         "Managing Physical and Logical Access, continued"
+        ],
+        [
+         108,
+         "Managing Physical and Logical Access, continued"
+        ],
+        [
+         163,
+         "Managing Physical and Logical Access, continued"
+        ],
+        [
+         205,
+         "Managing Physical and Logical Access, continued"
+        ],
+        [
+         241,
+         "Identification, Authentication, AAA and Identity Establishment"
+        ],
+        [
+         283,
+         "Identification, Authentication, AAA and Identity Establishment, continued"
+        ],
+        [
+         328,
+         "Identification, Authentication, AAA and Identity Establishment, continued"
+        ],
+        [
+         371,
+         "Identification, Authentication, AAA and Identity Establishment, continued"
+        ],
+        [
+         432,
+         "Authentication Factors, MFA and Credentials"
+        ],
+        [
+         486,
+         "Authentication Factors, MFA and Credentials, continued"
+        ],
+        [
+         543,
+         "Authentication Factors, MFA and Credentials, continued"
+        ],
+        [
+         596,
+         "Biometrics and Passwordless Authentication"
+        ]
+       ],
+       "published": "2026-12-29T16:07:33Z",
+       "thumb": "img/modules/cissp/17-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "UvpCiYW2FeM",
+       "title": "Biometrics and Passwordless Authentication, recall and recap",
+       "seconds": 567,
+       "chapters": [
+        [
+         0,
+         "Biometrics and Passwordless Authentication, continued"
+        ],
+        [
+         32,
+         "Biometrics and Passwordless Authentication, continued"
+        ],
+        [
+         91,
+         "Biometrics and Passwordless Authentication, continued"
+        ]
+       ],
+       "published": "2026-12-29T16:08:01Z",
+       "thumb": "img/modules/cissp/17-2.jpg"
+      }
+     ],
+     "deck": "downloads/cissp/17-physical-and-logical-access-identification-and-authentication.pptx",
+     "deck_kb": 192,
+     "seconds": 1191,
+     "words": 2514
+    },
+    {
+     "num": "18",
+     "slug": "18-federated-identity-authorization-mechanisms-and-access-control-models",
+     "title": "Federated Identity, Authorization Mechanisms and Access Control Models",
+     "desc": "Federated Identity with a Third-Party Service",
+     "parts": [
+      {
+       "part": 1,
+       "id": "zqH9OGiH3hg",
+       "title": "Federated Identity with a Third-Party Service",
+       "seconds": 602,
+       "chapters": [
+        [
+         0,
+         "Federated Identity with a Third-Party Service"
+        ],
+        [
+         92,
+         "Federated Identity with a Third-Party Service, continued"
+        ],
+        [
+         104,
+         "Federated Identity with a Third-Party Service, continued"
+        ],
+        [
+         159,
+         "Federated Identity with a Third-Party Service, continued"
+        ],
+        [
+         218,
+         "Federated Identity with a Third-Party Service, continued"
+        ],
+        [
+         258,
+         "Federation Protocols: SAML, OIDC and OAuth"
+        ],
+        [
+         300,
+         "Federation Protocols: SAML, OIDC and OAuth, continued"
+        ],
+        [
+         321,
+         "Federation Protocols: SAML, OIDC and OAuth, continued"
+        ],
+        [
+         357,
+         "Federation Protocols: SAML, OIDC and OAuth, continued"
+        ],
+        [
+         404,
+         "Authorization and Access Control Models"
+        ],
+        [
+         472,
+         "Authorization and Access Control Models, continued"
+        ],
+        [
+         504,
+         "Authorization and Access Control Models, continued"
+        ],
+        [
+         530,
+         "Authorization and Access Control Models, continued"
+        ],
+        [
+         567,
+         "Authorization and Access Control Models, continued"
+        ]
+       ],
+       "published": "2026-12-29T16:08:16Z",
+       "thumb": "img/modules/cissp/18-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "FlfBRHQcIfc",
+       "title": "Authorization and Access Control Models and Access Policy Enforcement and Zero Trust, recall and recap",
+       "seconds": 583,
+       "chapters": [
+        [
+         0,
+         "Authorization and Access Control Models, continued"
+        ],
+        [
+         46,
+         "Access Policy Enforcement and Zero Trust"
+        ],
+        [
+         85,
+         "Access Policy Enforcement and Zero Trust, continued"
+        ],
+        [
+         124,
+         "Access Policy Enforcement and Zero Trust, continued"
+        ]
+       ],
+       "published": "2026-12-29T16:08:34Z",
+       "thumb": "img/modules/cissp/18-2.jpg"
+      }
+     ],
+     "deck": "downloads/cissp/18-federated-identity-authorization-mechanisms-and-access-control-models.pptx",
+     "deck_kb": 235,
+     "seconds": 1185,
+     "words": 2578
+    },
+    {
+     "num": "19",
+     "slug": "19-the-provisioning-lifecycle-and-authentication-and-authorization-systems",
+     "title": "The Provisioning Lifecycle and Authentication and Authorization Systems",
+     "desc": "Authentication and Authorization Systems: Kerberos and SSO",
+     "parts": [
+      {
+       "part": 1,
+       "id": "f8JzSTjjJZQ",
+       "title": "Authentication and Authorization Systems: Kerberos and SSO",
+       "seconds": 579,
+       "chapters": [
+        [
+         0,
+         "Authentication and Authorization Systems: Kerberos and SSO"
+        ],
+        [
+         113,
+         "Authentication and Authorization Systems: Kerberos and SSO, continued"
+        ],
+        [
+         126,
+         "Authentication and Authorization Systems: Kerberos and SSO, continued"
+        ],
+        [
+         182,
+         "Authentication and Authorization Systems: Kerberos and SSO, continued"
+        ],
+        [
+         233,
+         "Authentication and Authorization Systems: Kerberos and SSO, continued"
+        ],
+        [
+         293,
+         "RADIUS, TACACS+ and Network Access"
+        ],
+        [
+         346,
+         "RADIUS, TACACS+ and Network Access, continued"
+        ],
+        [
+         372,
+         "RADIUS, TACACS+ and Network Access, continued"
+        ],
+        [
+         421,
+         "RADIUS, TACACS+ and Network Access, continued"
+        ],
+        [
+         457,
+         "Provisioning, Deprovisioning and Role Changes"
+        ],
+        [
+         476,
+         "Provisioning, Deprovisioning and Role Changes, continued"
+        ],
+        [
+         529,
+         "Provisioning, Deprovisioning and Role Changes, continued"
+        ]
+       ],
+       "published": "2026-12-29T16:08:59Z",
+       "thumb": "img/modules/cissp/19-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "Idx8IMDZLgc",
+       "title": "Account Reviews, Privilege Escalation and Service Accounts, recall and recap",
+       "seconds": 598,
+       "chapters": [
+        [
+         0,
+         "Account Reviews, Privilege Escalation and Service Accounts"
+        ],
+        [
+         39,
+         "Account Reviews, Privilege Escalation and Service Accounts, continued"
+        ],
+        [
+         79,
+         "Account Reviews, Privilege Escalation and Service Accounts, continued"
+        ],
+        [
+         119,
+         "Account Reviews, Privilege Escalation and Service Accounts, continued"
+        ]
+       ],
+       "published": "2026-12-29T16:09:17Z",
+       "thumb": "img/modules/cissp/19-2.jpg"
+      }
+     ],
+     "deck": "downloads/cissp/19-the-provisioning-lifecycle-and-authentication-and-authorization-systems.pptx",
+     "deck_kb": 210,
+     "seconds": 1177,
+     "words": 2589
+    },
+    {
+     "num": "20",
+     "slug": "20-assessment-strategy-and-security-controls-testing",
+     "title": "Assessment Strategy and Security Controls Testing",
+     "desc": "Assessment, Test and Audit Strategy",
+     "parts": [
+      {
+       "part": 1,
+       "id": "vQuv4uxfNa0",
+       "title": "Assessment, Test and Audit Strategy",
+       "seconds": 573,
+       "chapters": [
+        [
+         0,
+         "Assessment, Test and Audit Strategy"
+        ],
+        [
+         98,
+         "Assessment, Test and Audit Strategy, continued"
+        ],
+        [
+         109,
+         "Assessment, Test and Audit Strategy, continued"
+        ],
+        [
+         153,
+         "Assessment, Test and Audit Strategy, continued"
+        ],
+        [
+         184,
+         "Assessment, Test and Audit Strategy, continued"
+        ],
+        [
+         221,
+         "Assessment, Test and Audit Strategy, continued"
+        ],
+        [
+         261,
+         "Vulnerability Assessment and Penetration Testing"
+        ],
+        [
+         310,
+         "Vulnerability Assessment and Penetration Testing, continued"
+        ],
+        [
+         358,
+         "Vulnerability Assessment and Penetration Testing, continued"
+        ],
+        [
+         431,
+         "Logs, Transactions, Code and Misuse"
+        ],
+        [
+         475,
+         "Logs, Transactions, Code and Misuse, continued"
+        ],
+        [
+         508,
+         "Logs, Transactions, Code and Misuse, continued"
+        ],
+        [
+         545,
+         "Coverage, Interfaces, Attack Simulations and Compliance Checks"
+        ]
+       ],
+       "published": "2026-12-29T16:09:41Z",
+       "thumb": "img/modules/cissp/20-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "A1Wt4ejCEKs",
+       "title": "Coverage, Interfaces, Attack Simulations and Compliance Checks, recall and recap",
+       "seconds": 551,
+       "chapters": [
+        [
+         0,
+         "Practice questions"
+        ],
+        [
+         356,
+         "Recall check"
+        ],
+        [
+         470,
+         "Module recap"
+        ]
+       ],
+       "published": "2026-12-29T16:09:59Z",
+       "thumb": "img/modules/cissp/20-2.jpg"
+      }
+     ],
+     "deck": "downloads/cissp/20-assessment-strategy-and-security-controls-testing.pptx",
+     "deck_kb": 178,
+     "seconds": 1124,
+     "words": 2296
+    },
+    {
+     "num": "21",
+     "slug": "21-security-process-data-reporting-and-audits",
+     "title": "Security Process Data, Reporting and Audits",
+     "desc": "Collecting Security Process Data",
+     "parts": [
+      {
+       "part": 1,
+       "id": "YynZVeoBvqU",
+       "title": "Collecting Security Process Data",
+       "seconds": 509,
+       "chapters": [
+        [
+         0,
+         "Collecting Security Process Data"
+        ],
+        [
+         97,
+         "Collecting Security Process Data, continued"
+        ],
+        [
+         108,
+         "Collecting Security Process Data, continued"
+        ],
+        [
+         139,
+         "Collecting Security Process Data, continued"
+        ],
+        [
+         169,
+         "Collecting Security Process Data, continued"
+        ],
+        [
+         204,
+         "Collecting Security Process Data, continued"
+        ],
+        [
+         241,
+         "Analyzing Output and Reporting"
+        ],
+        [
+         296,
+         "Analyzing Output and Reporting, continued"
+        ],
+        [
+         345,
+         "Analyzing Output and Reporting, continued"
+        ],
+        [
+         388,
+         "Security Audits: Internal, External and Third-Party"
+        ],
+        [
+         408,
+         "Security Audits: Internal, External and Third-Party, continued"
+        ],
+        [
+         455,
+         "Security Audits: Internal, External and Third-Party, continued"
+        ]
+       ],
+       "published": "2026-12-29T16:10:17Z",
+       "thumb": "img/modules/cissp/21-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "XbJwYnS3TYM",
+       "title": "SOC Reports for Service Providers, recall and recap",
+       "seconds": 538,
+       "chapters": [
+        [
+         0,
+         "Practice questions"
+        ],
+        [
+         353,
+         "Recall check"
+        ],
+        [
+         459,
+         "Module recap"
+        ]
+       ],
+       "published": "2026-12-29T16:10:37Z",
+       "thumb": "img/modules/cissp/21-2.jpg"
+      }
+     ],
+     "deck": "downloads/cissp/21-security-process-data-reporting-and-audits.pptx",
+     "deck_kb": 209,
+     "seconds": 1047,
+     "words": 2197
+    },
+    {
+     "num": "22",
+     "slug": "22-investigations-logging-and-monitoring",
+     "title": "Investigations, Logging and Monitoring",
+     "desc": "Evidence Collection and Handling",
+     "parts": [
+      {
+       "part": 1,
+       "id": "eUmTzxOWYuA",
+       "title": "Evidence Collection and Handling",
+       "seconds": 540,
+       "chapters": [
+        [
+         0,
+         "Evidence Collection and Handling"
+        ],
+        [
+         87,
+         "Evidence Collection and Handling, continued"
+        ],
+        [
+         100,
+         "Evidence Collection and Handling, continued"
+        ],
+        [
+         136,
+         "Evidence Collection and Handling, continued"
+        ],
+        [
+         165,
+         "Evidence Collection and Handling, continued"
+        ],
+        [
+         210,
+         "Evidence Collection and Handling, continued"
+        ],
+        [
+         245,
+         "Techniques, Documentation and Digital Forensics"
+        ],
+        [
+         272,
+         "Techniques, Documentation and Digital Forensics, continued"
+        ],
+        [
+         314,
+         "Techniques, Documentation and Digital Forensics, continued"
+        ],
+        [
+         340,
+         "Techniques, Documentation and Digital Forensics, continued"
+        ],
+        [
+         395,
+         "Logging, IDPS, SIEM and SOAR"
+        ],
+        [
+         440,
+         "Logging, IDPS, SIEM and SOAR, continued"
+        ],
+        [
+         483,
+         "Logging, IDPS, SIEM and SOAR, continued"
+        ]
+       ],
+       "published": "2026-12-29T16:11:03Z",
+       "thumb": "img/modules/cissp/22-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "NDOlj1h66Zo",
+       "title": "Egress Monitoring, Threat Intelligence and UEBA, recall and recap",
+       "seconds": 571,
+       "chapters": [
+        [
+         0,
+         "Egress Monitoring, Threat Intelligence and UEBA"
+        ],
+        [
+         40,
+         "Egress Monitoring, Threat Intelligence and UEBA, continued"
+        ],
+        [
+         83,
+         "Egress Monitoring, Threat Intelligence and UEBA, continued"
+        ]
+       ],
+       "published": "2026-12-29T16:11:17Z",
+       "thumb": "img/modules/cissp/22-2.jpg"
+      }
+     ],
+     "deck": "downloads/cissp/22-investigations-logging-and-monitoring.pptx",
+     "deck_kb": 183,
+     "seconds": 1111,
+     "words": 2295
+    },
+    {
+     "num": "23",
+     "slug": "23-configuration-management-security-operations-concepts-and-resource-protection",
+     "title": "Configuration Management, Security Operations Concepts and Resource Protection",
+     "desc": "Configuration Management",
+     "parts": [
+      {
+       "part": 1,
+       "id": "slXWL86jHmM",
+       "title": "Configuration Management",
+       "seconds": 561,
+       "chapters": [
+        [
+         0,
+         "Configuration Management"
+        ],
+        [
+         93,
+         "Configuration Management, continued"
+        ],
+        [
+         105,
+         "Configuration Management, continued"
+        ],
+        [
+         156,
+         "Configuration Management, continued"
+        ],
+        [
+         195,
+         "Configuration Management, continued"
+        ],
+        [
+         233,
+         "Foundational Security Operations Concepts"
+        ],
+        [
+         253,
+         "Foundational Security Operations Concepts, continued"
+        ],
+        [
+         295,
+         "Foundational Security Operations Concepts, continued"
+        ],
+        [
+         342,
+         "Foundational Security Operations Concepts, continued"
+        ],
+        [
+         386,
+         "Foundational Security Operations Concepts, continued"
+        ],
+        [
+         433,
+         "Resource Protection: Media Management and Protection"
+        ],
+        [
+         475,
+         "Resource Protection: Media Management and Protection, continued"
+        ],
+        [
+         505,
+         "Resource Protection: Media Management and Protection, continued"
+        ]
+       ],
+       "published": "2026-12-29T16:11:31Z",
+       "thumb": "img/modules/cissp/23-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "d7QDSPkaWTI",
+       "title": "Resource Protection: Media Management and Protection and Protecting Data States, recall and recap",
+       "seconds": 581,
+       "chapters": [
+        [
+         0,
+         "Resource Protection: Media Management and Protection, continued"
+        ],
+        [
+         50,
+         "Protecting Data States"
+        ],
+        [
+         69,
+         "Protecting Data States, continued"
+        ]
+       ],
+       "published": "2026-12-29T16:12:03Z",
+       "thumb": "img/modules/cissp/23-2.jpg"
+      }
+     ],
+     "deck": "downloads/cissp/23-configuration-management-security-operations-concepts-and-resource-protection.pptx",
+     "deck_kb": 183,
+     "seconds": 1142,
+     "words": 2359
+    },
+    {
+     "num": "24",
+     "slug": "24-incident-management",
+     "title": "Incident Management",
+     "desc": "Events, Incidents and the Lifecycle",
+     "parts": [
+      {
+       "part": 1,
+       "id": "NSNv34-TR4c",
+       "title": "Events, Incidents and the Lifecycle",
+       "seconds": 527,
+       "chapters": [
+        [
+         0,
+         "Events, Incidents and the Lifecycle"
+        ],
+        [
+         109,
+         "Events, Incidents and the Lifecycle, continued"
+        ],
+        [
+         143,
+         "Events, Incidents and the Lifecycle, continued"
+        ],
+        [
+         154,
+         "Events, Incidents and the Lifecycle, continued"
+        ],
+        [
+         209,
+         "Detection and Response"
+        ],
+        [
+         258,
+         "Detection and Response, continued"
+        ],
+        [
+         291,
+         "Detection and Response, continued"
+        ],
+        [
+         334,
+         "Mitigation and Reporting"
+        ],
+        [
+         378,
+         "Mitigation and Reporting, continued"
+        ],
+        [
+         400,
+         "Mitigation and Reporting, continued"
+        ],
+        [
+         444,
+         "Mitigation and Reporting, continued"
+        ],
+        [
+         471,
+         "Recovery, Remediation, Lessons Learned and SOAR"
+        ],
+        [
+         499,
+         "Recovery, Remediation, Lessons Learned and SOAR, continued"
+        ]
+       ],
+       "published": "2026-12-29T16:12:54Z",
+       "thumb": "img/modules/cissp/24-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "nXNmobWYGu8",
+       "title": "Recovery, Remediation, Lessons Learned and SOAR, recall and recap",
+       "seconds": 557,
+       "chapters": [
+        [
+         0,
+         "Practice questions"
+        ],
+        [
+         368,
+         "Recall check"
+        ],
+        [
+         484,
+         "Module recap"
+        ]
+       ],
+       "published": "2026-12-29T16:12:40Z",
+       "thumb": "img/modules/cissp/24-2.jpg"
+      }
+     ],
+     "deck": "downloads/cissp/24-incident-management.pptx",
+     "deck_kb": 205,
+     "seconds": 1084,
+     "words": 2312
+    },
+    {
+     "num": "25",
+     "slug": "25-detection-and-prevention-patch-and-vulnerability-management-and-change-management",
+     "title": "Detection and Prevention, Patch and Vulnerability Management and Change Management",
+     "desc": "Firewalls, IDS and IPS",
+     "parts": [
+      {
+       "part": 1,
+       "id": "pvC42UDOVIs",
+       "title": "Firewalls, IDS and IPS",
+       "seconds": 563,
+       "chapters": [
+        [
+         0,
+         "Firewalls, IDS and IPS"
+        ],
+        [
+         120,
+         "Firewalls, IDS and IPS, continued"
+        ],
+        [
+         132,
+         "Firewalls, IDS and IPS, continued"
+        ],
+        [
+         156,
+         "Firewalls, IDS and IPS, continued"
+        ],
+        [
+         168,
+         "Firewalls, IDS and IPS, continued"
+        ],
+        [
+         220,
+         "Lists, Third-Party Services, Sandboxing and Honeypots"
+        ],
+        [
+         272,
+         "Lists, Third-Party Services, Sandboxing and Honeypots, continued"
+        ],
+        [
+         319,
+         "Lists, Third-Party Services, Sandboxing and Honeypots, continued"
+        ],
+        [
+         349,
+         "Endpoint Protection and ML and AI-Based Tools"
+        ],
+        [
+         395,
+         "Endpoint Protection and ML and AI-Based Tools, continued"
+        ],
+        [
+         441,
+         "Endpoint Protection and ML and AI-Based Tools, continued"
+        ],
+        [
+         470,
+         "Patch and Vulnerability Management"
+        ],
+        [
+         521,
+         "Patch and Vulnerability Management, continued"
+        ]
+       ],
+       "published": "2026-12-29T16:13:05Z",
+       "thumb": "img/modules/cissp/25-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "FiBT2I4nRlU",
+       "title": "Patch and Vulnerability Management and Change Management, recall and recap",
+       "seconds": 603,
+       "chapters": [
+        [
+         0,
+         "Patch and Vulnerability Management, continued"
+        ],
+        [
+         43,
+         "Change Management"
+        ],
+        [
+         96,
+         "Change Management, continued"
+        ]
+       ],
+       "published": "2026-12-29T16:13:32Z",
+       "thumb": "img/modules/cissp/25-2.jpg"
+      }
+     ],
+     "deck": "downloads/cissp/25-detection-and-prevention-patch-and-vulnerability-management-and-change-management.pptx",
+     "deck_kb": 242,
+     "seconds": 1166,
+     "words": 2514
+    },
+    {
+     "num": "26",
+     "slug": "26-recovery-strategies-and-disaster-recovery",
+     "title": "Recovery Strategies and Disaster Recovery",
+     "desc": "Backup Storage Strategies",
+     "parts": [
+      {
+       "part": 1,
+       "id": "99J4FJL6BRk",
+       "title": "Backup Storage Strategies",
+       "seconds": 600,
+       "chapters": [
+        [
+         0,
+         "Backup Storage Strategies"
+        ],
+        [
+         94,
+         "Backup Storage Strategies, continued"
+        ],
+        [
+         143,
+         "Backup Storage Strategies, continued"
+        ],
+        [
+         177,
+         "Backup Storage Strategies, continued"
+        ],
+        [
+         204,
+         "Backup Storage Strategies, continued"
+        ],
+        [
+         225,
+         "Recovery Sites and Multiple Processing Sites"
+        ],
+        [
+         285,
+         "Recovery Sites and Multiple Processing Sites, continued"
+        ],
+        [
+         343,
+         "Resilience, High Availability, QoS and Fault Tolerance"
+        ],
+        [
+         385,
+         "Resilience, High Availability, QoS and Fault Tolerance, continued"
+        ],
+        [
+         440,
+         "DR Processes and Metrics"
+        ],
+        [
+         482,
+         "DR Processes and Metrics, continued"
+        ],
+        [
+         511,
+         "DR Processes and Metrics, continued"
+        ],
+        [
+         551,
+         "DR Processes and Metrics, continued"
+        ]
+       ],
+       "published": "2026-12-29T16:13:50Z",
+       "thumb": "img/modules/cissp/26-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "WGq71mnMz8o",
+       "title": "Testing Disaster Recovery Plans, recall and recap",
+       "seconds": 596,
+       "chapters": [
+        [
+         0,
+         "Testing Disaster Recovery Plans"
+        ],
+        [
+         49,
+         "Testing Disaster Recovery Plans, continued"
+        ],
+        [
+         86,
+         "Testing Disaster Recovery Plans, continued"
+        ]
+       ],
+       "published": "2026-12-29T16:14:08Z",
+       "thumb": "img/modules/cissp/26-2.jpg"
+      }
+     ],
+     "deck": "downloads/cissp/26-recovery-strategies-and-disaster-recovery.pptx",
+     "deck_kb": 235,
+     "seconds": 1196,
+     "words": 2623
+    },
+    {
+     "num": "27",
+     "slug": "27-business-continuity-exercises-physical-security-and-personnel-safety",
+     "title": "Business Continuity Exercises, Physical Security and Personnel Safety",
+     "desc": "Business Continuity Planning Exercises",
+     "parts": [
+      {
+       "part": 1,
+       "id": "Vb9kQnN3J8U",
+       "title": "Business Continuity Planning Exercises",
+       "seconds": 605,
+       "chapters": [
+        [
+         0,
+         "Business Continuity Planning Exercises"
+        ],
+        [
+         114,
+         "Business Continuity Planning Exercises, continued"
+        ],
+        [
+         166,
+         "Business Continuity Planning Exercises, continued"
+        ],
+        [
+         217,
+         "External Physical Security Controls"
+        ],
+        [
+         261,
+         "External Physical Security Controls, continued"
+        ],
+        [
+         275,
+         "External Physical Security Controls, continued"
+        ],
+        [
+         303,
+         "External Physical Security Controls, continued"
+        ],
+        [
+         334,
+         "External Physical Security Controls, continued"
+        ],
+        [
+         370,
+         "Internal Physical Security Controls"
+        ],
+        [
+         416,
+         "Internal Physical Security Controls, continued"
+        ],
+        [
+         443,
+         "Internal Physical Security Controls, continued"
+        ],
+        [
+         484,
+         "Personnel Safety: Duress and Travel"
+        ],
+        [
+         517,
+         "Personnel Safety: Duress and Travel, continued"
+        ],
+        [
+         560,
+         "Personnel Safety: Duress and Travel, continued"
+        ]
+       ],
+       "published": "2026-12-29T16:14:31Z",
+       "thumb": "img/modules/cissp/27-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "EL4CsXYus5M",
+       "title": "Training and Emergency Management, recall and recap",
+       "seconds": 581,
+       "chapters": [
+        [
+         0,
+         "Training and Emergency Management"
+        ],
+        [
+         29,
+         "Training and Emergency Management, continued"
+        ],
+        [
+         53,
+         "Training and Emergency Management, continued"
+        ],
+        [
+         103,
+         "Training and Emergency Management, continued"
+        ]
+       ],
+       "published": "2026-12-29T16:14:51Z",
+       "thumb": "img/modules/cissp/27-2.jpg"
+      }
+     ],
+     "deck": "downloads/cissp/27-business-continuity-exercises-physical-security-and-personnel-safety.pptx",
+     "deck_kb": 241,
+     "seconds": 1186,
+     "words": 2490
+    },
+    {
+     "num": "28",
+     "slug": "28-security-in-the-sdlc-and-software-development-ecosystems",
+     "title": "Security in the SDLC and Software Development Ecosystems",
+     "desc": "The SDLC and Development Methodologies",
+     "parts": [
+      {
+       "part": 1,
+       "id": "55rpyutyQw0",
+       "title": "The SDLC and Development Methodologies",
+       "seconds": 684,
+       "chapters": [
+        [
+         0,
+         "The SDLC and Development Methodologies"
+        ],
+        [
+         94,
+         "The SDLC and Development Methodologies, continued"
+        ],
+        [
+         106,
+         "The SDLC and Development Methodologies, continued"
+        ],
+        [
+         155,
+         "The SDLC and Development Methodologies, continued"
+        ],
+        [
+         211,
+         "Maturity Models, Operations, Change Management and Integrated Teams"
+        ],
+        [
+         250,
+         "Maturity Models, Operations, Change Management and Integrated Teams, continued"
+        ],
+        [
+         294,
+         "Maturity Models, Operations, Change Management and Integrated Teams, continued"
+        ],
+        [
+         343,
+         "Maturity Models, Operations, Change Management and Integrated Teams, continued"
+        ],
+        [
+         388,
+         "SSDF, SBOM Requirements, Shift Left and DevSecOps"
+        ],
+        [
+         431,
+         "SSDF, SBOM Requirements, Shift Left and DevSecOps, continued"
+        ],
+        [
+         465,
+         "SSDF, SBOM Requirements, Shift Left and DevSecOps, continued"
+        ],
+        [
+         518,
+         "Languages, Libraries, Tool Sets, IDE and Runtime"
+        ],
+        [
+         557,
+         "Languages, Libraries, Tool Sets, IDE and Runtime, continued"
+        ],
+        [
+         586,
+         "Languages, Libraries, Tool Sets, IDE and Runtime, continued"
+        ],
+        [
+         647,
+         "Languages, Libraries, Tool Sets, IDE and Runtime, continued"
+        ]
+       ],
+       "published": "2026-12-29T16:15:27Z",
+       "thumb": "img/modules/cissp/28-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "qTl7_IIkXec",
+       "title": "CI/CD, Configuration Management, Repositories and Security Testing, recall and recap",
+       "seconds": 630,
+       "chapters": [
+        [
+         0,
+         "CI/CD, Configuration Management, Repositories and Security Testing"
+        ],
+        [
+         51,
+         "CI/CD, Configuration Management, Repositories and Security Testing, continued"
+        ],
+        [
+         97,
+         "CI/CD, Configuration Management, Repositories and Security Testing, continued"
+        ],
+        [
+         150,
+         "CI/CD, Configuration Management, Repositories and Security Testing, continued"
+        ]
+       ],
+       "published": "2026-12-29T16:15:44Z",
+       "thumb": "img/modules/cissp/28-2.jpg"
+      }
+     ],
+     "deck": "downloads/cissp/28-security-in-the-sdlc-and-software-development-ecosystems.pptx",
+     "deck_kb": 232,
+     "seconds": 1314,
+     "words": 2719
+    },
+    {
+     "num": "29",
+     "slug": "29-software-assessment-acquired-software-and-secure-coding",
+     "title": "Software Assessment, Acquired Software and Secure Coding",
+     "desc": "Assessing the Effectiveness of Software Security",
+     "parts": [
+      {
+       "part": 1,
+       "id": "qJXglFhzdIw",
+       "title": "Assessing the Effectiveness of Software Security",
+       "seconds": 677,
+       "chapters": [
+        [
+         0,
+         "Assessing the Effectiveness of Software Security"
+        ],
+        [
+         87,
+         "Assessing the Effectiveness of Software Security, continued"
+        ],
+        [
+         99,
+         "Assessing the Effectiveness of Software Security, continued"
+        ],
+        [
+         127,
+         "Assessing the Effectiveness of Software Security, continued"
+        ],
+        [
+         183,
+         "Assessing the Effectiveness of Software Security, continued"
+        ],
+        [
+         232,
+         "Assessing the Security Impact of Acquired Software"
+        ],
+        [
+         286,
+         "Assessing the Security Impact of Acquired Software, continued"
+        ],
+        [
+         316,
+         "Assessing the Security Impact of Acquired Software, continued"
+        ],
+        [
+         355,
+         "Assessing the Security Impact of Acquired Software, continued"
+        ],
+        [
+         390,
+         "Assessing the Security Impact of Acquired Software, continued"
+        ],
+        [
+         427,
+         "Assessing the Security Impact of Acquired Software, continued"
+        ],
+        [
+         501,
+         "Weaknesses and Vulnerabilities in Source Code"
+        ],
+        [
+         550,
+         "Weaknesses and Vulnerabilities in Source Code, continued"
+        ],
+        [
+         591,
+         "Weaknesses and Vulnerabilities in Source Code, continued"
+        ],
+        [
+         639,
+         "Weaknesses and Vulnerabilities in Source Code, continued"
+        ]
+       ],
+       "published": "2026-12-29T16:16:09Z",
+       "thumb": "img/modules/cissp/29-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "P0sOFplTjGQ",
+       "title": "API Security, the Software Environment and Secure Coding Practices, recall and recap",
+       "seconds": 634,
+       "chapters": [
+        [
+         0,
+         "API Security, the Software Environment and Secure Coding Practices"
+        ],
+        [
+         44,
+         "API Security, the Software Environment and Secure Coding Practices, continued"
+        ],
+        [
+         71,
+         "API Security, the Software Environment and Secure Coding Practices, continued"
+        ],
+        [
+         110,
+         "API Security, the Software Environment and Secure Coding Practices, continued"
+        ],
+        [
+         160,
+         "API Security, the Software Environment and Secure Coding Practices, continued"
+        ]
+       ],
+       "published": "2026-12-29T16:16:42Z",
+       "thumb": "img/modules/cissp/29-2.jpg"
+      }
+     ],
+     "deck": "downloads/cissp/29-software-assessment-acquired-software-and-secure-coding.pptx",
+     "deck_kb": 227,
+     "seconds": 1311,
+     "words": 2768
+    },
+    {
+     "num": "30",
+     "slug": "30-review-and-practice-exam-domains-1-to-4",
+     "title": "Review and Practice Exam: Domains 1 to 4",
+     "desc": "Domain 1 Review: Governance and Risk (13.6%)",
+     "parts": [
+      {
+       "part": 1,
+       "id": "F_J1vApkq9o",
+       "title": "Domain 1 Review: Governance and Risk (13.6%)",
+       "seconds": 718,
+       "chapters": [
+        [
+         0,
+         "Domain 1 Review: Governance and Risk (13.6%)"
+        ],
+        [
+         87,
+         "Domain 1 Review: Governance and Risk (13.6%), continued"
+        ],
+        [
+         102,
+         "Domain 1 Review: Governance and Risk (13.6%), continued"
+        ],
+        [
+         158,
+         "Domain 1 Review: Governance and Risk (13.6%), continued"
+        ],
+        [
+         221,
+         "Domain 1 Review: Governance and Risk (13.6%), continued"
+        ],
+        [
+         260,
+         "Domain 1 Review: Governance and Risk (13.6%), continued"
+        ],
+        [
+         285,
+         "Domain 2 Review: Asset Security (12%)"
+        ],
+        [
+         337,
+         "Domain 2 Review: Asset Security (12%), continued"
+        ],
+        [
+         398,
+         "Domain 3 Review: Architecture and Engineering (12.8%)"
+        ],
+        [
+         457,
+         "Domain 3 Review: Architecture and Engineering (12.8%), continued"
+        ],
+        [
+         527,
+         "Domain 3 Review: Architecture and Engineering (12.8%), continued"
+        ],
+        [
+         576,
+         "Domain 4 Review: Communication and Network Security (12.8%)"
+        ],
+        [
+         631,
+         "Domain 4 Review: Communication and Network Security (12.8%), continued"
+        ],
+        [
+         694,
+         "Domain 4 Review: Communication and Network Security (12.8%), continued"
+        ]
+       ],
+       "published": "2026-12-29T16:17:13Z",
+       "thumb": "img/modules/cissp/30-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "_ZDNELKxErg",
+       "title": "Pairs and Traps Across the Domains, recall and recap",
+       "seconds": 658,
+       "chapters": [
+        [
+         0,
+         "Pairs and Traps Across the Domains"
+        ],
+        [
+         36,
+         "Pairs and Traps Across the Domains, continued"
+        ],
+        [
+         90,
+         "Pairs and Traps Across the Domains, continued"
+        ]
+       ],
+       "published": "2026-12-29T16:17:22Z",
+       "thumb": "img/modules/cissp/30-2.jpg"
+      }
+     ],
+     "deck": "downloads/cissp/30-review-and-practice-exam-domains-1-to-4.pptx",
+     "deck_kb": 341,
+     "seconds": 1376,
+     "words": 2753
+    },
+    {
+     "num": "31",
+     "slug": "31-review-and-practice-exam-domains-5-to-8",
+     "title": "Review and Practice Exam: Domains 5 to 8",
+     "desc": "Domain 5 Review: Identity and Access Management (13.6%)",
+     "parts": [
+      {
+       "part": 1,
+       "id": "EDYsTE2Vzlg",
+       "title": "Domain 5 Review: Identity and Access Management (13.6%)",
+       "seconds": 734,
+       "chapters": [
+        [
+         0,
+         "Domain 5 Review: Identity and Access Management (13.6%)"
+        ],
+        [
+         87,
+         "Domain 5 Review: Identity and Access Management (13.6%), continued"
+        ],
+        [
+         102,
+         "Domain 5 Review: Identity and Access Management (13.6%), continued"
+        ],
+        [
+         153,
+         "Domain 5 Review: Identity and Access Management (13.6%), continued"
+        ],
+        [
+         220,
+         "Domain 5 Review: Identity and Access Management (13.6%), continued"
+        ],
+        [
+         265,
+         "Domain 6 Review: Assessment and Testing (11.2%)"
+        ],
+        [
+         321,
+         "Domain 6 Review: Assessment and Testing (11.2%), continued"
+        ],
+        [
+         374,
+         "Domain 6 Review: Assessment and Testing (11.2%), continued"
+        ],
+        [
+         398,
+         "Domain 7 Review: Security Operations (12.8%)"
+        ],
+        [
+         451,
+         "Domain 7 Review: Security Operations (12.8%), continued"
+        ],
+        [
+         502,
+         "Domain 7 Review: Security Operations (12.8%), continued"
+        ],
+        [
+         572,
+         "Domain 8 Review: Software Development Security (11.2%)"
+        ],
+        [
+         631,
+         "Domain 8 Review: Software Development Security (11.2%), continued"
+        ],
+        [
+         698,
+         "Pairs and Traps Across the Domains"
+        ]
+       ],
+       "published": "2026-12-29T16:17:56Z",
+       "thumb": "img/modules/cissp/31-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "Uaypf03-4Uw",
+       "title": "Pairs and Traps Across the Domains, recall and recap",
+       "seconds": 621,
+       "chapters": [
+        [
+         0,
+         "Practice questions"
+        ],
+        [
+         435,
+         "Recall check"
+        ],
+        [
+         541,
+         "Module recap"
+        ]
+       ],
+       "published": "2026-12-29T16:18:23Z",
+       "thumb": "img/modules/cissp/31-2.jpg"
+      }
+     ],
+     "deck": "downloads/cissp/31-review-and-practice-exam-domains-5-to-8.pptx",
+     "deck_kb": 335,
+     "seconds": 1355,
+     "words": 2726
+    }
+   ],
+   "facts": {
+    "questions": "100 to 150 (adaptive)",
+    "time": "3 hours",
+    "passing": "700 of 1,000",
+    "source": "isc2.org",
+    "url": "https://www.isc2.org/certifications/cissp"
+   },
+   "videos": 64,
+   "seconds": 39138,
+   "notes": [
+    {
+     "num": "00",
+     "slug": "00-exam-orientation-and-how-to-think-like-a-manager",
+     "title": "Exam Orientation and How to Think Like a Manager",
+     "group": "Start here",
+     "tasks": 0,
+     "los": [],
+     "minutes": 12,
+     "check": {
+      "src_words": 2453,
+      "page_words": 2490,
+      "src_tables": 6,
+      "tables": 6,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 7,
+      "sections": 7
+     },
+     "modules": [
+      "00"
+     ],
+     "domain": "",
+     "ref": "Module 0",
+     "tn": "Module 00",
+     "of": 32,
+     "module": "00"
+    },
+    {
+     "num": "01",
+     "slug": "01-professional-ethics-and-security-concepts",
+     "title": "Professional Ethics and Security Concepts",
+     "group": "Domain 1: Security and Risk Management",
+     "tasks": 0,
+     "los": [],
+     "minutes": 11,
+     "check": {
+      "src_words": 2216,
+      "page_words": 2252,
+      "src_tables": 6,
+      "tables": 6,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 6,
+      "sections": 6
+     },
+     "modules": [
+      "01"
+     ],
+     "domain": "",
+     "ref": "Module 1",
+     "tn": "Module 01",
+     "of": 32,
+     "module": "01"
+    },
+    {
+     "num": "02",
+     "slug": "02-security-governance-principles-and-legal-and-regulatory-compliance",
+     "title": "Security Governance Principles and Legal and Regulatory Compliance",
+     "group": "Domain 1: Security and Risk Management",
+     "tasks": 0,
+     "los": [],
+     "minutes": 11,
+     "check": {
+      "src_words": 2333,
+      "page_words": 2369,
+      "src_tables": 6,
+      "tables": 6,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 6,
+      "sections": 6
+     },
+     "modules": [
+      "02"
+     ],
+     "domain": "",
+     "ref": "Module 2",
+     "tn": "Module 02",
+     "of": 32,
+     "module": "02"
+    },
+    {
+     "num": "03",
+     "slug": "03-investigation-types-and-policy-standards-procedures-and-guidelines",
+     "title": "Investigation Types and Policy, Standards, Procedures and Guidelines",
+     "group": "Domain 1: Security and Risk Management",
+     "tasks": 0,
+     "los": [],
+     "minutes": 10,
+     "check": {
+      "src_words": 2082,
+      "page_words": 2118,
+      "src_tables": 4,
+      "tables": 4,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 6,
+      "sections": 6
+     },
+     "modules": [
+      "03"
+     ],
+     "domain": "",
+     "ref": "Module 3",
+     "tn": "Module 03",
+     "of": 32,
+     "module": "03"
+    },
+    {
+     "num": "04",
+     "slug": "04-business-continuity-requirements-and-personnel-security",
+     "title": "Business Continuity Requirements and Personnel Security",
+     "group": "Domain 1: Security and Risk Management",
+     "tasks": 0,
+     "los": [],
+     "minutes": 11,
+     "check": {
+      "src_words": 2227,
+      "page_words": 2263,
+      "src_tables": 5,
+      "tables": 5,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 6,
+      "sections": 6
+     },
+     "modules": [
+      "04"
+     ],
+     "domain": "",
+     "ref": "Module 4",
+     "tn": "Module 04",
+     "of": 32,
+     "module": "04"
+    },
+    {
+     "num": "05",
+     "slug": "05-risk-management-concepts",
+     "title": "Risk Management Concepts",
+     "group": "Domain 1: Security and Risk Management",
+     "tasks": 0,
+     "los": [],
+     "minutes": 11,
+     "check": {
+      "src_words": 2224,
+      "page_words": 2261,
+      "src_tables": 7,
+      "tables": 7,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 7,
+      "sections": 7
+     },
+     "modules": [
+      "05"
+     ],
+     "domain": "",
+     "ref": "Module 5",
+     "tn": "Module 05",
+     "of": 32,
+     "module": "05"
+    },
+    {
+     "num": "06",
+     "slug": "06-threat-modeling-supply-chain-risk-and-security-awareness",
+     "title": "Threat Modeling, Supply Chain Risk and Security Awareness",
+     "group": "Domain 1: Security and Risk Management",
+     "tasks": 0,
+     "los": [],
+     "minutes": 10,
+     "check": {
+      "src_words": 2143,
+      "page_words": 2179,
+      "src_tables": 6,
+      "tables": 6,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 6,
+      "sections": 6
+     },
+     "modules": [
+      "06"
+     ],
+     "domain": "",
+     "ref": "Module 6",
+     "tn": "Module 06",
+     "of": 32,
+     "module": "06"
+    },
+    {
+     "num": "07",
+     "slug": "07-information-classification-handling-and-secure-provisioning",
+     "title": "Information Classification, Handling and Secure Provisioning",
+     "group": "Domain 2: Asset Security",
+     "tasks": 0,
+     "los": [],
+     "minutes": 11,
+     "check": {
+      "src_words": 2199,
+      "page_words": 2228,
+      "src_tables": 6,
+      "tables": 6,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 6,
+      "sections": 6
+     },
+     "modules": [
+      "07"
+     ],
+     "domain": "",
+     "ref": "Module 7",
+     "tn": "Module 07",
+     "of": 32,
+     "module": "07"
+    },
+    {
+     "num": "08",
+     "slug": "08-data-lifecycle-asset-management-and-data-security-controls",
+     "title": "Data Lifecycle, Asset Management and Data Security Controls",
+     "group": "Domain 2: Asset Security",
+     "tasks": 0,
+     "los": [],
+     "minutes": 11,
+     "check": {
+      "src_words": 2398,
+      "page_words": 2434,
+      "src_tables": 6,
+      "tables": 6,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 6,
+      "sections": 6
+     },
+     "modules": [
+      "08"
+     ],
+     "domain": "",
+     "ref": "Module 8",
+     "tn": "Module 08",
+     "of": 32,
+     "module": "08"
+    },
+    {
+     "num": "09",
+     "slug": "09-secure-design-principles-and-security-models",
+     "title": "Secure Design Principles and Security Models",
+     "group": "Domain 3: Security Architecture and Engineering",
+     "tasks": 0,
+     "los": [],
+     "minutes": 12,
+     "check": {
+      "src_words": 2447,
+      "page_words": 2483,
+      "src_tables": 6,
+      "tables": 6,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 6,
+      "sections": 6
+     },
+     "modules": [
+      "09"
+     ],
+     "domain": "",
+     "ref": "Module 9",
+     "tn": "Module 09",
+     "of": 32,
+     "module": "09"
+    },
+    {
+     "num": "10",
+     "slug": "10-selecting-controls-and-system-security-capabilities",
+     "title": "Selecting Controls and System Security Capabilities",
+     "group": "Domain 3: Security Architecture and Engineering",
+     "tasks": 0,
+     "los": [],
+     "minutes": 11,
+     "check": {
+      "src_words": 2400,
+      "page_words": 2437,
+      "src_tables": 5,
+      "tables": 5,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 7,
+      "sections": 7
+     },
+     "modules": [
+      "10"
+     ],
+     "domain": "",
+     "ref": "Module 10",
+     "tn": "Module 10",
+     "of": 32,
+     "module": "10"
+    },
+    {
+     "num": "11",
+     "slug": "11-vulnerabilities-of-architectures-designs-and-solution-elements",
+     "title": "Vulnerabilities of Architectures, Designs and Solution Elements",
+     "group": "Domain 3: Security Architecture and Engineering",
+     "tasks": 0,
+     "los": [],
+     "minutes": 12,
+     "check": {
+      "src_words": 2410,
+      "page_words": 2446,
+      "src_tables": 5,
+      "tables": 5,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 6,
+      "sections": 6
+     },
+     "modules": [
+      "11"
+     ],
+     "domain": "",
+     "ref": "Module 11",
+     "tn": "Module 11",
+     "of": 32,
+     "module": "11"
+    },
+    {
+     "num": "12",
+     "slug": "12-cryptographic-solutions",
+     "title": "Cryptographic Solutions",
+     "group": "Domain 3: Security Architecture and Engineering",
+     "tasks": 0,
+     "los": [],
+     "minutes": 11,
+     "check": {
+      "src_words": 2347,
+      "page_words": 2384,
+      "src_tables": 7,
+      "tables": 7,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 7,
+      "sections": 7
+     },
+     "modules": [
+      "12"
+     ],
+     "domain": "",
+     "ref": "Module 12",
+     "tn": "Module 12",
+     "of": 32,
+     "module": "12"
+    },
+    {
+     "num": "13",
+     "slug": "13-cryptanalytic-attacks-site-and-facility-security-and-the-system-lifecycle",
+     "title": "Cryptanalytic Attacks, Site and Facility Security and the System Lifecycle",
+     "group": "Domain 3: Security Architecture and Engineering",
+     "tasks": 0,
+     "los": [],
+     "minutes": 11,
+     "check": {
+      "src_words": 2196,
+      "page_words": 2233,
+      "src_tables": 6,
+      "tables": 6,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 7,
+      "sections": 7
+     },
+     "modules": [
+      "13"
+     ],
+     "domain": "",
+     "ref": "Module 13",
+     "tn": "Module 13",
+     "of": 32,
+     "module": "13"
+    },
+    {
+     "num": "14",
+     "slug": "14-secure-network-architecture-and-design",
+     "title": "Secure Network Architecture and Design",
+     "group": "Domain 4: Communication and Network Security",
+     "tasks": 0,
+     "los": [],
+     "minutes": 12,
+     "check": {
+      "src_words": 2498,
+      "page_words": 2535,
+      "src_tables": 8,
+      "tables": 8,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 7,
+      "sections": 7
+     },
+     "modules": [
+      "14"
+     ],
+     "domain": "",
+     "ref": "Module 14",
+     "tn": "Module 14",
+     "of": 32,
+     "module": "14"
+    },
+    {
+     "num": "15",
+     "slug": "15-securing-network-components",
+     "title": "Securing Network Components",
+     "group": "Domain 4: Communication and Network Security",
+     "tasks": 0,
+     "los": [],
+     "minutes": 11,
+     "check": {
+      "src_words": 2267,
+      "page_words": 2304,
+      "src_tables": 7,
+      "tables": 7,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 7,
+      "sections": 7
+     },
+     "modules": [
+      "15"
+     ],
+     "domain": "",
+     "ref": "Module 15",
+     "tn": "Module 15",
+     "of": 32,
+     "module": "15"
+    },
+    {
+     "num": "16",
+     "slug": "16-secure-communication-channels",
+     "title": "Secure Communication Channels",
+     "group": "Domain 4: Communication and Network Security",
+     "tasks": 0,
+     "los": [],
+     "minutes": 10,
+     "check": {
+      "src_words": 2123,
+      "page_words": 2159,
+      "src_tables": 5,
+      "tables": 5,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 6,
+      "sections": 6
+     },
+     "modules": [
+      "16"
+     ],
+     "domain": "",
+     "ref": "Module 16",
+     "tn": "Module 16",
+     "of": 32,
+     "module": "16"
+    },
+    {
+     "num": "17",
+     "slug": "17-physical-and-logical-access-identification-and-authentication",
+     "title": "Physical and Logical Access, Identification and Authentication",
+     "group": "Domain 5: Identity and Access Management",
+     "tasks": 0,
+     "los": [],
+     "minutes": 10,
+     "check": {
+      "src_words": 2167,
+      "page_words": 2203,
+      "src_tables": 5,
+      "tables": 5,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 6,
+      "sections": 6
+     },
+     "modules": [
+      "17"
+     ],
+     "domain": "",
+     "ref": "Module 17",
+     "tn": "Module 17",
+     "of": 32,
+     "module": "17"
+    },
+    {
+     "num": "18",
+     "slug": "18-federated-identity-authorization-mechanisms-and-access-control-models",
+     "title": "Federated Identity, Authorization Mechanisms and Access Control Models",
+     "group": "Domain 5: Identity and Access Management",
+     "tasks": 0,
+     "los": [],
+     "minutes": 10,
+     "check": {
+      "src_words": 2057,
+      "page_words": 2093,
+      "src_tables": 6,
+      "tables": 6,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 6,
+      "sections": 6
+     },
+     "modules": [
+      "18"
+     ],
+     "domain": "",
+     "ref": "Module 18",
+     "tn": "Module 18",
+     "of": 32,
+     "module": "18"
+    },
+    {
+     "num": "19",
+     "slug": "19-the-provisioning-lifecycle-and-authentication-and-authorization-systems",
+     "title": "The Provisioning Lifecycle and Authentication and Authorization Systems",
+     "group": "Domain 5: Identity and Access Management",
+     "tasks": 0,
+     "los": [],
+     "minutes": 10,
+     "check": {
+      "src_words": 2177,
+      "page_words": 2208,
+      "src_tables": 4,
+      "tables": 4,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 6,
+      "sections": 6
+     },
+     "modules": [
+      "19"
+     ],
+     "domain": "",
+     "ref": "Module 19",
+     "tn": "Module 19",
+     "of": 32,
+     "module": "19"
+    },
+    {
+     "num": "20",
+     "slug": "20-assessment-strategy-and-security-controls-testing",
+     "title": "Assessment Strategy and Security Controls Testing",
+     "group": "Domain 6: Security Assessment and Testing",
+     "tasks": 0,
+     "los": [],
+     "minutes": 10,
+     "check": {
+      "src_words": 2160,
+      "page_words": 2190,
+      "src_tables": 5,
+      "tables": 5,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 6,
+      "sections": 6
+     },
+     "modules": [
+      "20"
+     ],
+     "domain": "",
+     "ref": "Module 20",
+     "tn": "Module 20",
+     "of": 32,
+     "module": "20"
+    },
+    {
+     "num": "21",
+     "slug": "21-security-process-data-reporting-and-audits",
+     "title": "Security Process Data, Reporting and Audits",
+     "group": "Domain 6: Security Assessment and Testing",
+     "tasks": 0,
+     "los": [],
+     "minutes": 10,
+     "check": {
+      "src_words": 2050,
+      "page_words": 2086,
+      "src_tables": 5,
+      "tables": 5,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 6,
+      "sections": 6
+     },
+     "modules": [
+      "21"
+     ],
+     "domain": "",
+     "ref": "Module 21",
+     "tn": "Module 21",
+     "of": 32,
+     "module": "21"
+    },
+    {
+     "num": "22",
+     "slug": "22-investigations-logging-and-monitoring",
+     "title": "Investigations, Logging and Monitoring",
+     "group": "Domain 7: Security Operations",
+     "tasks": 0,
+     "los": [],
+     "minutes": 10,
+     "check": {
+      "src_words": 2099,
+      "page_words": 2129,
+      "src_tables": 4,
+      "tables": 4,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 6,
+      "sections": 6
+     },
+     "modules": [
+      "22"
+     ],
+     "domain": "",
+     "ref": "Module 22",
+     "tn": "Module 22",
+     "of": 32,
+     "module": "22"
+    },
+    {
+     "num": "23",
+     "slug": "23-configuration-management-security-operations-concepts-and-resource-protection",
+     "title": "Configuration Management, Security Operations Concepts and Resource Protection",
+     "group": "Domain 7: Security Operations",
+     "tasks": 0,
+     "los": [],
+     "minutes": 11,
+     "check": {
+      "src_words": 2202,
+      "page_words": 2238,
+      "src_tables": 5,
+      "tables": 5,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 6,
+      "sections": 6
+     },
+     "modules": [
+      "23"
+     ],
+     "domain": "",
+     "ref": "Module 23",
+     "tn": "Module 23",
+     "of": 32,
+     "module": "23"
+    },
+    {
+     "num": "24",
+     "slug": "24-incident-management",
+     "title": "Incident Management",
+     "group": "Domain 7: Security Operations",
+     "tasks": 0,
+     "los": [],
+     "minutes": 10,
+     "check": {
+      "src_words": 2186,
+      "page_words": 2215,
+      "src_tables": 2,
+      "tables": 2,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 6,
+      "sections": 6
+     },
+     "modules": [
+      "24"
+     ],
+     "domain": "",
+     "ref": "Module 24",
+     "tn": "Module 24",
+     "of": 32,
+     "module": "24"
+    },
+    {
+     "num": "25",
+     "slug": "25-detection-and-prevention-patch-and-vulnerability-management-and-change-management",
+     "title": "Detection and Prevention, Patch and Vulnerability Management and Change Management",
+     "group": "Domain 7: Security Operations",
+     "tasks": 0,
+     "los": [],
+     "minutes": 11,
+     "check": {
+      "src_words": 2266,
+      "page_words": 2291,
+      "src_tables": 4,
+      "tables": 4,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 7,
+      "sections": 7
+     },
+     "modules": [
+      "25"
+     ],
+     "domain": "",
+     "ref": "Module 25",
+     "tn": "Module 25",
+     "of": 32,
+     "module": "25"
+    },
+    {
+     "num": "26",
+     "slug": "26-recovery-strategies-and-disaster-recovery",
+     "title": "Recovery Strategies and Disaster Recovery",
+     "group": "Domain 7: Security Operations",
+     "tasks": 0,
+     "los": [],
+     "minutes": 11,
+     "check": {
+      "src_words": 2306,
+      "page_words": 2343,
+      "src_tables": 5,
+      "tables": 5,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 7,
+      "sections": 7
+     },
+     "modules": [
+      "26"
+     ],
+     "domain": "",
+     "ref": "Module 26",
+     "tn": "Module 26",
+     "of": 32,
+     "module": "26"
+    },
+    {
+     "num": "27",
+     "slug": "27-business-continuity-exercises-physical-security-and-personnel-safety",
+     "title": "Business Continuity Exercises, Physical Security and Personnel Safety",
+     "group": "Domain 7: Security Operations",
+     "tasks": 0,
+     "los": [],
+     "minutes": 11,
+     "check": {
+      "src_words": 2356,
+      "page_words": 2387,
+      "src_tables": 5,
+      "tables": 5,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 7,
+      "sections": 7
+     },
+     "modules": [
+      "27"
+     ],
+     "domain": "",
+     "ref": "Module 27",
+     "tn": "Module 27",
+     "of": 32,
+     "module": "27"
+    },
+    {
+     "num": "28",
+     "slug": "28-security-in-the-sdlc-and-software-development-ecosystems",
+     "title": "Security in the SDLC and Software Development Ecosystems",
+     "group": "Domain 8: Software Development Security",
+     "tasks": 0,
+     "los": [],
+     "minutes": 11,
+     "check": {
+      "src_words": 2385,
+      "page_words": 2411,
+      "src_tables": 6,
+      "tables": 6,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 7,
+      "sections": 7
+     },
+     "modules": [
+      "28"
+     ],
+     "domain": "",
+     "ref": "Module 28",
+     "tn": "Module 28",
+     "of": 32,
+     "module": "28"
+    },
+    {
+     "num": "29",
+     "slug": "29-software-assessment-acquired-software-and-secure-coding",
+     "title": "Software Assessment, Acquired Software and Secure Coding",
+     "group": "Domain 8: Software Development Security",
+     "tasks": 0,
+     "los": [],
+     "minutes": 12,
+     "check": {
+      "src_words": 2447,
+      "page_words": 2473,
+      "src_tables": 5,
+      "tables": 5,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 6,
+      "sections": 6
+     },
+     "modules": [
+      "29"
+     ],
+     "domain": "",
+     "ref": "Module 29",
+     "tn": "Module 29",
+     "of": 32,
+     "module": "29"
+    },
+    {
+     "num": "30",
+     "slug": "30-review-and-practice-exam-domains-1-to-4",
+     "title": "Review and Practice Exam: Domains 1 to 4",
+     "group": "Review and practice exams",
+     "tasks": 0,
+     "los": [],
+     "minutes": 12,
+     "check": {
+      "src_words": 2405,
+      "page_words": 2448,
+      "src_tables": 7,
+      "tables": 7,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 8,
+      "scenario": 8,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 7,
+      "sections": 7
+     },
+     "modules": [
+      "30"
+     ],
+     "domain": "",
+     "ref": "Module 30",
+     "tn": "Module 30",
+     "of": 32,
+     "module": "30"
+    },
+    {
+     "num": "31",
+     "slug": "31-review-and-practice-exam-domains-5-to-8",
+     "title": "Review and Practice Exam: Domains 5 to 8",
+     "group": "Review and practice exams",
+     "tasks": 0,
+     "los": [],
+     "minutes": 12,
+     "check": {
+      "src_words": 2369,
+      "page_words": 2412,
+      "src_tables": 7,
+      "tables": 7,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 8,
+      "scenario": 8,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 7,
+      "sections": 7
+     },
+     "modules": [
+      "31"
+     ],
+     "domain": "",
+     "ref": "Module 31",
+     "tn": "Module 31",
+     "of": 32,
+     "module": "31"
     }
    ],
    "glossary": 0

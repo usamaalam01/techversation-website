@@ -19993,6 +19993,2982 @@
    ]
   ]
  },
+ "pwDD3oAEIEs": {
+  "course": "cissp",
+  "key": "00-Exam-Orientation-and-How-to-Think-Like-a-Manager-part-1",
+  "title": "CISSP Exam Prep Introduction: The Exam and the Eight Domains",
+  "seconds": 671,
+  "published": "2026-12-29T15:54:55Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "The Exam and the Eight Domains"
+   ],
+   [
+    82,
+    "The Exam and the Eight Domains, continued"
+   ],
+   [
+    93,
+    "The Exam and the Eight Domains, continued"
+   ],
+   [
+    146,
+    "The Exam and the Eight Domains, continued"
+   ],
+   [
+    207,
+    "The Exam and the Eight Domains, continued"
+   ],
+   [
+    277,
+    "How the Adaptive Test Works"
+   ],
+   [
+    315,
+    "How the Adaptive Test Works, continued"
+   ],
+   [
+    336,
+    "How the Adaptive Test Works, continued"
+   ],
+   [
+    358,
+    "How the Adaptive Test Works, continued"
+   ],
+   [
+    390,
+    "What Changed, the Experience Requirement and How to Use This Course"
+   ],
+   [
+    440,
+    "What Changed, the Experience Requirement and How to Use This Course, continued"
+   ],
+   [
+    478,
+    "What Changed, the Experience Requirement and How to Use This Course, continued"
+   ],
+   [
+    506,
+    "What Changed, the Experience Requirement and How to Use This Course, continued"
+   ],
+   [
+    543,
+    "The Manager's Mindset"
+   ],
+   [
+    564,
+    "The Manager's Mindset, continued"
+   ],
+   [
+    610,
+    "The Manager's Mindset, continued"
+   ]
+  ]
+ },
+ "TXmPoTNbBpY": {
+  "course": "cissp",
+  "key": "00-Exam-Orientation-and-How-to-Think-Like-a-Manager-part-2",
+  "title": "CISSP Exam Prep Introduction: The Manager's Mindset and Recap",
+  "seconds": 614,
+  "published": "2026-12-29T15:55:06Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "The Manager's Mindset, continued"
+   ],
+   [
+    27,
+    "The Manager's Mindset, continued"
+   ],
+   [
+    78,
+    "Reading the Question and the Answers"
+   ],
+   [
+    128,
+    "Reading the Question and the Answers, continued"
+   ]
+  ]
+ },
+ "BYVsSFFsTEs": {
+  "course": "cissp",
+  "key": "01-Professional-Ethics-and-Security-Concepts-part-1",
+  "title": "CISSP Exam Prep Module 1 Part 1 of 2: The Code of Professional Ethics",
+  "seconds": 596,
+  "published": "2026-12-29T15:55:36Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "The ISC2 Code of Professional Ethics"
+   ],
+   [
+    104,
+    "The ISC2 Code of Professional Ethics, continued"
+   ],
+   [
+    116,
+    "The ISC2 Code of Professional Ethics, continued"
+   ],
+   [
+    147,
+    "The ISC2 Code of Professional Ethics, continued"
+   ],
+   [
+    185,
+    "The ISC2 Code of Professional Ethics, continued"
+   ],
+   [
+    233,
+    "Organizational Codes and Ethics in Artificial Intelligence"
+   ],
+   [
+    255,
+    "Organizational Codes and Ethics in Artificial Intelligence, continued"
+   ],
+   [
+    305,
+    "Organizational Codes and Ethics in Artificial Intelligence, continued"
+   ],
+   [
+    351,
+    "Organizational Codes and Ethics in Artificial Intelligence, continued"
+   ],
+   [
+    369,
+    "Organizational Codes and Ethics in Artificial Intelligence, continued"
+   ],
+   [
+    408,
+    "The Five Pillars: Confidentiality, Integrity, Availability, Authenticity and Non-repudiation"
+   ],
+   [
+    474,
+    "The Five Pillars: Confidentiality, Integrity, Availability, Authenticity and Non-repudiation, continued"
+   ],
+   [
+    512,
+    "The Five Pillars: Confidentiality, Integrity, Availability, Authenticity and Non-repudiation, continued"
+   ],
+   [
+    549,
+    "The Five Pillars: Confidentiality, Integrity, Availability, Authenticity and Non-repudiation, continued"
+   ]
+  ]
+ },
+ "z1hwLdSZGEs": {
+  "course": "cissp",
+  "key": "01-Professional-Ethics-and-Security-Concepts-part-2",
+  "title": "CISSP Exam Prep Module 1 Part 2 of 2: Security Concepts and Recap",
+  "seconds": 586,
+  "published": "2026-12-29T15:55:46Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Applying the Concepts"
+   ],
+   [
+    35,
+    "Applying the Concepts, continued"
+   ],
+   [
+    87,
+    "Applying the Concepts, continued"
+   ]
+  ]
+ },
+ "Bi3oTO7BA70": {
+  "course": "cissp",
+  "key": "02-Governance-Principles-and-Legal-and-Regulatory-Compliance-part-1",
+  "title": "CISSP Exam Prep Module 2 Part 1 of 2: Security Governance Principles",
+  "seconds": 629,
+  "published": "2026-12-29T15:56:13Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Security Governance: Alignment, Processes and Roles"
+   ],
+   [
+    104,
+    "Security Governance: Alignment, Processes and Roles, continued"
+   ],
+   [
+    117,
+    "Security Governance: Alignment, Processes and Roles, continued"
+   ],
+   [
+    146,
+    "Security Governance: Alignment, Processes and Roles, continued"
+   ],
+   [
+    201,
+    "Security Governance: Alignment, Processes and Roles, continued"
+   ],
+   [
+    250,
+    "Security Governance: Alignment, Processes and Roles, continued"
+   ],
+   [
+    270,
+    "Security Governance: Alignment, Processes and Roles, continued"
+   ],
+   [
+    304,
+    "Control Frameworks, Due Care and Due Diligence"
+   ],
+   [
+    327,
+    "Control Frameworks, Due Care and Due Diligence, continued"
+   ],
+   [
+    386,
+    "Control Frameworks, Due Care and Due Diligence, continued"
+   ],
+   [
+    418,
+    "Control Frameworks, Due Care and Due Diligence, continued"
+   ],
+   [
+    472,
+    "Cybercrime, Intellectual Property, Export Controls and Transborder Data"
+   ],
+   [
+    522,
+    "Cybercrime, Intellectual Property, Export Controls and Transborder Data, continued"
+   ],
+   [
+    573,
+    "Cybercrime, Intellectual Property, Export Controls and Transborder Data, continued"
+   ]
+  ]
+ },
+ "6e_aBEgRGUw": {
+  "course": "cissp",
+  "key": "02-Governance-Principles-and-Legal-and-Regulatory-Compliance-part-2",
+  "title": "CISSP Exam Prep Module 2 Part 2 of 2: Legal and Regulatory Compliance",
+  "seconds": 648,
+  "published": "2026-12-29T15:56:39Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Cybercrime, Intellectual Property, Export Controls and Transborder Data, continued"
+   ],
+   [
+    53,
+    "Privacy Laws and Compliance Requirements"
+   ],
+   [
+    101,
+    "Privacy Laws and Compliance Requirements, continued"
+   ],
+   [
+    137,
+    "Privacy Laws and Compliance Requirements, continued"
+   ],
+   [
+    157,
+    "Privacy Laws and Compliance Requirements, continued"
+   ]
+  ]
+ },
+ "xFc7Rz4jPio": {
+  "course": "cissp",
+  "key": "03-Investigations-and-Policies-Standards-and-Guidelines-part-1",
+  "title": "CISSP Exam Prep Module 3 Part 1 of 2: The Four Investigation Types",
+  "seconds": 577,
+  "published": "2026-12-29T15:58:33Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "The Four Investigation Types"
+   ],
+   [
+    97,
+    "The Four Investigation Types, continued"
+   ],
+   [
+    110,
+    "The Four Investigation Types, continued"
+   ],
+   [
+    148,
+    "The Four Investigation Types, continued"
+   ],
+   [
+    204,
+    "The Four Investigation Types, continued"
+   ],
+   [
+    254,
+    "Requirements for Handling Evidence and Conducting Investigations"
+   ],
+   [
+    294,
+    "Requirements for Handling Evidence and Conducting Investigations, continued"
+   ],
+   [
+    341,
+    "Requirements for Handling Evidence and Conducting Investigations, continued"
+   ],
+   [
+    389,
+    "Requirements for Handling Evidence and Conducting Investigations, continued"
+   ],
+   [
+    432,
+    "The Hierarchy of Governing Documents"
+   ],
+   [
+    484,
+    "The Hierarchy of Governing Documents, continued"
+   ],
+   [
+    521,
+    "The Hierarchy of Governing Documents, continued"
+   ]
+  ]
+ },
+ "iK2JOfqerq8": {
+  "course": "cissp",
+  "key": "03-Investigations-and-Policies-Standards-and-Guidelines-part-2",
+  "title": "CISSP Exam Prep Module 3 Part 2 of 2: Policies, Standards and Procedures",
+  "seconds": 562,
+  "published": "2026-12-29T15:57:25Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Developing, Documenting and Implementing Policy"
+   ],
+   [
+    47,
+    "Developing, Documenting and Implementing Policy, continued"
+   ],
+   [
+    73,
+    "Developing, Documenting and Implementing Policy, continued"
+   ]
+  ]
+ },
+ "nL3j1TtXZak": {
+  "course": "cissp",
+  "key": "04-Business-Continuity-Requirements-and-Personnel-Security-part-1",
+  "title": "CISSP Exam Prep Module 4 Part 1 of 2: Business Continuity and the BIA",
+  "seconds": 583,
+  "published": "2026-12-29T15:57:39Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Business Continuity Requirements and the BIA"
+   ],
+   [
+    104,
+    "Business Continuity Requirements and the BIA, continued"
+   ],
+   [
+    132,
+    "Business Continuity Requirements and the BIA, continued"
+   ],
+   [
+    154,
+    "Business Continuity Requirements and the BIA, continued"
+   ],
+   [
+    167,
+    "Business Continuity Requirements and the BIA, continued"
+   ],
+   [
+    222,
+    "Business Continuity Requirements and the BIA, continued"
+   ],
+   [
+    260,
+    "Business Continuity Requirements and the BIA, continued"
+   ],
+   [
+    311,
+    "External Dependencies"
+   ],
+   [
+    353,
+    "External Dependencies, continued"
+   ],
+   [
+    400,
+    "Personnel Security: Screening, Agreements, Onboarding, Transfers and Termination"
+   ],
+   [
+    443,
+    "Personnel Security: Screening, Agreements, Onboarding, Transfers and Termination, continued"
+   ],
+   [
+    488,
+    "Personnel Security: Screening, Agreements, Onboarding, Transfers and Termination, continued"
+   ],
+   [
+    525,
+    "Personnel Security: Screening, Agreements, Onboarding, Transfers and Termination, continued"
+   ]
+  ]
+ },
+ "WgWMnCbLaKs": {
+  "course": "cissp",
+  "key": "04-Business-Continuity-Requirements-and-Personnel-Security-part-2",
+  "title": "CISSP Exam Prep Module 4 Part 2 of 2: Personnel Security and Vendors",
+  "seconds": 565,
+  "published": "2026-12-29T15:58:02Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Vendor, Consultant and Contractor Agreements and Controls"
+   ],
+   [
+    45,
+    "Vendor, Consultant and Contractor Agreements and Controls, continued"
+   ],
+   [
+    65,
+    "Vendor, Consultant and Contractor Agreements and Controls, continued"
+   ]
+  ]
+ },
+ "88xzgSqirWQ": {
+  "course": "cissp",
+  "key": "05-Risk-Management-Concepts-part-1",
+  "title": "CISSP Exam Prep Module 5 Part 1 of 2: Risk Basics and Identification",
+  "seconds": 684,
+  "published": "2026-12-29T15:58:35Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Risk Basics: Threats, Vulnerabilities, Scope and Identification"
+   ],
+   [
+    105,
+    "Risk Basics: Threats, Vulnerabilities, Scope and Identification, continued"
+   ],
+   [
+    119,
+    "Risk Basics: Threats, Vulnerabilities, Scope and Identification, continued"
+   ],
+   [
+    168,
+    "Risk Basics: Threats, Vulnerabilities, Scope and Identification, continued"
+   ],
+   [
+    211,
+    "Risk Basics: Threats, Vulnerabilities, Scope and Identification, continued"
+   ],
+   [
+    251,
+    "Risk Analysis and Assessment: Qualitative and Quantitative"
+   ],
+   [
+    300,
+    "Risk Analysis and Assessment: Qualitative and Quantitative, continued"
+   ],
+   [
+    335,
+    "Risk Analysis and Assessment: Qualitative and Quantitative, continued"
+   ],
+   [
+    361,
+    "Risk Analysis and Assessment: Qualitative and Quantitative, continued"
+   ],
+   [
+    404,
+    "Risk Analysis and Assessment: Qualitative and Quantitative, continued"
+   ],
+   [
+    442,
+    "Risk Response, Treatment and Controls"
+   ],
+   [
+    488,
+    "Risk Response, Treatment and Controls, continued"
+   ],
+   [
+    525,
+    "Risk Response, Treatment and Controls, continued"
+   ],
+   [
+    567,
+    "Risk Response, Treatment and Controls, continued"
+   ],
+   [
+    615,
+    "Risk Response, Treatment and Controls, continued"
+   ],
+   [
+    651,
+    "Control Assessments, Continuous Monitoring, Reporting and Improvement"
+   ]
+  ]
+ },
+ "CC39CSFzbS0": {
+  "course": "cissp",
+  "key": "05-Risk-Management-Concepts-part-2",
+  "title": "CISSP Exam Prep Module 5 Part 2 of 2: Assessing, Treating and Monitoring Risk",
+  "seconds": 628,
+  "published": "2026-12-29T15:58:50Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Control Assessments, Continuous Monitoring, Reporting and Improvement, continued"
+   ],
+   [
+    43,
+    "Control Assessments, Continuous Monitoring, Reporting and Improvement, continued"
+   ],
+   [
+    97,
+    "Risk Frameworks"
+   ],
+   [
+    151,
+    "Risk Frameworks, continued"
+   ],
+   [
+    181,
+    "Risk Frameworks, continued"
+   ]
+  ]
+ },
+ "eSqHfSETKmM": {
+  "course": "cissp",
+  "key": "06-Threat-Modeling-Supply-Chain-Risk-and-Security-Awareness-part-1",
+  "title": "CISSP Exam Prep Module 6 Part 1 of 2: Threat Modeling Concepts",
+  "seconds": 560,
+  "published": "2026-12-29T15:59:04Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Threat Modeling Concepts"
+   ],
+   [
+    105,
+    "Threat Modeling Concepts, continued"
+   ],
+   [
+    114,
+    "Threat Modeling Concepts, continued"
+   ],
+   [
+    156,
+    "Threat Modeling Concepts, continued"
+   ],
+   [
+    198,
+    "Threat Modeling Methodologies"
+   ],
+   [
+    246,
+    "Threat Modeling Methodologies, continued"
+   ],
+   [
+    294,
+    "Threat Modeling Methodologies, continued"
+   ],
+   [
+    340,
+    "Supply Chain Risk Management (SCRM)"
+   ],
+   [
+    366,
+    "Supply Chain Risk Management (SCRM), continued"
+   ],
+   [
+    422,
+    "Supply Chain Risk Management (SCRM), continued"
+   ],
+   [
+    463,
+    "Supply Chain Risk Management (SCRM), continued"
+   ],
+   [
+    514,
+    "Security Awareness, Education and Training Program"
+   ]
+  ]
+ },
+ "RXIvVT2KCnU": {
+  "course": "cissp",
+  "key": "06-Threat-Modeling-Supply-Chain-Risk-and-Security-Awareness-part-2",
+  "title": "CISSP Exam Prep Module 6 Part 2 of 2: Supply Chain Risk and Awareness Training",
+  "seconds": 605,
+  "published": "2026-12-29T15:59:33Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Security Awareness, Education and Training Program, continued"
+   ],
+   [
+    52,
+    "Security Awareness, Education and Training Program, continued"
+   ],
+   [
+    92,
+    "Security Awareness, Education and Training Program, continued"
+   ]
+  ]
+ },
+ "xBdVywQkalY": {
+  "course": "cissp",
+  "key": "07-Information-Classification-Handling-and-Secure-Provisioning-part-1",
+  "title": "CISSP Exam Prep Module 7 Part 1 of 2: Data and Asset Classification",
+  "seconds": 594,
+  "published": "2026-12-29T15:59:55Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Data Classification and Asset Classification"
+   ],
+   [
+    96,
+    "Data Classification and Asset Classification, continued"
+   ],
+   [
+    110,
+    "Data Classification and Asset Classification, continued"
+   ],
+   [
+    141,
+    "Data Classification and Asset Classification, continued"
+   ],
+   [
+    195,
+    "Data Classification and Asset Classification, continued"
+   ],
+   [
+    224,
+    "Data Classification and Asset Classification, continued"
+   ],
+   [
+    275,
+    "Handling Requirements: Physical and Digital"
+   ],
+   [
+    318,
+    "Handling Requirements: Physical and Digital, continued"
+   ],
+   [
+    355,
+    "Handling Requirements: Physical and Digital, continued"
+   ],
+   [
+    403,
+    "Secure Media Destruction and Data Encryption"
+   ],
+   [
+    431,
+    "Secure Media Destruction and Data Encryption, continued"
+   ],
+   [
+    479,
+    "Secure Media Destruction and Data Encryption, continued"
+   ],
+   [
+    539,
+    "Secure Media Destruction and Data Encryption, continued"
+   ]
+  ]
+ },
+ "6hXhGM0JYbI": {
+  "course": "cissp",
+  "key": "07-Information-Classification-Handling-and-Secure-Provisioning-part-2",
+  "title": "CISSP Exam Prep Module 7 Part 2 of 2: Handling and Secure Provisioning",
+  "seconds": 580,
+  "published": "2026-12-29T16:00:25Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Secure Provisioning: Ownership, Inventory and Asset Management"
+   ],
+   [
+    46,
+    "Secure Provisioning: Ownership, Inventory and Asset Management, continued"
+   ],
+   [
+    74,
+    "Secure Provisioning: Ownership, Inventory and Asset Management, continued"
+   ],
+   [
+    108,
+    "Secure Provisioning: Ownership, Inventory and Asset Management, continued"
+   ]
+  ]
+ },
+ "9poUfX-VaL4": {
+  "course": "cissp",
+  "key": "08-Data-Lifecycle-Asset-Management-and-Data-Security-Controls-part-1",
+  "title": "CISSP Exam Prep Module 8 Part 1 of 2: The Data Lifecycle and Roles",
+  "seconds": 634,
+  "published": "2026-12-29T16:00:40Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "The Data Lifecycle, Policy and Roles"
+   ],
+   [
+    96,
+    "The Data Lifecycle, Policy and Roles, continued"
+   ],
+   [
+    107,
+    "The Data Lifecycle, Policy and Roles, continued"
+   ],
+   [
+    156,
+    "The Data Lifecycle, Policy and Roles, continued"
+   ],
+   [
+    201,
+    "The Data Lifecycle, Policy and Roles, continued"
+   ],
+   [
+    237,
+    "Retention, Remanence and Destruction"
+   ],
+   [
+    265,
+    "Retention, Remanence and Destruction, continued"
+   ],
+   [
+    292,
+    "Retention, Remanence and Destruction, continued"
+   ],
+   [
+    354,
+    "Retention, Remanence and Destruction, continued"
+   ],
+   [
+    411,
+    "Asset Management, End of Life and End of Support"
+   ],
+   [
+    441,
+    "Asset Management, End of Life and End of Support, continued"
+   ],
+   [
+    487,
+    "Asset Management, End of Life and End of Support, continued"
+   ],
+   [
+    521,
+    "Asset Management, End of Life and End of Support, continued"
+   ],
+   [
+    556,
+    "Data Security Controls and Compliance Requirements"
+   ],
+   [
+    604,
+    "Data Security Controls and Compliance Requirements, continued"
+   ]
+  ]
+ },
+ "oNeZmnCak20": {
+  "course": "cissp",
+  "key": "08-Data-Lifecycle-Asset-Management-and-Data-Security-Controls-part-2",
+  "title": "CISSP Exam Prep Module 8 Part 2 of 2: Data Security Controls and Compliance",
+  "seconds": 597,
+  "published": "2026-12-29T16:01:02Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Data Security Controls and Compliance Requirements, continued"
+   ],
+   [
+    33,
+    "Data Security Controls and Compliance Requirements, continued"
+   ],
+   [
+    69,
+    "Data Security Controls and Compliance Requirements, continued"
+   ],
+   [
+    99,
+    "Data Security Controls and Compliance Requirements, continued"
+   ]
+  ]
+ },
+ "RhBeruSuufc": {
+  "course": "cissp",
+  "key": "09-Secure-Design-Principles-and-Security-Models-part-1",
+  "title": "CISSP Exam Prep Module 9 Part 1 of 2: Core Secure Design Principles",
+  "seconds": 635,
+  "published": "2026-12-29T16:01:36Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Core Secure Design Principles"
+   ],
+   [
+    88,
+    "Core Secure Design Principles, continued"
+   ],
+   [
+    100,
+    "Core Secure Design Principles, continued"
+   ],
+   [
+    139,
+    "Core Secure Design Principles, continued"
+   ],
+   [
+    160,
+    "Core Secure Design Principles, continued"
+   ],
+   [
+    190,
+    "Core Secure Design Principles, continued"
+   ],
+   [
+    232,
+    "Core Secure Design Principles, continued"
+   ],
+   [
+    268,
+    "Zero Trust, SASE, Shared Responsibility and Privacy"
+   ],
+   [
+    323,
+    "Zero Trust, SASE, Shared Responsibility and Privacy, continued"
+   ],
+   [
+    364,
+    "Zero Trust, SASE, Shared Responsibility and Privacy, continued"
+   ],
+   [
+    396,
+    "Zero Trust, SASE, Shared Responsibility and Privacy, continued"
+   ],
+   [
+    442,
+    "Zero Trust, SASE, Shared Responsibility and Privacy, continued"
+   ],
+   [
+    498,
+    "Security Models: The Foundations"
+   ],
+   [
+    522,
+    "Security Models: The Foundations, continued"
+   ],
+   [
+    558,
+    "Security Models: The Foundations, continued"
+   ],
+   [
+    582,
+    "Security Models: The Foundations, continued"
+   ]
+  ]
+ },
+ "fYrhnZ2fqvk": {
+  "course": "cissp",
+  "key": "09-Secure-Design-Principles-and-Security-Models-part-2",
+  "title": "CISSP Exam Prep Module 9 Part 2 of 2: Security Models",
+  "seconds": 653,
+  "published": "2026-12-29T16:02:05Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Security Models: The Foundations, continued"
+   ],
+   [
+    30,
+    "Commercial, Conflict and Rights Models"
+   ],
+   [
+    76,
+    "Commercial, Conflict and Rights Models, continued"
+   ],
+   [
+    101,
+    "Commercial, Conflict and Rights Models, continued"
+   ],
+   [
+    123,
+    "Commercial, Conflict and Rights Models, continued"
+   ],
+   [
+    153,
+    "Commercial, Conflict and Rights Models, continued"
+   ]
+  ]
+ },
+ "u4PZEcMnZhw": {
+  "course": "cissp",
+  "key": "10-Selecting-Controls-and-System-Security-Capabilities-part-1",
+  "title": "CISSP Exam Prep Module 10 Part 1 of 2: Selecting Controls from Requirements",
+  "seconds": 647,
+  "published": "2026-12-29T16:02:23Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Selecting Controls from System Security Requirements"
+   ],
+   [
+    87,
+    "Selecting Controls from System Security Requirements, continued"
+   ],
+   [
+    99,
+    "Selecting Controls from System Security Requirements, continued"
+   ],
+   [
+    121,
+    "Selecting Controls from System Security Requirements, continued"
+   ],
+   [
+    180,
+    "Selecting Controls from System Security Requirements, continued"
+   ],
+   [
+    224,
+    "Selecting Controls from System Security Requirements, continued"
+   ],
+   [
+    266,
+    "Selecting Controls from System Security Requirements, continued"
+   ],
+   [
+    323,
+    "Memory Protection"
+   ],
+   [
+    364,
+    "Memory Protection, continued"
+   ],
+   [
+    387,
+    "Memory Protection, continued"
+   ],
+   [
+    433,
+    "TPM, HSM and Secure Boot"
+   ],
+   [
+    478,
+    "TPM, HSM and Secure Boot, continued"
+   ],
+   [
+    525,
+    "TPM, HSM and Secure Boot, continued"
+   ],
+   [
+    598,
+    "Trusted Computing Base, Reference Monitor and Trusted Platforms"
+   ]
+  ]
+ },
+ "Xr69yWvTGKY": {
+  "course": "cissp",
+  "key": "10-Selecting-Controls-and-System-Security-Capabilities-part-2",
+  "title": "CISSP Exam Prep Module 10 Part 2 of 2: TCB, Reference Monitor and TPM",
+  "seconds": 653,
+  "published": "2026-12-29T16:02:36Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Trusted Computing Base, Reference Monitor and Trusted Platforms, continued"
+   ],
+   [
+    43,
+    "Trusted Computing Base, Reference Monitor and Trusted Platforms, continued"
+   ],
+   [
+    89,
+    "Encryption and Decryption as a System Capability"
+   ],
+   [
+    137,
+    "Encryption and Decryption as a System Capability, continued"
+   ],
+   [
+    180,
+    "Encryption and Decryption as a System Capability, continued"
+   ]
+  ]
+ },
+ "Tt1b-8wgrbs": {
+  "course": "cissp",
+  "key": "11-Vulnerabilities-of-Architectures-Designs-and-Solution-Elements-part-1",
+  "title": "CISSP Exam Prep Module 11 Part 1 of 2: Clients, Servers, Databases and Crypto",
+  "seconds": 748,
+  "published": "2026-12-29T16:03:01Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Clients, Servers, Databases and Cryptographic Systems"
+   ],
+   [
+    103,
+    "Clients, Servers, Databases and Cryptographic Systems, continued"
+   ],
+   [
+    116,
+    "Clients, Servers, Databases and Cryptographic Systems, continued"
+   ],
+   [
+    155,
+    "Clients, Servers, Databases and Cryptographic Systems, continued"
+   ],
+   [
+    194,
+    "Clients, Servers, Databases and Cryptographic Systems, continued"
+   ],
+   [
+    238,
+    "Clients, Servers, Databases and Cryptographic Systems, continued"
+   ],
+   [
+    291,
+    "Operational Technology, IoT, Embedded and Autonomous Systems"
+   ],
+   [
+    340,
+    "Operational Technology, IoT, Embedded and Autonomous Systems, continued"
+   ],
+   [
+    393,
+    "Operational Technology, IoT, Embedded and Autonomous Systems, continued"
+   ],
+   [
+    452,
+    "Operational Technology, IoT, Embedded and Autonomous Systems, continued"
+   ],
+   [
+    500,
+    "Cloud, Distributed, Microservices, Containers and Serverless"
+   ],
+   [
+    535,
+    "Cloud, Distributed, Microservices, Containers and Serverless, continued"
+   ],
+   [
+    575,
+    "Cloud, Distributed, Microservices, Containers and Serverless, continued"
+   ],
+   [
+    617,
+    "Cloud, Distributed, Microservices, Containers and Serverless, continued"
+   ],
+   [
+    652,
+    "Cloud, Distributed, Microservices, Containers and Serverless, continued"
+   ],
+   [
+    707,
+    "Virtualized, Edge, High-Performance Computing, Supply Chain and Quantum"
+   ]
+  ]
+ },
+ "XOELhaRXfqA": {
+  "course": "cissp",
+  "key": "11-Vulnerabilities-of-Architectures-Designs-and-Solution-Elements-part-2",
+  "title": "CISSP Exam Prep Module 11 Part 2 of 2: Cloud, Edge, Supply Chain and Quantum",
+  "seconds": 665,
+  "published": "2026-12-29T16:03:34Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Virtualized, Edge, High-Performance Computing, Supply Chain and Quantum, continued"
+   ],
+   [
+    42,
+    "Virtualized, Edge, High-Performance Computing, Supply Chain and Quantum, continued"
+   ],
+   [
+    66,
+    "Virtualized, Edge, High-Performance Computing, Supply Chain and Quantum, continued"
+   ],
+   [
+    108,
+    "Virtualized, Edge, High-Performance Computing, Supply Chain and Quantum, continued"
+   ],
+   [
+    148,
+    "Virtualized, Edge, High-Performance Computing, Supply Chain and Quantum, continued"
+   ]
+  ]
+ },
+ "qYV02tyktxE": {
+  "course": "cissp",
+  "key": "12-Cryptographic-Solutions-part-1",
+  "title": "CISSP Exam Prep Module 12 Part 1 of 2: Cryptography Goals and Methods",
+  "seconds": 623,
+  "published": "2026-12-29T16:04:17Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Goals, Terms and How the Methods Fit Together"
+   ],
+   [
+    114,
+    "Goals, Terms and How the Methods Fit Together, continued"
+   ],
+   [
+    128,
+    "Goals, Terms and How the Methods Fit Together, continued"
+   ],
+   [
+    202,
+    "The Cryptographic Life Cycle"
+   ],
+   [
+    218,
+    "The Cryptographic Life Cycle, continued"
+   ],
+   [
+    284,
+    "Cryptographic Methods"
+   ],
+   [
+    304,
+    "Cryptographic Methods, continued"
+   ],
+   [
+    340,
+    "Cryptographic Methods, continued"
+   ],
+   [
+    391,
+    "Cryptographic Methods, continued"
+   ],
+   [
+    426,
+    "Cryptographic Methods, continued"
+   ],
+   [
+    458,
+    "Cryptographic Methods, continued"
+   ],
+   [
+    511,
+    "Digital Signatures, MACs, Certificates and PKI"
+   ],
+   [
+    540,
+    "Digital Signatures, MACs, Certificates and PKI, continued"
+   ],
+   [
+    581,
+    "Digital Signatures, MACs, Certificates and PKI, continued"
+   ]
+  ]
+ },
+ "98ku0buoAxc": {
+  "course": "cissp",
+  "key": "12-Cryptographic-Solutions-part-2",
+  "title": "CISSP Exam Prep Module 12 Part 2 of 2: Signatures, PKI and Key Management",
+  "seconds": 585,
+  "published": "2026-12-29T16:14:14Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Digital Signatures, MACs, Certificates and PKI, continued"
+   ],
+   [
+    44,
+    "Key Management Practices"
+   ],
+   [
+    88,
+    "Key Management Practices, continued"
+   ],
+   [
+    105,
+    "Key Management Practices, continued"
+   ]
+  ]
+ },
+ "0I6sgNJFhOo": {
+  "course": "cissp",
+  "key": "13-Cryptanalytic-Attacks-Facility-Security-and-System-Lifecycle-part-1",
+  "title": "CISSP Exam Prep Module 13 Part 1 of 2: Attacks on Cryptography",
+  "seconds": 659,
+  "published": "2026-12-29T16:04:43Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Attacks on Cryptography Itself"
+   ],
+   [
+    88,
+    "Attacks on Cryptography Itself, continued"
+   ],
+   [
+    101,
+    "Attacks on Cryptography Itself, continued"
+   ],
+   [
+    154,
+    "Attacks on Cryptography Itself, continued"
+   ],
+   [
+    202,
+    "Attacks on Cryptography Itself, continued"
+   ],
+   [
+    213,
+    "Attacks on Cryptography Itself, continued"
+   ],
+   [
+    238,
+    "Attacks on Credentials, Sessions and Systems"
+   ],
+   [
+    285,
+    "Attacks on Credentials, Sessions and Systems, continued"
+   ],
+   [
+    323,
+    "Attacks on Credentials, Sessions and Systems, continued"
+   ],
+   [
+    353,
+    "Attacks on Credentials, Sessions and Systems, continued"
+   ],
+   [
+    394,
+    "Site and Facility Security: Principles and Controls"
+   ],
+   [
+    444,
+    "Site and Facility Security: Principles and Controls, continued"
+   ],
+   [
+    485,
+    "Site and Facility Security: Principles and Controls, continued"
+   ],
+   [
+    514,
+    "Site and Facility Security: Principles and Controls, continued"
+   ],
+   [
+    551,
+    "Environmental Issues, Fire and Power"
+   ],
+   [
+    577,
+    "Environmental Issues, Fire and Power, continued"
+   ],
+   [
+    634,
+    "Environmental Issues, Fire and Power, continued"
+   ]
+  ]
+ },
+ "qagM6WgR11o": {
+  "course": "cissp",
+  "key": "13-Cryptanalytic-Attacks-Facility-Security-and-System-Lifecycle-part-2",
+  "title": "CISSP Exam Prep Module 13 Part 2 of 2: Facility Security and System Lifecycle",
+  "seconds": 627,
+  "published": "2026-12-29T16:05:07Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Environmental Issues, Fire and Power, continued"
+   ],
+   [
+    52,
+    "Managing the Information System Lifecycle"
+   ],
+   [
+    99,
+    "Managing the Information System Lifecycle, continued"
+   ],
+   [
+    147,
+    "Managing the Information System Lifecycle, continued"
+   ]
+  ]
+ },
+ "LEX0Q4pj7m4": {
+  "course": "cissp",
+  "key": "14-Secure-Network-Architecture-and-Design-part-1",
+  "title": "CISSP Exam Prep Module 14 Part 1 of 2: OSI, TCP/IP and IP Addressing",
+  "seconds": 722,
+  "published": "2026-12-29T16:05:30Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "The OSI and TCP/IP Models and IP Addressing"
+   ],
+   [
+    103,
+    "The OSI and TCP/IP Models and IP Addressing, continued"
+   ],
+   [
+    117,
+    "The OSI and TCP/IP Models and IP Addressing, continued"
+   ],
+   [
+    207,
+    "The OSI and TCP/IP Models and IP Addressing, continued"
+   ],
+   [
+    240,
+    "The OSI and TCP/IP Models and IP Addressing, continued"
+   ],
+   [
+    288,
+    "Secure Protocols, Multilayer Protocols and Converged Protocols"
+   ],
+   [
+    332,
+    "Secure Protocols, Multilayer Protocols and Converged Protocols, continued"
+   ],
+   [
+    393,
+    "Secure Protocols, Multilayer Protocols and Converged Protocols, continued"
+   ],
+   [
+    434,
+    "Secure Protocols, Multilayer Protocols and Converged Protocols, continued"
+   ],
+   [
+    469,
+    "Architecture, Traffic Flows, Segmentation and Edge"
+   ],
+   [
+    508,
+    "Architecture, Traffic Flows, Segmentation and Edge, continued"
+   ],
+   [
+    555,
+    "Architecture, Traffic Flows, Segmentation and Edge, continued"
+   ],
+   [
+    612,
+    "Architecture, Traffic Flows, Segmentation and Edge, continued"
+   ],
+   [
+    665,
+    "Wireless, Cellular and Satellite Networks"
+   ]
+  ]
+ },
+ "t68LevZUMmU": {
+  "course": "cissp",
+  "key": "14-Secure-Network-Architecture-and-Design-part-2",
+  "title": "CISSP Exam Prep Module 14 Part 2 of 2: Wireless, Cellular and Satellite",
+  "seconds": 700,
+  "published": "2026-12-29T16:05:43Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Wireless, Cellular and Satellite Networks, continued"
+   ],
+   [
+    49,
+    "Wireless, Cellular and Satellite Networks, continued"
+   ],
+   [
+    77,
+    "CDN, SDN, VPC, Monitoring and Software-Defined Security"
+   ],
+   [
+    106,
+    "CDN, SDN, VPC, Monitoring and Software-Defined Security, continued"
+   ],
+   [
+    152,
+    "CDN, SDN, VPC, Monitoring and Software-Defined Security, continued"
+   ],
+   [
+    207,
+    "CDN, SDN, VPC, Monitoring and Software-Defined Security, continued"
+   ]
+  ]
+ },
+ "13y_Gwpi3t4": {
+  "course": "cissp",
+  "key": "15-Securing-Network-Components-part-1",
+  "title": "CISSP Exam Prep Module 15 Part 1 of 2: Network Components and Security",
+  "seconds": 633,
+  "published": "2026-12-29T16:06:04Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Network Components and Where Security Fits"
+   ],
+   [
+    92,
+    "Network Components and Where Security Fits, continued"
+   ],
+   [
+    104,
+    "Network Components and Where Security Fits, continued"
+   ],
+   [
+    139,
+    "Network Components and Where Security Fits, continued"
+   ],
+   [
+    173,
+    "Network Components and Where Security Fits, continued"
+   ],
+   [
+    210,
+    "Operation of Infrastructure: Redundant Power, Warranty and Support"
+   ],
+   [
+    253,
+    "Operation of Infrastructure: Redundant Power, Warranty and Support, continued"
+   ],
+   [
+    285,
+    "Operation of Infrastructure: Redundant Power, Warranty and Support, continued"
+   ],
+   [
+    334,
+    "Transmission Media"
+   ],
+   [
+    389,
+    "Transmission Media, continued"
+   ],
+   [
+    434,
+    "Transmission Media, continued"
+   ],
+   [
+    480,
+    "Network Access Control (NAC)"
+   ],
+   [
+    510,
+    "Network Access Control (NAC), continued"
+   ],
+   [
+    539,
+    "Network Access Control (NAC), continued"
+   ],
+   [
+    584,
+    "Network Access Control (NAC), continued"
+   ]
+  ]
+ },
+ "zQ8_dDaXiUM": {
+  "course": "cissp",
+  "key": "15-Securing-Network-Components-part-2",
+  "title": "CISSP Exam Prep Module 15 Part 2 of 2: Endpoint Security",
+  "seconds": 572,
+  "published": "2026-12-29T16:06:33Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Endpoint Security"
+   ],
+   [
+    20,
+    "Endpoint Security, continued"
+   ],
+   [
+    54,
+    "Endpoint Security, continued"
+   ],
+   [
+    83,
+    "Endpoint Security, continued"
+   ]
+  ]
+ },
+ "55BrYq0mDt0": {
+  "course": "cissp",
+  "key": "16-Secure-Communication-Channels-part-1",
+  "title": "CISSP Exam Prep Module 16 Part 1 of 2: Voice, Video and Collaboration",
+  "seconds": 541,
+  "published": "2026-12-29T16:06:52Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Voice, Video and Collaboration"
+   ],
+   [
+    94,
+    "Voice, Video and Collaboration, continued"
+   ],
+   [
+    104,
+    "Voice, Video and Collaboration, continued"
+   ],
+   [
+    156,
+    "Voice, Video and Collaboration, continued"
+   ],
+   [
+    193,
+    "Voice, Video and Collaboration, continued"
+   ],
+   [
+    224,
+    "Voice, Video and Collaboration, continued"
+   ],
+   [
+    268,
+    "Remote Access"
+   ],
+   [
+    308,
+    "Remote Access, continued"
+   ],
+   [
+    338,
+    "Remote Access, continued"
+   ],
+   [
+    374,
+    "Remote Access, continued"
+   ],
+   [
+    403,
+    "Remote Access, continued"
+   ],
+   [
+    456,
+    "Data Communications"
+   ],
+   [
+    496,
+    "Data Communications, continued"
+   ]
+  ]
+ },
+ "RcsXmnFg-2s": {
+  "course": "cissp",
+  "key": "16-Secure-Communication-Channels-part-2",
+  "title": "CISSP Exam Prep Module 16 Part 2 of 2: Data Communications and Third Parties",
+  "seconds": 597,
+  "published": "2026-12-29T16:07:15Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Data Communications, continued"
+   ],
+   [
+    49,
+    "Third-Party Connectivity"
+   ],
+   [
+    72,
+    "Third-Party Connectivity, continued"
+   ],
+   [
+    123,
+    "Third-Party Connectivity, continued"
+   ]
+  ]
+ },
+ "BkWRxxfZ7yg": {
+  "course": "cissp",
+  "key": "17-Physical-and-Logical-Access-Identification-and-Authentication-part-1",
+  "title": "CISSP Exam Prep Module 17 Part 1 of 2: Physical and Logical Access",
+  "seconds": 624,
+  "published": "2026-12-29T16:07:33Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Managing Physical and Logical Access"
+   ],
+   [
+    97,
+    "Managing Physical and Logical Access, continued"
+   ],
+   [
+    108,
+    "Managing Physical and Logical Access, continued"
+   ],
+   [
+    163,
+    "Managing Physical and Logical Access, continued"
+   ],
+   [
+    205,
+    "Managing Physical and Logical Access, continued"
+   ],
+   [
+    241,
+    "Identification, Authentication, AAA and Identity Establishment"
+   ],
+   [
+    283,
+    "Identification, Authentication, AAA and Identity Establishment, continued"
+   ],
+   [
+    328,
+    "Identification, Authentication, AAA and Identity Establishment, continued"
+   ],
+   [
+    371,
+    "Identification, Authentication, AAA and Identity Establishment, continued"
+   ],
+   [
+    432,
+    "Authentication Factors, MFA and Credentials"
+   ],
+   [
+    486,
+    "Authentication Factors, MFA and Credentials, continued"
+   ],
+   [
+    543,
+    "Authentication Factors, MFA and Credentials, continued"
+   ],
+   [
+    596,
+    "Biometrics and Passwordless Authentication"
+   ]
+  ]
+ },
+ "UvpCiYW2FeM": {
+  "course": "cissp",
+  "key": "17-Physical-and-Logical-Access-Identification-and-Authentication-part-2",
+  "title": "CISSP Exam Prep Module 17 Part 2 of 2: Biometrics and Passwordless Login",
+  "seconds": 567,
+  "published": "2026-12-29T16:08:01Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Biometrics and Passwordless Authentication, continued"
+   ],
+   [
+    32,
+    "Biometrics and Passwordless Authentication, continued"
+   ],
+   [
+    91,
+    "Biometrics and Passwordless Authentication, continued"
+   ]
+  ]
+ },
+ "zqH9OGiH3hg": {
+  "course": "cissp",
+  "key": "18-Federated-Identity-Authorization-and-Access-Control-Models-part-1",
+  "title": "CISSP Exam Prep Module 18 Part 1 of 2: Federated Identity",
+  "seconds": 602,
+  "published": "2026-12-29T16:08:16Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Federated Identity with a Third-Party Service"
+   ],
+   [
+    92,
+    "Federated Identity with a Third-Party Service, continued"
+   ],
+   [
+    104,
+    "Federated Identity with a Third-Party Service, continued"
+   ],
+   [
+    159,
+    "Federated Identity with a Third-Party Service, continued"
+   ],
+   [
+    218,
+    "Federated Identity with a Third-Party Service, continued"
+   ],
+   [
+    258,
+    "Federation Protocols: SAML, OIDC and OAuth"
+   ],
+   [
+    300,
+    "Federation Protocols: SAML, OIDC and OAuth, continued"
+   ],
+   [
+    321,
+    "Federation Protocols: SAML, OIDC and OAuth, continued"
+   ],
+   [
+    357,
+    "Federation Protocols: SAML, OIDC and OAuth, continued"
+   ],
+   [
+    404,
+    "Authorization and Access Control Models"
+   ],
+   [
+    472,
+    "Authorization and Access Control Models, continued"
+   ],
+   [
+    504,
+    "Authorization and Access Control Models, continued"
+   ],
+   [
+    530,
+    "Authorization and Access Control Models, continued"
+   ],
+   [
+    567,
+    "Authorization and Access Control Models, continued"
+   ]
+  ]
+ },
+ "FlfBRHQcIfc": {
+  "course": "cissp",
+  "key": "18-Federated-Identity-Authorization-and-Access-Control-Models-part-2",
+  "title": "CISSP Exam Prep Module 18 Part 2 of 2: Authorization, Access Models and Zero Trust",
+  "seconds": 583,
+  "published": "2026-12-29T16:08:34Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Authorization and Access Control Models, continued"
+   ],
+   [
+    46,
+    "Access Policy Enforcement and Zero Trust"
+   ],
+   [
+    85,
+    "Access Policy Enforcement and Zero Trust, continued"
+   ],
+   [
+    124,
+    "Access Policy Enforcement and Zero Trust, continued"
+   ]
+  ]
+ },
+ "f8JzSTjjJZQ": {
+  "course": "cissp",
+  "key": "19-Provisioning-Lifecycle-and-Authentication-Systems-part-1",
+  "title": "CISSP Exam Prep Module 19 Part 1 of 2: Kerberos, SSO and Auth Systems",
+  "seconds": 579,
+  "published": "2026-12-29T16:08:59Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Authentication and Authorization Systems: Kerberos and SSO"
+   ],
+   [
+    113,
+    "Authentication and Authorization Systems: Kerberos and SSO, continued"
+   ],
+   [
+    126,
+    "Authentication and Authorization Systems: Kerberos and SSO, continued"
+   ],
+   [
+    182,
+    "Authentication and Authorization Systems: Kerberos and SSO, continued"
+   ],
+   [
+    233,
+    "Authentication and Authorization Systems: Kerberos and SSO, continued"
+   ],
+   [
+    293,
+    "RADIUS, TACACS+ and Network Access"
+   ],
+   [
+    346,
+    "RADIUS, TACACS+ and Network Access, continued"
+   ],
+   [
+    372,
+    "RADIUS, TACACS+ and Network Access, continued"
+   ],
+   [
+    421,
+    "RADIUS, TACACS+ and Network Access, continued"
+   ],
+   [
+    457,
+    "Provisioning, Deprovisioning and Role Changes"
+   ],
+   [
+    476,
+    "Provisioning, Deprovisioning and Role Changes, continued"
+   ],
+   [
+    529,
+    "Provisioning, Deprovisioning and Role Changes, continued"
+   ]
+  ]
+ },
+ "Idx8IMDZLgc": {
+  "course": "cissp",
+  "key": "19-Provisioning-Lifecycle-and-Authentication-Systems-part-2",
+  "title": "CISSP Exam Prep Module 19 Part 2 of 2: Account Reviews and Privileged Access",
+  "seconds": 598,
+  "published": "2026-12-29T16:09:17Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Account Reviews, Privilege Escalation and Service Accounts"
+   ],
+   [
+    39,
+    "Account Reviews, Privilege Escalation and Service Accounts, continued"
+   ],
+   [
+    79,
+    "Account Reviews, Privilege Escalation and Service Accounts, continued"
+   ],
+   [
+    119,
+    "Account Reviews, Privilege Escalation and Service Accounts, continued"
+   ]
+  ]
+ },
+ "vQuv4uxfNa0": {
+  "course": "cissp",
+  "key": "20-Assessment-Strategy-and-Security-Controls-Testing-part-1",
+  "title": "CISSP Exam Prep Module 20 Part 1 of 2: Assessment and Audit Strategy",
+  "seconds": 573,
+  "published": "2026-12-29T16:09:41Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Assessment, Test and Audit Strategy"
+   ],
+   [
+    98,
+    "Assessment, Test and Audit Strategy, continued"
+   ],
+   [
+    109,
+    "Assessment, Test and Audit Strategy, continued"
+   ],
+   [
+    153,
+    "Assessment, Test and Audit Strategy, continued"
+   ],
+   [
+    184,
+    "Assessment, Test and Audit Strategy, continued"
+   ],
+   [
+    221,
+    "Assessment, Test and Audit Strategy, continued"
+   ],
+   [
+    261,
+    "Vulnerability Assessment and Penetration Testing"
+   ],
+   [
+    310,
+    "Vulnerability Assessment and Penetration Testing, continued"
+   ],
+   [
+    358,
+    "Vulnerability Assessment and Penetration Testing, continued"
+   ],
+   [
+    431,
+    "Logs, Transactions, Code and Misuse"
+   ],
+   [
+    475,
+    "Logs, Transactions, Code and Misuse, continued"
+   ],
+   [
+    508,
+    "Logs, Transactions, Code and Misuse, continued"
+   ],
+   [
+    545,
+    "Coverage, Interfaces, Attack Simulations and Compliance Checks"
+   ]
+  ]
+ },
+ "A1Wt4ejCEKs": {
+  "course": "cissp",
+  "key": "20-Assessment-Strategy-and-Security-Controls-Testing-part-2",
+  "title": "CISSP Exam Prep Module 20 Part 2 of 2: Testing Methods and Compliance Checks",
+  "seconds": 551,
+  "published": "2026-12-29T16:09:59Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    356,
+    "Recall check"
+   ],
+   [
+    470,
+    "Module recap"
+   ]
+  ]
+ },
+ "YynZVeoBvqU": {
+  "course": "cissp",
+  "key": "21-Security-Process-Data-Reporting-and-Audits-part-1",
+  "title": "CISSP Exam Prep Module 21 Part 1 of 2: Collecting Security Process Data",
+  "seconds": 509,
+  "published": "2026-12-29T16:10:17Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Collecting Security Process Data"
+   ],
+   [
+    97,
+    "Collecting Security Process Data, continued"
+   ],
+   [
+    108,
+    "Collecting Security Process Data, continued"
+   ],
+   [
+    139,
+    "Collecting Security Process Data, continued"
+   ],
+   [
+    169,
+    "Collecting Security Process Data, continued"
+   ],
+   [
+    204,
+    "Collecting Security Process Data, continued"
+   ],
+   [
+    241,
+    "Analyzing Output and Reporting"
+   ],
+   [
+    296,
+    "Analyzing Output and Reporting, continued"
+   ],
+   [
+    345,
+    "Analyzing Output and Reporting, continued"
+   ],
+   [
+    388,
+    "Security Audits: Internal, External and Third-Party"
+   ],
+   [
+    408,
+    "Security Audits: Internal, External and Third-Party, continued"
+   ],
+   [
+    455,
+    "Security Audits: Internal, External and Third-Party, continued"
+   ]
+  ]
+ },
+ "XbJwYnS3TYM": {
+  "course": "cissp",
+  "key": "21-Security-Process-Data-Reporting-and-Audits-part-2",
+  "title": "CISSP Exam Prep Module 21 Part 2 of 2: Audits and SOC Reports",
+  "seconds": 538,
+  "published": "2026-12-29T16:10:37Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    353,
+    "Recall check"
+   ],
+   [
+    459,
+    "Module recap"
+   ]
+  ]
+ },
+ "eUmTzxOWYuA": {
+  "course": "cissp",
+  "key": "22-Investigations-Logging-and-Monitoring-part-1",
+  "title": "CISSP Exam Prep Module 22 Part 1 of 2: Evidence Collection and Handling",
+  "seconds": 540,
+  "published": "2026-12-29T16:11:03Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Evidence Collection and Handling"
+   ],
+   [
+    87,
+    "Evidence Collection and Handling, continued"
+   ],
+   [
+    100,
+    "Evidence Collection and Handling, continued"
+   ],
+   [
+    136,
+    "Evidence Collection and Handling, continued"
+   ],
+   [
+    165,
+    "Evidence Collection and Handling, continued"
+   ],
+   [
+    210,
+    "Evidence Collection and Handling, continued"
+   ],
+   [
+    245,
+    "Techniques, Documentation and Digital Forensics"
+   ],
+   [
+    272,
+    "Techniques, Documentation and Digital Forensics, continued"
+   ],
+   [
+    314,
+    "Techniques, Documentation and Digital Forensics, continued"
+   ],
+   [
+    340,
+    "Techniques, Documentation and Digital Forensics, continued"
+   ],
+   [
+    395,
+    "Logging, IDPS, SIEM and SOAR"
+   ],
+   [
+    440,
+    "Logging, IDPS, SIEM and SOAR, continued"
+   ],
+   [
+    483,
+    "Logging, IDPS, SIEM and SOAR, continued"
+   ]
+  ]
+ },
+ "NDOlj1h66Zo": {
+  "course": "cissp",
+  "key": "22-Investigations-Logging-and-Monitoring-part-2",
+  "title": "CISSP Exam Prep Module 22 Part 2 of 2: Logging, Monitoring and Threat Intel",
+  "seconds": 571,
+  "published": "2026-12-29T16:11:17Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Egress Monitoring, Threat Intelligence and UEBA"
+   ],
+   [
+    40,
+    "Egress Monitoring, Threat Intelligence and UEBA, continued"
+   ],
+   [
+    83,
+    "Egress Monitoring, Threat Intelligence and UEBA, continued"
+   ]
+  ]
+ },
+ "slXWL86jHmM": {
+  "course": "cissp",
+  "key": "23-Configuration-Management-Security-Operations-and-Resources-part-1",
+  "title": "CISSP Exam Prep Module 23 Part 1 of 2: Configuration Management",
+  "seconds": 561,
+  "published": "2026-12-29T16:11:31Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Configuration Management"
+   ],
+   [
+    93,
+    "Configuration Management, continued"
+   ],
+   [
+    105,
+    "Configuration Management, continued"
+   ],
+   [
+    156,
+    "Configuration Management, continued"
+   ],
+   [
+    195,
+    "Configuration Management, continued"
+   ],
+   [
+    233,
+    "Foundational Security Operations Concepts"
+   ],
+   [
+    253,
+    "Foundational Security Operations Concepts, continued"
+   ],
+   [
+    295,
+    "Foundational Security Operations Concepts, continued"
+   ],
+   [
+    342,
+    "Foundational Security Operations Concepts, continued"
+   ],
+   [
+    386,
+    "Foundational Security Operations Concepts, continued"
+   ],
+   [
+    433,
+    "Resource Protection: Media Management and Protection"
+   ],
+   [
+    475,
+    "Resource Protection: Media Management and Protection, continued"
+   ],
+   [
+    505,
+    "Resource Protection: Media Management and Protection, continued"
+   ]
+  ]
+ },
+ "d7QDSPkaWTI": {
+  "course": "cissp",
+  "key": "23-Configuration-Management-Security-Operations-and-Resources-part-2",
+  "title": "CISSP Exam Prep Module 23 Part 2 of 2: Resource Protection and Media",
+  "seconds": 581,
+  "published": "2026-12-29T16:12:03Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Resource Protection: Media Management and Protection, continued"
+   ],
+   [
+    50,
+    "Protecting Data States"
+   ],
+   [
+    69,
+    "Protecting Data States, continued"
+   ]
+  ]
+ },
+ "NSNv34-TR4c": {
+  "course": "cissp",
+  "key": "24-Incident-Management-part-1",
+  "title": "CISSP Exam Prep Module 24 Part 1 of 2: Events, Incidents and the Lifecycle",
+  "seconds": 527,
+  "published": "2026-12-29T16:12:54Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Events, Incidents and the Lifecycle"
+   ],
+   [
+    109,
+    "Events, Incidents and the Lifecycle, continued"
+   ],
+   [
+    143,
+    "Events, Incidents and the Lifecycle, continued"
+   ],
+   [
+    154,
+    "Events, Incidents and the Lifecycle, continued"
+   ],
+   [
+    209,
+    "Detection and Response"
+   ],
+   [
+    258,
+    "Detection and Response, continued"
+   ],
+   [
+    291,
+    "Detection and Response, continued"
+   ],
+   [
+    334,
+    "Mitigation and Reporting"
+   ],
+   [
+    378,
+    "Mitigation and Reporting, continued"
+   ],
+   [
+    400,
+    "Mitigation and Reporting, continued"
+   ],
+   [
+    444,
+    "Mitigation and Reporting, continued"
+   ],
+   [
+    471,
+    "Recovery, Remediation, Lessons Learned and SOAR"
+   ],
+   [
+    499,
+    "Recovery, Remediation, Lessons Learned and SOAR, continued"
+   ]
+  ]
+ },
+ "nXNmobWYGu8": {
+  "course": "cissp",
+  "key": "24-Incident-Management-part-2",
+  "title": "CISSP Exam Prep Module 24 Part 2 of 2: Recovery, Remediation and SOAR",
+  "seconds": 557,
+  "published": "2026-12-29T16:12:40Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    368,
+    "Recall check"
+   ],
+   [
+    484,
+    "Module recap"
+   ]
+  ]
+ },
+ "pvC42UDOVIs": {
+  "course": "cissp",
+  "key": "25-Detection-Prevention-Patch-and-Change-Management-part-1",
+  "title": "CISSP Exam Prep Module 25 Part 1 of 2: Firewalls, IDS and IPS",
+  "seconds": 563,
+  "published": "2026-12-29T16:13:05Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Firewalls, IDS and IPS"
+   ],
+   [
+    120,
+    "Firewalls, IDS and IPS, continued"
+   ],
+   [
+    132,
+    "Firewalls, IDS and IPS, continued"
+   ],
+   [
+    156,
+    "Firewalls, IDS and IPS, continued"
+   ],
+   [
+    168,
+    "Firewalls, IDS and IPS, continued"
+   ],
+   [
+    220,
+    "Lists, Third-Party Services, Sandboxing and Honeypots"
+   ],
+   [
+    272,
+    "Lists, Third-Party Services, Sandboxing and Honeypots, continued"
+   ],
+   [
+    319,
+    "Lists, Third-Party Services, Sandboxing and Honeypots, continued"
+   ],
+   [
+    349,
+    "Endpoint Protection and ML and AI-Based Tools"
+   ],
+   [
+    395,
+    "Endpoint Protection and ML and AI-Based Tools, continued"
+   ],
+   [
+    441,
+    "Endpoint Protection and ML and AI-Based Tools, continued"
+   ],
+   [
+    470,
+    "Patch and Vulnerability Management"
+   ],
+   [
+    521,
+    "Patch and Vulnerability Management, continued"
+   ]
+  ]
+ },
+ "FiBT2I4nRlU": {
+  "course": "cissp",
+  "key": "25-Detection-Prevention-Patch-and-Change-Management-part-2",
+  "title": "CISSP Exam Prep Module 25 Part 2 of 2: Patch, Vulnerability and Change Management",
+  "seconds": 603,
+  "published": "2026-12-29T16:13:32Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Patch and Vulnerability Management, continued"
+   ],
+   [
+    43,
+    "Change Management"
+   ],
+   [
+    96,
+    "Change Management, continued"
+   ]
+  ]
+ },
+ "99J4FJL6BRk": {
+  "course": "cissp",
+  "key": "26-Recovery-Strategies-and-Disaster-Recovery-part-1",
+  "title": "CISSP Exam Prep Module 26 Part 1 of 2: Backup Storage Strategies",
+  "seconds": 600,
+  "published": "2026-12-29T16:13:50Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Backup Storage Strategies"
+   ],
+   [
+    94,
+    "Backup Storage Strategies, continued"
+   ],
+   [
+    143,
+    "Backup Storage Strategies, continued"
+   ],
+   [
+    177,
+    "Backup Storage Strategies, continued"
+   ],
+   [
+    204,
+    "Backup Storage Strategies, continued"
+   ],
+   [
+    225,
+    "Recovery Sites and Multiple Processing Sites"
+   ],
+   [
+    285,
+    "Recovery Sites and Multiple Processing Sites, continued"
+   ],
+   [
+    343,
+    "Resilience, High Availability, QoS and Fault Tolerance"
+   ],
+   [
+    385,
+    "Resilience, High Availability, QoS and Fault Tolerance, continued"
+   ],
+   [
+    440,
+    "DR Processes and Metrics"
+   ],
+   [
+    482,
+    "DR Processes and Metrics, continued"
+   ],
+   [
+    511,
+    "DR Processes and Metrics, continued"
+   ],
+   [
+    551,
+    "DR Processes and Metrics, continued"
+   ]
+  ]
+ },
+ "WGq71mnMz8o": {
+  "course": "cissp",
+  "key": "26-Recovery-Strategies-and-Disaster-Recovery-part-2",
+  "title": "CISSP Exam Prep Module 26 Part 2 of 2: Disaster Recovery Plans and Testing",
+  "seconds": 596,
+  "published": "2026-12-29T16:14:08Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Testing Disaster Recovery Plans"
+   ],
+   [
+    49,
+    "Testing Disaster Recovery Plans, continued"
+   ],
+   [
+    86,
+    "Testing Disaster Recovery Plans, continued"
+   ]
+  ]
+ },
+ "Vb9kQnN3J8U": {
+  "course": "cissp",
+  "key": "27-Business-Continuity-Exercises-Physical-and-Personnel-Safety-part-1",
+  "title": "CISSP Exam Prep Module 27 Part 1 of 2: Business Continuity Exercises",
+  "seconds": 605,
+  "published": "2026-12-29T16:14:31Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Business Continuity Planning Exercises"
+   ],
+   [
+    114,
+    "Business Continuity Planning Exercises, continued"
+   ],
+   [
+    166,
+    "Business Continuity Planning Exercises, continued"
+   ],
+   [
+    217,
+    "External Physical Security Controls"
+   ],
+   [
+    261,
+    "External Physical Security Controls, continued"
+   ],
+   [
+    275,
+    "External Physical Security Controls, continued"
+   ],
+   [
+    303,
+    "External Physical Security Controls, continued"
+   ],
+   [
+    334,
+    "External Physical Security Controls, continued"
+   ],
+   [
+    370,
+    "Internal Physical Security Controls"
+   ],
+   [
+    416,
+    "Internal Physical Security Controls, continued"
+   ],
+   [
+    443,
+    "Internal Physical Security Controls, continued"
+   ],
+   [
+    484,
+    "Personnel Safety: Duress and Travel"
+   ],
+   [
+    517,
+    "Personnel Safety: Duress and Travel, continued"
+   ],
+   [
+    560,
+    "Personnel Safety: Duress and Travel, continued"
+   ]
+  ]
+ },
+ "EL4CsXYus5M": {
+  "course": "cissp",
+  "key": "27-Business-Continuity-Exercises-Physical-and-Personnel-Safety-part-2",
+  "title": "CISSP Exam Prep Module 27 Part 2 of 2: Physical Security and Personnel Safety",
+  "seconds": 581,
+  "published": "2026-12-29T16:14:51Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Training and Emergency Management"
+   ],
+   [
+    29,
+    "Training and Emergency Management, continued"
+   ],
+   [
+    53,
+    "Training and Emergency Management, continued"
+   ],
+   [
+    103,
+    "Training and Emergency Management, continued"
+   ]
+  ]
+ },
+ "55rpyutyQw0": {
+  "course": "cissp",
+  "key": "28-Security-in-the-SDLC-and-Software-Development-Ecosystems-part-1",
+  "title": "CISSP Exam Prep Module 28 Part 1 of 2: The SDLC and Methodologies",
+  "seconds": 684,
+  "published": "2026-12-29T16:15:27Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "The SDLC and Development Methodologies"
+   ],
+   [
+    94,
+    "The SDLC and Development Methodologies, continued"
+   ],
+   [
+    106,
+    "The SDLC and Development Methodologies, continued"
+   ],
+   [
+    155,
+    "The SDLC and Development Methodologies, continued"
+   ],
+   [
+    211,
+    "Maturity Models, Operations, Change Management and Integrated Teams"
+   ],
+   [
+    250,
+    "Maturity Models, Operations, Change Management and Integrated Teams, continued"
+   ],
+   [
+    294,
+    "Maturity Models, Operations, Change Management and Integrated Teams, continued"
+   ],
+   [
+    343,
+    "Maturity Models, Operations, Change Management and Integrated Teams, continued"
+   ],
+   [
+    388,
+    "SSDF, SBOM Requirements, Shift Left and DevSecOps"
+   ],
+   [
+    431,
+    "SSDF, SBOM Requirements, Shift Left and DevSecOps, continued"
+   ],
+   [
+    465,
+    "SSDF, SBOM Requirements, Shift Left and DevSecOps, continued"
+   ],
+   [
+    518,
+    "Languages, Libraries, Tool Sets, IDE and Runtime"
+   ],
+   [
+    557,
+    "Languages, Libraries, Tool Sets, IDE and Runtime, continued"
+   ],
+   [
+    586,
+    "Languages, Libraries, Tool Sets, IDE and Runtime, continued"
+   ],
+   [
+    647,
+    "Languages, Libraries, Tool Sets, IDE and Runtime, continued"
+   ]
+  ]
+ },
+ "qTl7_IIkXec": {
+  "course": "cissp",
+  "key": "28-Security-in-the-SDLC-and-Software-Development-Ecosystems-part-2",
+  "title": "CISSP Exam Prep Module 28 Part 2 of 2: DevSecOps, CI/CD and Repositories",
+  "seconds": 630,
+  "published": "2026-12-29T16:15:44Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "CI/CD, Configuration Management, Repositories and Security Testing"
+   ],
+   [
+    51,
+    "CI/CD, Configuration Management, Repositories and Security Testing, continued"
+   ],
+   [
+    97,
+    "CI/CD, Configuration Management, Repositories and Security Testing, continued"
+   ],
+   [
+    150,
+    "CI/CD, Configuration Management, Repositories and Security Testing, continued"
+   ]
+  ]
+ },
+ "qJXglFhzdIw": {
+  "course": "cissp",
+  "key": "29-Software-Assessment-Acquired-Software-and-Secure-Coding-part-1",
+  "title": "CISSP Exam Prep Module 29 Part 1 of 2: Assessing Software Security",
+  "seconds": 677,
+  "published": "2026-12-29T16:16:09Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Assessing the Effectiveness of Software Security"
+   ],
+   [
+    87,
+    "Assessing the Effectiveness of Software Security, continued"
+   ],
+   [
+    99,
+    "Assessing the Effectiveness of Software Security, continued"
+   ],
+   [
+    127,
+    "Assessing the Effectiveness of Software Security, continued"
+   ],
+   [
+    183,
+    "Assessing the Effectiveness of Software Security, continued"
+   ],
+   [
+    232,
+    "Assessing the Security Impact of Acquired Software"
+   ],
+   [
+    286,
+    "Assessing the Security Impact of Acquired Software, continued"
+   ],
+   [
+    316,
+    "Assessing the Security Impact of Acquired Software, continued"
+   ],
+   [
+    355,
+    "Assessing the Security Impact of Acquired Software, continued"
+   ],
+   [
+    390,
+    "Assessing the Security Impact of Acquired Software, continued"
+   ],
+   [
+    427,
+    "Assessing the Security Impact of Acquired Software, continued"
+   ],
+   [
+    501,
+    "Weaknesses and Vulnerabilities in Source Code"
+   ],
+   [
+    550,
+    "Weaknesses and Vulnerabilities in Source Code, continued"
+   ],
+   [
+    591,
+    "Weaknesses and Vulnerabilities in Source Code, continued"
+   ],
+   [
+    639,
+    "Weaknesses and Vulnerabilities in Source Code, continued"
+   ]
+  ]
+ },
+ "P0sOFplTjGQ": {
+  "course": "cissp",
+  "key": "29-Software-Assessment-Acquired-Software-and-Secure-Coding-part-2",
+  "title": "CISSP Exam Prep Module 29 Part 2 of 2: APIs and Secure Coding Practices",
+  "seconds": 634,
+  "published": "2026-12-29T16:16:42Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "API Security, the Software Environment and Secure Coding Practices"
+   ],
+   [
+    44,
+    "API Security, the Software Environment and Secure Coding Practices, continued"
+   ],
+   [
+    71,
+    "API Security, the Software Environment and Secure Coding Practices, continued"
+   ],
+   [
+    110,
+    "API Security, the Software Environment and Secure Coding Practices, continued"
+   ],
+   [
+    160,
+    "API Security, the Software Environment and Secure Coding Practices, continued"
+   ]
+  ]
+ },
+ "F_J1vApkq9o": {
+  "course": "cissp",
+  "key": "30-Review-and-Practice-Exam-Domains-1-to-4-part-1",
+  "title": "CISSP Exam Prep Module 30 Part 1 of 2: Domains One to Four Review",
+  "seconds": 718,
+  "published": "2026-12-29T16:17:13Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Domain 1 Review: Governance and Risk (13.6%)"
+   ],
+   [
+    87,
+    "Domain 1 Review: Governance and Risk (13.6%), continued"
+   ],
+   [
+    102,
+    "Domain 1 Review: Governance and Risk (13.6%), continued"
+   ],
+   [
+    158,
+    "Domain 1 Review: Governance and Risk (13.6%), continued"
+   ],
+   [
+    221,
+    "Domain 1 Review: Governance and Risk (13.6%), continued"
+   ],
+   [
+    260,
+    "Domain 1 Review: Governance and Risk (13.6%), continued"
+   ],
+   [
+    285,
+    "Domain 2 Review: Asset Security (12%)"
+   ],
+   [
+    337,
+    "Domain 2 Review: Asset Security (12%), continued"
+   ],
+   [
+    398,
+    "Domain 3 Review: Architecture and Engineering (12.8%)"
+   ],
+   [
+    457,
+    "Domain 3 Review: Architecture and Engineering (12.8%), continued"
+   ],
+   [
+    527,
+    "Domain 3 Review: Architecture and Engineering (12.8%), continued"
+   ],
+   [
+    576,
+    "Domain 4 Review: Communication and Network Security (12.8%)"
+   ],
+   [
+    631,
+    "Domain 4 Review: Communication and Network Security (12.8%), continued"
+   ],
+   [
+    694,
+    "Domain 4 Review: Communication and Network Security (12.8%), continued"
+   ]
+  ]
+ },
+ "_ZDNELKxErg": {
+  "course": "cissp",
+  "key": "30-Review-and-Practice-Exam-Domains-1-to-4-part-2",
+  "title": "CISSP Exam Prep Module 30 Part 2 of 2: Look-Alike Pairs and Traps",
+  "seconds": 658,
+  "published": "2026-12-29T16:17:22Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Pairs and Traps Across the Domains"
+   ],
+   [
+    36,
+    "Pairs and Traps Across the Domains, continued"
+   ],
+   [
+    90,
+    "Pairs and Traps Across the Domains, continued"
+   ]
+  ]
+ },
+ "EDYsTE2Vzlg": {
+  "course": "cissp",
+  "key": "31-Review-and-Practice-Exam-Domains-5-to-8-part-1",
+  "title": "CISSP Exam Prep Module 31 Part 1 of 2: Domains Five to Eight Review",
+  "seconds": 734,
+  "published": "2026-12-29T16:17:56Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Domain 5 Review: Identity and Access Management (13.6%)"
+   ],
+   [
+    87,
+    "Domain 5 Review: Identity and Access Management (13.6%), continued"
+   ],
+   [
+    102,
+    "Domain 5 Review: Identity and Access Management (13.6%), continued"
+   ],
+   [
+    153,
+    "Domain 5 Review: Identity and Access Management (13.6%), continued"
+   ],
+   [
+    220,
+    "Domain 5 Review: Identity and Access Management (13.6%), continued"
+   ],
+   [
+    265,
+    "Domain 6 Review: Assessment and Testing (11.2%)"
+   ],
+   [
+    321,
+    "Domain 6 Review: Assessment and Testing (11.2%), continued"
+   ],
+   [
+    374,
+    "Domain 6 Review: Assessment and Testing (11.2%), continued"
+   ],
+   [
+    398,
+    "Domain 7 Review: Security Operations (12.8%)"
+   ],
+   [
+    451,
+    "Domain 7 Review: Security Operations (12.8%), continued"
+   ],
+   [
+    502,
+    "Domain 7 Review: Security Operations (12.8%), continued"
+   ],
+   [
+    572,
+    "Domain 8 Review: Software Development Security (11.2%)"
+   ],
+   [
+    631,
+    "Domain 8 Review: Software Development Security (11.2%), continued"
+   ],
+   [
+    698,
+    "Pairs and Traps Across the Domains"
+   ]
+  ]
+ },
+ "Uaypf03-4Uw": {
+  "course": "cissp",
+  "key": "31-Review-and-Practice-Exam-Domains-5-to-8-part-2",
+  "title": "CISSP Exam Prep Module 31 Part 2 of 2: Look-Alike Pairs and Traps",
+  "seconds": 621,
+  "published": "2026-12-29T16:18:23Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    435,
+    "Recall check"
+   ],
+   [
+    541,
+    "Module recap"
+   ]
+  ]
+ },
  "AFZb5N3_s_I": {
   "course": "az104",
   "key": "00-Exam-Orientation-and-How-to-Study-part-1",
