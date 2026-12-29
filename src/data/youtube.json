@@ -17111,6 +17111,2888 @@
    ]
   ]
  },
+ "fOWjw3LQskA": {
+  "course": "aplus",
+  "key": "00-Exam-Orientation-and-How-to-Study-part-1",
+  "title": "CompTIA A+ Core 1 and Core 2 Exam Prep Introduction: The Two Exams at a Glance",
+  "seconds": 592,
+  "published": "2026-12-28T23:03:08Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "The Two Exams at a Glance"
+   ],
+   [
+    97,
+    "The Two Exams at a Glance, continued"
+   ],
+   [
+    107,
+    "The Two Exams at a Glance, continued"
+   ],
+   [
+    196,
+    "The Two Exams at a Glance, continued"
+   ],
+   [
+    250,
+    "Domains and Weights"
+   ],
+   [
+    318,
+    "Domains and Weights, continued"
+   ],
+   [
+    399,
+    "Question Types, Time and Scoring"
+   ],
+   [
+    441,
+    "Question Types, Time and Scoring, continued"
+   ],
+   [
+    458,
+    "Question Types, Time and Scoring, continued"
+   ],
+   [
+    488,
+    "Question Types, Time and Scoring, continued"
+   ],
+   [
+    522,
+    "The Troubleshooting Method"
+   ],
+   [
+    543,
+    "The Troubleshooting Method, continued"
+   ]
+  ]
+ },
+ "bynbObhpaN4": {
+  "course": "aplus",
+  "key": "00-Exam-Orientation-and-How-to-Study-part-2",
+  "title": "CompTIA A+ Core 1 and Core 2 Exam Prep Introduction: Troubleshooting Method and Study Plan",
+  "seconds": 578,
+  "published": "2026-12-28T23:03:23Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "The Troubleshooting Method, continued"
+   ],
+   [
+    39,
+    "How to Study with This Course"
+   ],
+   [
+    83,
+    "How to Study with This Course, continued"
+   ]
+  ]
+ },
+ "GyzeigPxkhk": {
+  "course": "aplus",
+  "key": "01-Mobile-Device-Hardware-Accessories-and-Connectivity-part-1",
+  "title": "CompTIA A+ 220-1201 Exam Prep Module 1 Part 1 of 2: Replacing Laptop and Mobile Hardware",
+  "seconds": 552,
+  "published": "2026-12-28T23:03:40Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Replacing Mobile Device Hardware Safely"
+   ],
+   [
+    123,
+    "Replacing Mobile Device Hardware Safely, continued"
+   ],
+   [
+    137,
+    "Replacing Mobile Device Hardware Safely, continued"
+   ],
+   [
+    194,
+    "Internal Components and How They Are Replaced"
+   ],
+   [
+    230,
+    "Internal Components and How They Are Replaced, continued"
+   ],
+   [
+    252,
+    "Internal Components and How They Are Replaced, continued"
+   ],
+   [
+    275,
+    "Internal Components and How They Are Replaced, continued"
+   ],
+   [
+    312,
+    "Internal Components and How They Are Replaced, continued"
+   ],
+   [
+    342,
+    "Internal Components and How They Are Replaced, continued"
+   ],
+   [
+    385,
+    "Physical Privacy and Security Components"
+   ],
+   [
+    425,
+    "Physical Privacy and Security Components, continued"
+   ],
+   [
+    465,
+    "Connection Methods"
+   ],
+   [
+    513,
+    "Connection Methods, continued"
+   ]
+  ]
+ },
+ "hHQfLdeYMOg": {
+  "course": "aplus",
+  "key": "01-Mobile-Device-Hardware-Accessories-and-Connectivity-part-2",
+  "title": "CompTIA A+ 220-1201 Exam Prep Module 1 Part 2 of 2: Accessories, Docks and Pointing Devices",
+  "seconds": 559,
+  "published": "2026-12-28T23:04:12Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    366,
+    "Recall check"
+   ],
+   [
+    483,
+    "Module recap"
+   ]
+  ]
+ },
+ "eu_JDYV44Po": {
+  "course": "aplus",
+  "key": "02-Mobile-Network-Connectivity-and-Application-Support-part-1",
+  "title": "CompTIA A+ 220-1201 Exam Prep Module 2 Part 1 of 2: Cellular, Wi-Fi and SIM Connectivity",
+  "seconds": 558,
+  "published": "2026-12-28T23:04:31Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Cellular, Wi-Fi and SIM Connectivity"
+   ],
+   [
+    110,
+    "Cellular, Wi-Fi and SIM Connectivity, continued"
+   ],
+   [
+    123,
+    "Cellular, Wi-Fi and SIM Connectivity, continued"
+   ],
+   [
+    161,
+    "Cellular, Wi-Fi and SIM Connectivity, continued"
+   ],
+   [
+    185,
+    "Cellular, Wi-Fi and SIM Connectivity, continued"
+   ],
+   [
+    224,
+    "Cellular, Wi-Fi and SIM Connectivity, continued"
+   ],
+   [
+    266,
+    "Bluetooth Setup and Testing"
+   ],
+   [
+    309,
+    "Bluetooth Setup and Testing, continued"
+   ],
+   [
+    357,
+    "Location Services"
+   ],
+   [
+    394,
+    "Location Services, continued"
+   ],
+   [
+    428,
+    "Mobile Device Management (MDM)"
+   ],
+   [
+    469,
+    "Mobile Device Management (MDM), continued"
+   ],
+   [
+    511,
+    "Synchronization and Data Caps"
+   ]
+  ]
+ },
+ "-omaS54wonA": {
+  "course": "aplus",
+  "key": "02-Mobile-Network-Connectivity-and-Application-Support-part-2",
+  "title": "CompTIA A+ 220-1201 Exam Prep Module 2 Part 2 of 2: Synchronization, Data Caps and Practice",
+  "seconds": 517,
+  "published": "2026-12-28T23:04:36Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    313,
+    "Recall check"
+   ],
+   [
+    438,
+    "Module recap"
+   ]
+  ]
+ },
+ "i-Do1zsHbQA": {
+  "course": "aplus",
+  "key": "03-TCP-and-UDP-Ports-and-Protocols-part-1",
+  "title": "CompTIA A+ 220-1201 Exam Prep Module 3 Part 1 of 2: Ports, TCP and UDP",
+  "seconds": 512,
+  "published": "2026-12-28T23:05:09Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Ports, TCP and UDP"
+   ],
+   [
+    120,
+    "Ports, TCP and UDP, continued"
+   ],
+   [
+    133,
+    "Ports, TCP and UDP, continued"
+   ],
+   [
+    175,
+    "Ports, TCP and UDP, continued"
+   ],
+   [
+    238,
+    "Remote Access and File Transfer Protocols"
+   ],
+   [
+    306,
+    "Remote Access and File Transfer Protocols, continued"
+   ],
+   [
+    330,
+    "Web and Mail Protocols"
+   ],
+   [
+    383,
+    "Web and Mail Protocols, continued"
+   ],
+   [
+    402,
+    "Web and Mail Protocols, continued"
+   ],
+   [
+    430,
+    "Network Service Protocols"
+   ],
+   [
+    480,
+    "Network Service Protocols, continued"
+   ]
+  ]
+ },
+ "oetC59APWwk": {
+  "course": "aplus",
+  "key": "03-TCP-and-UDP-Ports-and-Protocols-part-2",
+  "title": "CompTIA A+ 220-1201 Exam Prep Module 3 Part 2 of 2: Network Service Protocols and Practice",
+  "seconds": 517,
+  "published": "2026-12-28T23:05:25Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    306,
+    "Recall check"
+   ],
+   [
+    413,
+    "Module recap"
+   ]
+  ]
+ },
+ "YczfEmcF-Ao": {
+  "course": "aplus",
+  "key": "04-Wireless-Networking-and-Networked-Host-Services-part-1",
+  "title": "CompTIA A+ 220-1201 Exam Prep Module 4 Part 1 of 2: Wireless Frequencies, Channels and Bands",
+  "seconds": 586,
+  "published": "2026-12-28T23:05:42Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Wireless Frequencies, Channels and Bands"
+   ],
+   [
+    91,
+    "Wireless Frequencies, Channels and Bands, continued"
+   ],
+   [
+    104,
+    "Wireless Frequencies, Channels and Bands, continued"
+   ],
+   [
+    168,
+    "Wireless Frequencies, Channels and Bands, continued"
+   ],
+   [
+    207,
+    "Wireless Frequencies, Channels and Bands, continued"
+   ],
+   [
+    259,
+    "802.11 Standards"
+   ],
+   [
+    320,
+    "802.11 Standards, continued"
+   ],
+   [
+    359,
+    "802.11 Standards, continued"
+   ],
+   [
+    389,
+    "Bluetooth, NFC and RFID"
+   ],
+   [
+    428,
+    "Bluetooth, NFC and RFID, continued"
+   ],
+   [
+    446,
+    "Bluetooth, NFC and RFID, continued"
+   ],
+   [
+    485,
+    "Server Roles"
+   ],
+   [
+    541,
+    "Server Roles, continued"
+   ]
+  ]
+ },
+ "uSeruphj3O4": {
+  "course": "aplus",
+  "key": "04-Wireless-Networking-and-Networked-Host-Services-part-2",
+  "title": "CompTIA A+ 220-1201 Exam Prep Module 4 Part 2 of 2: Internet Appliances, Legacy Systems and IoT",
+  "seconds": 568,
+  "published": "2026-12-28T23:06:07Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Internet Appliances, Legacy Systems and IoT"
+   ],
+   [
+    48,
+    "Internet Appliances, Legacy Systems and IoT, continued"
+   ],
+   [
+    84,
+    "Internet Appliances, Legacy Systems and IoT, continued"
+   ]
+  ]
+ },
+ "Dk_cIj8Pj2s": {
+  "course": "aplus",
+  "key": "05-Network-Configuration-Concepts-and-Networking-Hardware-part-1",
+  "title": "CompTIA A+ 220-1201 Exam Prep Module 5 Part 1 of 2: DNS Records and Spam Management",
+  "seconds": 568,
+  "published": "2026-12-28T23:06:26Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "DNS Records and Spam Management"
+   ],
+   [
+    104,
+    "DNS Records and Spam Management, continued"
+   ],
+   [
+    118,
+    "DNS Records and Spam Management, continued"
+   ],
+   [
+    151,
+    "DNS Records and Spam Management, continued"
+   ],
+   [
+    173,
+    "DNS Records and Spam Management, continued"
+   ],
+   [
+    221,
+    "DNS Records and Spam Management, continued"
+   ],
+   [
+    277,
+    "DHCP, VLANs and VPNs"
+   ],
+   [
+    295,
+    "DHCP, VLANs and VPNs, continued"
+   ],
+   [
+    333,
+    "DHCP, VLANs and VPNs, continued"
+   ],
+   [
+    370,
+    "DHCP, VLANs and VPNs, continued"
+   ],
+   [
+    403,
+    "DHCP, VLANs and VPNs, continued"
+   ],
+   [
+    443,
+    "Routers, Switches, Access Points, Patch Panels and Firewalls"
+   ],
+   [
+    487,
+    "Routers, Switches, Access Points, Patch Panels and Firewalls, continued"
+   ],
+   [
+    541,
+    "PoE, Modems, ONT and NICs"
+   ]
+  ]
+ },
+ "n4QZN9fY2gI": {
+  "course": "aplus",
+  "key": "05-Network-Configuration-Concepts-and-Networking-Hardware-part-2",
+  "title": "CompTIA A+ 220-1201 Exam Prep Module 5 Part 2 of 2: PoE, Modems, ONT and NICs",
+  "seconds": 572,
+  "published": "2026-12-28T23:06:43Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    375,
+    "Recall check"
+   ],
+   [
+    500,
+    "Module recap"
+   ]
+  ]
+ },
+ "DzRdxf613K0": {
+  "course": "aplus",
+  "key": "06-SOHO-Networks-Internet-Connections-and-Network-Tools-part-1",
+  "title": "CompTIA A+ 220-1201 Exam Prep Module 6 Part 1 of 2: SOHO Networks and IP Addressing",
+  "seconds": 582,
+  "published": "2026-12-28T23:07:15Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "SOHO Networks and IP Addressing"
+   ],
+   [
+    105,
+    "SOHO Networks and IP Addressing, continued"
+   ],
+   [
+    120,
+    "SOHO Networks and IP Addressing, continued"
+   ],
+   [
+    151,
+    "SOHO Networks and IP Addressing, continued"
+   ],
+   [
+    200,
+    "SOHO Networks and IP Addressing, continued"
+   ],
+   [
+    239,
+    "SOHO Networks and IP Addressing, continued"
+   ],
+   [
+    298,
+    "SOHO Networks and IP Addressing, continued"
+   ],
+   [
+    342,
+    "SOHO Networks and IP Addressing, continued"
+   ],
+   [
+    399,
+    "Internet Connection Types"
+   ],
+   [
+    441,
+    "Internet Connection Types, continued"
+   ],
+   [
+    474,
+    "Internet Connection Types, continued"
+   ],
+   [
+    507,
+    "Network Types"
+   ],
+   [
+    548,
+    "Network Types, continued"
+   ]
+  ]
+ },
+ "iMqgf9B5G6I": {
+  "course": "aplus",
+  "key": "06-SOHO-Networks-Internet-Connections-and-Network-Tools-part-2",
+  "title": "CompTIA A+ 220-1201 Exam Prep Module 6 Part 2 of 2: Networking Tools and Practice",
+  "seconds": 579,
+  "published": "2026-12-28T23:07:38Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    373,
+    "Recall check"
+   ],
+   [
+    502,
+    "Module recap"
+   ]
+  ]
+ },
+ "fLlML_Jm_jE": {
+  "course": "aplus",
+  "key": "07-Display-Components-Cables-and-Connectors-part-1",
+  "title": "CompTIA A+ 220-1201 Exam Prep Module 7 Part 1 of 2: Display Components and Attributes",
+  "seconds": 657,
+  "published": "2026-12-28T23:08:00Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Display Components and Attributes"
+   ],
+   [
+    98,
+    "Display Components and Attributes, continued"
+   ],
+   [
+    111,
+    "Display Components and Attributes, continued"
+   ],
+   [
+    158,
+    "Display Components and Attributes, continued"
+   ],
+   [
+    200,
+    "Display Components and Attributes, continued"
+   ],
+   [
+    241,
+    "Display Components and Attributes, continued"
+   ],
+   [
+    296,
+    "Network Cables"
+   ],
+   [
+    320,
+    "Network Cables, continued"
+   ],
+   [
+    367,
+    "Network Cables, continued"
+   ],
+   [
+    439,
+    "Network Cables, continued"
+   ],
+   [
+    473,
+    "Network Cables, continued"
+   ],
+   [
+    509,
+    "Peripheral, Video and Drive Cables"
+   ],
+   [
+    570,
+    "Peripheral, Video and Drive Cables, continued"
+   ],
+   [
+    615,
+    "Peripheral, Video and Drive Cables, continued"
+   ]
+  ]
+ },
+ "ivoZEqI87zo": {
+  "course": "aplus",
+  "key": "07-Display-Components-Cables-and-Connectors-part-2",
+  "title": "CompTIA A+ 220-1201 Exam Prep Module 7 Part 2 of 2: Connector Types, Adapters and Practice",
+  "seconds": 571,
+  "published": "2026-12-28T23:08:20Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    385,
+    "Recall check"
+   ],
+   [
+    502,
+    "Module recap"
+   ]
+  ]
+ },
+ "P64Xf-TV_L0": {
+  "course": "aplus",
+  "key": "08-RAM-and-Storage-Devices-part-1",
+  "title": "CompTIA A+ 220-1201 Exam Prep Module 8 Part 1 of 2: RAM Characteristics",
+  "seconds": 563,
+  "published": "2026-12-28T23:08:42Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "RAM Characteristics"
+   ],
+   [
+    96,
+    "RAM Characteristics, continued"
+   ],
+   [
+    109,
+    "RAM Characteristics, continued"
+   ],
+   [
+    142,
+    "RAM Characteristics, continued"
+   ],
+   [
+    196,
+    "RAM Characteristics, continued"
+   ],
+   [
+    229,
+    "RAM Characteristics, continued"
+   ],
+   [
+    261,
+    "RAM Characteristics, continued"
+   ],
+   [
+    288,
+    "Hard Drives and Solid-State Drives"
+   ],
+   [
+    305,
+    "Hard Drives and Solid-State Drives, continued"
+   ],
+   [
+    356,
+    "Hard Drives and Solid-State Drives, continued"
+   ],
+   [
+    389,
+    "Hard Drives and Solid-State Drives, continued"
+   ],
+   [
+    438,
+    "RAID Configurations"
+   ],
+   [
+    461,
+    "RAID Configurations, continued"
+   ],
+   [
+    546,
+    "RAID Configurations, continued"
+   ]
+  ]
+ },
+ "5j8W2nh2R5w": {
+  "course": "aplus",
+  "key": "08-RAM-and-Storage-Devices-part-2",
+  "title": "CompTIA A+ 220-1201 Exam Prep Module 8 Part 2 of 2: Storage, Optical Drives and Practice",
+  "seconds": 549,
+  "published": "2026-12-28T23:09:01Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    355,
+    "Recall check"
+   ],
+   [
+    480,
+    "Module recap"
+   ]
+  ]
+ },
+ "7uIDMoKAwIM": {
+  "course": "aplus",
+  "key": "09-Motherboards-CPUs-Cooling-and-Power-Supplies-part-1",
+  "title": "CompTIA A+ 220-1201 Exam Prep Module 9 Part 1 of 2: Motherboards and Compatibility",
+  "seconds": 608,
+  "published": "2026-12-28T23:09:35Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Motherboards and Compatibility"
+   ],
+   [
+    97,
+    "Motherboards and Compatibility, continued"
+   ],
+   [
+    110,
+    "Motherboards and Compatibility, continued"
+   ],
+   [
+    157,
+    "Motherboards and Compatibility, continued"
+   ],
+   [
+    209,
+    "Motherboards and Compatibility, continued"
+   ],
+   [
+    257,
+    "CPUs, Virtualization and Encryption Hardware"
+   ],
+   [
+    297,
+    "CPUs, Virtualization and Encryption Hardware, continued"
+   ],
+   [
+    337,
+    "CPUs, Virtualization and Encryption Hardware, continued"
+   ],
+   [
+    388,
+    "BIOS and UEFI Settings"
+   ],
+   [
+    418,
+    "BIOS and UEFI Settings, continued"
+   ],
+   [
+    453,
+    "BIOS and UEFI Settings, continued"
+   ],
+   [
+    500,
+    "Expansion Cards and Cooling"
+   ],
+   [
+    547,
+    "Expansion Cards and Cooling, continued"
+   ],
+   [
+    581,
+    "Expansion Cards and Cooling, continued"
+   ]
+  ]
+ },
+ "n2nlAn4D9Qc": {
+  "course": "aplus",
+  "key": "09-Motherboards-CPUs-Cooling-and-Power-Supplies-part-2",
+  "title": "CompTIA A+ 220-1201 Exam Prep Module 9 Part 2 of 2: Power Supplies and Practice",
+  "seconds": 585,
+  "published": "2026-12-28T23:10:31Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Power Supplies"
+   ],
+   [
+    52,
+    "Power Supplies, continued"
+   ],
+   [
+    91,
+    "Power Supplies, continued"
+   ]
+  ]
+ },
+ "d3QvREvSVOg": {
+  "course": "aplus",
+  "key": "10-Printers-and-Multifunction-Devices-part-1",
+  "title": "CompTIA A+ 220-1201 Exam Prep Module 10 Part 1 of 2: Deploying a Printer or Multifunction Device",
+  "seconds": 522,
+  "published": "2026-12-28T23:10:06Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Deploying a Printer or Multifunction Device"
+   ],
+   [
+    95,
+    "Deploying a Printer or Multifunction Device, continued"
+   ],
+   [
+    106,
+    "Deploying a Printer or Multifunction Device, continued"
+   ],
+   [
+    142,
+    "Deploying a Printer or Multifunction Device, continued"
+   ],
+   [
+    165,
+    "Deploying a Printer or Multifunction Device, continued"
+   ],
+   [
+    208,
+    "Deploying a Printer or Multifunction Device, continued"
+   ],
+   [
+    256,
+    "Shared Devices and Configuration Settings"
+   ],
+   [
+    301,
+    "Shared Devices and Configuration Settings, continued"
+   ],
+   [
+    341,
+    "Shared Devices and Configuration Settings, continued"
+   ],
+   [
+    363,
+    "Security, Network Scanning and Scanner Types"
+   ],
+   [
+    404,
+    "Security, Network Scanning and Scanner Types, continued"
+   ],
+   [
+    447,
+    "Security, Network Scanning and Scanner Types, continued"
+   ],
+   [
+    490,
+    "Printer Maintenance by Type"
+   ]
+  ]
+ },
+ "Gp-66oZqVcs": {
+  "course": "aplus",
+  "key": "10-Printers-and-Multifunction-Devices-part-2",
+  "title": "CompTIA A+ 220-1201 Exam Prep Module 10 Part 2 of 2: Printer Maintenance by Type",
+  "seconds": 537,
+  "published": "2026-12-28T23:10:30Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Printer Maintenance by Type, continued"
+   ],
+   [
+    16,
+    "Printer Maintenance by Type, continued"
+   ],
+   [
+    67,
+    "Printer Maintenance by Type, continued"
+   ]
+  ]
+ },
+ "mBEGlxoscls": {
+  "course": "aplus",
+  "key": "11-Virtualization-and-Cloud-Computing-part-1",
+  "title": "CompTIA A+ 220-1201 Exam Prep Module 11 Part 1 of 2: Virtual Machines and Hypervisors",
+  "seconds": 523,
+  "published": "2026-12-28T23:10:57Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Virtual Machines and Hypervisors"
+   ],
+   [
+    100,
+    "Virtual Machines and Hypervisors, continued"
+   ],
+   [
+    112,
+    "Virtual Machines and Hypervisors, continued"
+   ],
+   [
+    178,
+    "Purpose of Virtual Machines and Their Requirements"
+   ],
+   [
+    212,
+    "Purpose of Virtual Machines and Their Requirements, continued"
+   ],
+   [
+    236,
+    "Purpose of Virtual Machines and Their Requirements, continued"
+   ],
+   [
+    265,
+    "Purpose of Virtual Machines and Their Requirements, continued"
+   ],
+   [
+    296,
+    "Purpose of Virtual Machines and Their Requirements, continued"
+   ],
+   [
+    324,
+    "Desktop Virtualization and Containers"
+   ],
+   [
+    356,
+    "Desktop Virtualization and Containers, continued"
+   ],
+   [
+    414,
+    "Cloud Models and Service Models"
+   ],
+   [
+    456,
+    "Cloud Models and Service Models, continued"
+   ]
+  ]
+ },
+ "YZVR9dpXYlY": {
+  "course": "aplus",
+  "key": "11-Virtualization-and-Cloud-Computing-part-2",
+  "title": "CompTIA A+ 220-1201 Exam Prep Module 11 Part 2 of 2: Cloud Characteristics and Practice",
+  "seconds": 502,
+  "published": "2026-12-28T23:11:16Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    324,
+    "Recall check"
+   ],
+   [
+    427,
+    "Module recap"
+   ]
+  ]
+ },
+ "HTPOIUbDNaY": {
+  "course": "aplus",
+  "key": "12-Troubleshooting-Motherboards-RAM-CPUs-Power-and-Storage-part-1",
+  "title": "CompTIA A+ 220-1201 Exam Prep Module 12 Part 1 of 2: No Power, No Display and Component Symptoms",
+  "seconds": 564,
+  "published": "2026-12-28T23:11:42Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "How the Exam Asks and the No-Power and No-Display Flow"
+   ],
+   [
+    119,
+    "How the Exam Asks and the No-Power and No-Display Flow, continued"
+   ],
+   [
+    132,
+    "How the Exam Asks and the No-Power and No-Display Flow, continued"
+   ],
+   [
+    157,
+    "Motherboard, RAM, CPU and Power Symptoms"
+   ],
+   [
+    191,
+    "Motherboard, RAM, CPU and Power Symptoms, continued"
+   ],
+   [
+    229,
+    "Motherboard, RAM, CPU and Power Symptoms, continued"
+   ],
+   [
+    274,
+    "Motherboard, RAM, CPU and Power Symptoms, continued"
+   ],
+   [
+    303,
+    "Heat, Performance and Component Symptoms"
+   ],
+   [
+    335,
+    "Heat, Performance and Component Symptoms, continued"
+   ],
+   [
+    367,
+    "Heat, Performance and Component Symptoms, continued"
+   ],
+   [
+    397,
+    "Heat, Performance and Component Symptoms, continued"
+   ],
+   [
+    433,
+    "Drive Symptoms"
+   ],
+   [
+    459,
+    "Drive Symptoms, continued"
+   ],
+   [
+    484,
+    "Drive Symptoms, continued"
+   ],
+   [
+    518,
+    "Drive Symptoms, continued"
+   ]
+  ]
+ },
+ "iv04EYnca48": {
+  "course": "aplus",
+  "key": "12-Troubleshooting-Motherboards-RAM-CPUs-Power-and-Storage-part-2",
+  "title": "CompTIA A+ 220-1201 Exam Prep Module 12 Part 2 of 2: Drive and RAID Symptoms and Practice",
+  "seconds": 571,
+  "published": "2026-12-28T23:11:56Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Drive Symptoms, continued"
+   ],
+   [
+    41,
+    "RAID Symptoms"
+   ],
+   [
+    89,
+    "RAID Symptoms, continued"
+   ],
+   [
+    108,
+    "RAID Symptoms, continued"
+   ]
+  ]
+ },
+ "0qLlIoZKWcA": {
+  "course": "aplus",
+  "key": "13-Troubleshooting-Displays-and-Mobile-Devices-part-1",
+  "title": "CompTIA A+ 220-1201 Exam Prep Module 13 Part 1 of 2: Display and Projector Troubleshooting",
+  "seconds": 538,
+  "published": "2026-12-28T23:12:33Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Display and Projector Troubleshooting Approach"
+   ],
+   [
+    119,
+    "Display and Projector Troubleshooting Approach, continued"
+   ],
+   [
+    130,
+    "Display and Projector Troubleshooting Approach, continued"
+   ],
+   [
+    155,
+    "Video, Projector and Display Symptoms"
+   ],
+   [
+    189,
+    "Video, Projector and Display Symptoms, continued"
+   ],
+   [
+    220,
+    "Video, Projector and Display Symptoms, continued"
+   ],
+   [
+    253,
+    "Video, Projector and Display Symptoms, continued"
+   ],
+   [
+    285,
+    "Video, Projector and Display Symptoms, continued"
+   ],
+   [
+    318,
+    "Video, Projector and Display Symptoms, continued"
+   ],
+   [
+    349,
+    "Video, Projector and Display Symptoms, continued"
+   ],
+   [
+    369,
+    "Video, Projector and Display Symptoms, continued"
+   ],
+   [
+    400,
+    "Mobile Device Power and Physical Symptoms"
+   ],
+   [
+    437,
+    "Mobile Device Power and Physical Symptoms, continued"
+   ],
+   [
+    469,
+    "Mobile Device Power and Physical Symptoms, continued"
+   ],
+   [
+    509,
+    "Mobile Device Power and Physical Symptoms, continued"
+   ]
+  ]
+ },
+ "oPzFVVWI02U": {
+  "course": "aplus",
+  "key": "13-Troubleshooting-Displays-and-Mobile-Devices-part-2",
+  "title": "CompTIA A+ 220-1201 Exam Prep Module 13 Part 2 of 2: Mobile Device Symptoms and Practice",
+  "seconds": 557,
+  "published": "2026-12-28T23:12:43Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Mobile Device Software and Input Symptoms"
+   ],
+   [
+    38,
+    "Mobile Device Software and Input Symptoms, continued"
+   ],
+   [
+    71,
+    "Mobile Device Software and Input Symptoms, continued"
+   ],
+   [
+    115,
+    "Mobile Device Software and Input Symptoms, continued"
+   ]
+  ]
+ },
+ "clKr4TSX5fE": {
+  "course": "aplus",
+  "key": "14-Troubleshooting-Networks-and-Printers-part-1",
+  "title": "CompTIA A+ 220-1201 Exam Prep Module 14 Part 1 of 2: Finding Where a Network Problem Lives",
+  "seconds": 562,
+  "published": "2026-12-28T23:13:04Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Finding Where a Network Problem Lives"
+   ],
+   [
+    106,
+    "Finding Where a Network Problem Lives, continued"
+   ],
+   [
+    116,
+    "Finding Where a Network Problem Lives, continued"
+   ],
+   [
+    171,
+    "Network Symptoms"
+   ],
+   [
+    218,
+    "Network Symptoms, continued"
+   ],
+   [
+    257,
+    "Network Symptoms, continued"
+   ],
+   [
+    290,
+    "Network Symptoms, continued"
+   ],
+   [
+    336,
+    "Network Symptoms, continued"
+   ],
+   [
+    383,
+    "Printer Symptoms: Print Quality and Paper Path"
+   ],
+   [
+    425,
+    "Printer Symptoms: Print Quality and Paper Path, continued"
+   ],
+   [
+    454,
+    "Printer Symptoms: Print Quality and Paper Path, continued"
+   ],
+   [
+    497,
+    "Printer Symptoms: Feeding, Noise, Finishing and Queue"
+   ],
+   [
+    529,
+    "Printer Symptoms: Feeding, Noise, Finishing and Queue, continued"
+   ]
+  ]
+ },
+ "xYT9lP72Qm8": {
+  "course": "aplus",
+  "key": "14-Troubleshooting-Networks-and-Printers-part-2",
+  "title": "CompTIA A+ 220-1201 Exam Prep Module 14 Part 2 of 2: Printer Symptoms and Practice",
+  "seconds": 552,
+  "published": "2026-12-28T23:13:26Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Printer Symptoms: Feeding, Noise, Finishing and Queue, continued"
+   ],
+   [
+    35,
+    "Printer Symptoms: Feeding, Noise, Finishing and Queue, continued"
+   ],
+   [
+    69,
+    "Printer Symptoms: Feeding, Noise, Finishing and Queue, continued"
+   ],
+   [
+    85,
+    "Printer Symptoms: Feeding, Noise, Finishing and Queue, continued"
+   ]
+  ]
+ },
+ "bf7frGuitjw": {
+  "course": "aplus",
+  "key": "15-Core-1-Review-and-Practice-Exam-part-1",
+  "title": "CompTIA A+ 220-1201 Exam Prep Module 15 Part 1 of 2: Core 1 Review: Domains One to Four",
+  "seconds": 728,
+  "published": "2026-12-28T23:13:54Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Mobile Devices Review"
+   ],
+   [
+    77,
+    "Mobile Devices Review, continued"
+   ],
+   [
+    87,
+    "Mobile Devices Review, continued"
+   ],
+   [
+    133,
+    "Mobile Devices Review, continued"
+   ],
+   [
+    167,
+    "Mobile Devices Review, continued"
+   ],
+   [
+    207,
+    "Networking Review"
+   ],
+   [
+    258,
+    "Networking Review, continued"
+   ],
+   [
+    311,
+    "Networking Review, continued"
+   ],
+   [
+    355,
+    "Networking Review, continued"
+   ],
+   [
+    376,
+    "Networking Review, continued"
+   ],
+   [
+    419,
+    "Hardware Review"
+   ],
+   [
+    475,
+    "Hardware Review, continued"
+   ],
+   [
+    536,
+    "Hardware Review, continued"
+   ],
+   [
+    588,
+    "Virtualization and Cloud Review"
+   ],
+   [
+    666,
+    "Troubleshooting Review"
+   ]
+  ]
+ },
+ "WJSD4LXPYzA": {
+  "course": "aplus",
+  "key": "15-Core-1-Review-and-Practice-Exam-part-2",
+  "title": "CompTIA A+ 220-1201 Exam Prep Module 15 Part 2 of 2: Troubleshooting Review and Practice Exam",
+  "seconds": 697,
+  "published": "2026-12-28T23:14:18Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Troubleshooting Review, continued"
+   ],
+   [
+    22,
+    "Troubleshooting Review, continued"
+   ],
+   [
+    72,
+    "Troubleshooting Review, continued"
+   ],
+   [
+    110,
+    "Troubleshooting Review, continued"
+   ]
+  ]
+ },
+ "Juv_WvHWfD8": {
+  "course": "aplus",
+  "key": "16-Operating-System-Types-and-Installations-part-1",
+  "title": "CompTIA A+ 220-1202 Exam Prep Module 16 Part 1 of 2: Operating System Types and Purposes",
+  "seconds": 550,
+  "published": "2026-12-28T23:14:40Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Operating system types and their purposes"
+   ],
+   [
+    94,
+    "Operating system types and their purposes, continued"
+   ],
+   [
+    104,
+    "Operating system types and their purposes, continued"
+   ],
+   [
+    143,
+    "Operating system types and their purposes, continued"
+   ],
+   [
+    180,
+    "Operating system types and their purposes, continued"
+   ],
+   [
+    210,
+    "Filesystem types"
+   ],
+   [
+    256,
+    "Filesystem types, continued"
+   ],
+   [
+    311,
+    "Vendor life-cycle limitations and compatibility concerns"
+   ],
+   [
+    343,
+    "Vendor life-cycle limitations and compatibility concerns, continued"
+   ],
+   [
+    384,
+    "Vendor life-cycle limitations and compatibility concerns, continued"
+   ],
+   [
+    412,
+    "Boot methods and installation types"
+   ],
+   [
+    455,
+    "Boot methods and installation types, continued"
+   ],
+   [
+    473,
+    "Boot methods and installation types, continued"
+   ],
+   [
+    515,
+    "Boot methods and installation types, continued"
+   ]
+  ]
+ },
+ "xoeTguw_070": {
+  "course": "aplus",
+  "key": "16-Operating-System-Types-and-Installations-part-2",
+  "title": "CompTIA A+ 220-1202 Exam Prep Module 16 Part 2 of 2: Partitioning, Formats and Upgrades",
+  "seconds": 529,
+  "published": "2026-12-28T23:14:57Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    341,
+    "Recall check"
+   ],
+   [
+    450,
+    "Module recap"
+   ]
+  ]
+ },
+ "Ize66qVye-U": {
+  "course": "aplus",
+  "key": "17-Windows-Editions-Features-and-Tools-part-1",
+  "title": "CompTIA A+ 220-1202 Exam Prep Module 17 Part 1 of 2: Windows Editions and Feature Differences",
+  "seconds": 557,
+  "published": "2026-12-28T23:15:24Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Windows editions and feature differences"
+   ],
+   [
+    88,
+    "Windows editions and feature differences, continued"
+   ],
+   [
+    99,
+    "Windows editions and feature differences, continued"
+   ],
+   [
+    174,
+    "Windows editions and feature differences, continued"
+   ],
+   [
+    215,
+    "Windows editions and feature differences, continued"
+   ],
+   [
+    251,
+    "Upgrade paths and hardware requirements"
+   ],
+   [
+    297,
+    "Upgrade paths and hardware requirements, continued"
+   ],
+   [
+    340,
+    "Task Manager"
+   ],
+   [
+    390,
+    "Task Manager, continued"
+   ],
+   [
+    411,
+    "MMC snap-ins"
+   ],
+   [
+    467,
+    "MMC snap-ins, continued"
+   ],
+   [
+    519,
+    "Additional tools"
+   ]
+  ]
+ },
+ "jsK4BBNEjJk": {
+  "course": "aplus",
+  "key": "17-Windows-Editions-Features-and-Tools-part-2",
+  "title": "CompTIA A+ 220-1202 Exam Prep Module 17 Part 2 of 2: More Windows Tools and Practice",
+  "seconds": 503,
+  "published": "2026-12-28T23:15:35Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    317,
+    "Recall check"
+   ],
+   [
+    426,
+    "Module recap"
+   ]
+  ]
+ },
+ "pKxhlm6OG74": {
+  "course": "aplus",
+  "key": "18-Microsoft-Command-Line-Tools-part-1",
+  "title": "CompTIA A+ 220-1202 Exam Prep Module 18 Part 1 of 2: Command Prompt Basics and Navigation",
+  "seconds": 513,
+  "published": "2026-12-28T23:15:58Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Command Prompt basics, navigation and help"
+   ],
+   [
+    110,
+    "Command Prompt basics, navigation and help, continued"
+   ],
+   [
+    123,
+    "Command Prompt basics, navigation and help, continued"
+   ],
+   [
+    179,
+    "Network commands"
+   ],
+   [
+    248,
+    "Network commands, continued"
+   ],
+   [
+    286,
+    "Network commands, continued"
+   ],
+   [
+    325,
+    "Disk and file management commands"
+   ],
+   [
+    370,
+    "Disk and file management commands, continued"
+   ],
+   [
+    401,
+    "Disk and file management commands, continued"
+   ],
+   [
+    449,
+    "Disk and file management commands, continued"
+   ],
+   [
+    473,
+    "Informational and OS management commands"
+   ]
+  ]
+ },
+ "5CmnmvSniXs": {
+  "course": "aplus",
+  "key": "18-Microsoft-Command-Line-Tools-part-2",
+  "title": "CompTIA A+ 220-1202 Exam Prep Module 18 Part 2 of 2: Informational and OS Management Commands",
+  "seconds": 535,
+  "published": "2026-12-28T23:16:07Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    352,
+    "Recall check"
+   ],
+   [
+    451,
+    "Module recap"
+   ]
+  ]
+ },
+ "rT9Yz7iNaSQ": {
+  "course": "aplus",
+  "key": "19-Windows-Settings-and-Client-Networking-part-1",
+  "title": "CompTIA A+ 220-1202 Exam Prep Module 19 Part 1 of 2: The Settings App and Its Categories",
+  "seconds": 587,
+  "published": "2026-12-28T23:16:42Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "The Settings app and its categories"
+   ],
+   [
+    101,
+    "The Settings app and its categories, continued"
+   ],
+   [
+    111,
+    "The Settings app and its categories, continued"
+   ],
+   [
+    161,
+    "The Settings app and its categories, continued"
+   ],
+   [
+    197,
+    "The Settings app and its categories, continued"
+   ],
+   [
+    226,
+    "Control Panel items and Administrative Tools"
+   ],
+   [
+    272,
+    "Control Panel items and Administrative Tools, continued"
+   ],
+   [
+    318,
+    "Control Panel items and Administrative Tools, continued"
+   ],
+   [
+    344,
+    "File Explorer Options and Power Options"
+   ],
+   [
+    374,
+    "File Explorer Options and Power Options, continued"
+   ],
+   [
+    410,
+    "File Explorer Options and Power Options, continued"
+   ],
+   [
+    446,
+    "Domain versus workgroup, shared resources and the firewall"
+   ],
+   [
+    482,
+    "Domain versus workgroup, shared resources and the firewall, continued"
+   ],
+   [
+    534,
+    "Client network configuration, connections, proxies and profiles"
+   ]
+  ]
+ },
+ "s9Yoo1HNimM": {
+  "course": "aplus",
+  "key": "19-Windows-Settings-and-Client-Networking-part-2",
+  "title": "CompTIA A+ 220-1202 Exam Prep Module 19 Part 2 of 2: Client Network Configuration and Practice",
+  "seconds": 516,
+  "published": "2026-12-28T23:16:43Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    331,
+    "Recall check"
+   ],
+   [
+    436,
+    "Module recap"
+   ]
+  ]
+ },
+ "rLaFtaI_Uos": {
+  "course": "aplus",
+  "key": "20-macOS-and-Linux-Client-Operating-Systems-part-1",
+  "title": "CompTIA A+ 220-1202 Exam Prep Module 20 Part 1 of 2: macOS Applications, Folders and Apple ID",
+  "seconds": 522,
+  "published": "2026-12-28T23:17:14Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "macOS applications, system folders and the Apple ID"
+   ],
+   [
+    97,
+    "macOS applications, system folders and the Apple ID, continued"
+   ],
+   [
+    109,
+    "macOS applications, system folders and the Apple ID, continued"
+   ],
+   [
+    146,
+    "macOS applications, system folders and the Apple ID, continued"
+   ],
+   [
+    195,
+    "macOS applications, system folders and the Apple ID, continued"
+   ],
+   [
+    223,
+    "System Preferences and macOS features"
+   ],
+   [
+    269,
+    "System Preferences and macOS features, continued"
+   ],
+   [
+    331,
+    "macOS tools and best practices"
+   ],
+   [
+    374,
+    "macOS tools and best practices, continued"
+   ],
+   [
+    410,
+    "Linux files, filesystems and administration"
+   ],
+   [
+    466,
+    "Linux files, filesystems and administration, continued"
+   ]
+  ]
+ },
+ "zETY3v-73os": {
+  "course": "aplus",
+  "key": "20-macOS-and-Linux-Client-Operating-Systems-part-2",
+  "title": "CompTIA A+ 220-1202 Exam Prep Module 20 Part 2 of 2: Linux Commands, Files and Practice",
+  "seconds": 552,
+  "published": "2026-12-28T23:17:53Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Linux packages, network and information tools, files and components"
+   ],
+   [
+    50,
+    "Linux packages, network and information tools, files and components, continued"
+   ],
+   [
+    88,
+    "Linux packages, network and information tools, files and components, continued"
+   ]
+  ]
+ },
+ "Qsq6MKC6GhE": {
+  "course": "aplus",
+  "key": "21-Installing-Applications-and-Cloud-Productivity-Tools-part-1",
+  "title": "CompTIA A+ 220-1202 Exam Prep Module 21 Part 1 of 2: System Requirements for Applications",
+  "seconds": 532,
+  "published": "2026-12-28T23:17:49Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "System Requirements for Applications"
+   ],
+   [
+    104,
+    "System Requirements for Applications, continued"
+   ],
+   [
+    115,
+    "System Requirements for Applications, continued"
+   ],
+   [
+    165,
+    "System Requirements for Applications, continued"
+   ],
+   [
+    210,
+    "System Requirements for Applications, continued"
+   ],
+   [
+    253,
+    "Distribution Methods and Impact Considerations"
+   ],
+   [
+    284,
+    "Distribution Methods and Impact Considerations, continued"
+   ],
+   [
+    314,
+    "Distribution Methods and Impact Considerations, continued"
+   ],
+   [
+    374,
+    "Cloud-Based Email, Storage and Collaboration Tools"
+   ],
+   [
+    405,
+    "Cloud-Based Email, Storage and Collaboration Tools, continued"
+   ],
+   [
+    460,
+    "Cloud-Based Email, Storage and Collaboration Tools, continued"
+   ],
+   [
+    489,
+    "Cloud-Based Email, Storage and Collaboration Tools, continued"
+   ]
+  ]
+ },
+ "Kc7zSvVJioQ": {
+  "course": "aplus",
+  "key": "21-Installing-Applications-and-Cloud-Productivity-Tools-part-2",
+  "title": "CompTIA A+ 220-1202 Exam Prep Module 21 Part 2 of 2: Identity Sync, Licensing and Practice",
+  "seconds": 526,
+  "published": "2026-12-28T23:17:59Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Identity Synchronization and Licensing Assignment"
+   ],
+   [
+    32,
+    "Identity Synchronization and Licensing Assignment, continued"
+   ],
+   [
+    59,
+    "Identity Synchronization and Licensing Assignment, continued"
+   ]
+  ]
+ },
+ "TToFWRNNqc0": {
+  "course": "aplus",
+  "key": "22-Security-Measures-and-Windows-Security-Settings-part-1",
+  "title": "CompTIA A+ 220-1202 Exam Prep Module 22 Part 1 of 2: Physical Security and Physical Access",
+  "seconds": 606,
+  "published": "2026-12-28T23:18:45Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Physical Security and Physical Access"
+   ],
+   [
+    101,
+    "Physical Security and Physical Access, continued"
+   ],
+   [
+    112,
+    "Physical Security and Physical Access, continued"
+   ],
+   [
+    153,
+    "Physical Security and Physical Access, continued"
+   ],
+   [
+    183,
+    "Physical Security and Physical Access, continued"
+   ],
+   [
+    220,
+    "Physical Security and Physical Access, continued"
+   ],
+   [
+    260,
+    "Logical Security"
+   ],
+   [
+    298,
+    "Logical Security, continued"
+   ],
+   [
+    340,
+    "Logical Security, continued"
+   ],
+   [
+    355,
+    "Logical Security, continued"
+   ],
+   [
+    390,
+    "Logical Security, continued"
+   ],
+   [
+    419,
+    "Windows Defender, Firewall, Accounts and Log-in Options"
+   ],
+   [
+    461,
+    "Windows Defender, Firewall, Accounts and Log-in Options, continued"
+   ],
+   [
+    514,
+    "Windows Defender, Firewall, Accounts and Log-in Options, continued"
+   ],
+   [
+    564,
+    "Permissions and Encryption"
+   ]
+  ]
+ },
+ "fl_OsYi-ybQ": {
+  "course": "aplus",
+  "key": "22-Security-Measures-and-Windows-Security-Settings-part-2",
+  "title": "CompTIA A+ 220-1202 Exam Prep Module 22 Part 2 of 2: Permissions, Encryption and Active Directory",
+  "seconds": 551,
+  "published": "2026-12-28T23:19:00Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Permissions and Encryption, continued"
+   ],
+   [
+    41,
+    "Active Directory"
+   ],
+   [
+    80,
+    "Active Directory, continued"
+   ]
+  ]
+ },
+ "HVml1P5AsPw": {
+  "course": "aplus",
+  "key": "23-Wireless-Security-Malware-and-Social-Engineering-part-1",
+  "title": "CompTIA A+ 220-1202 Exam Prep Module 23 Part 1 of 2: Wireless Security Protocols and Authentication",
+  "seconds": 573,
+  "published": "2026-12-29T00:22:56Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Wireless Security Protocols and Authentication"
+   ],
+   [
+    99,
+    "Wireless Security Protocols and Authentication, continued"
+   ],
+   [
+    111,
+    "Wireless Security Protocols and Authentication, continued"
+   ],
+   [
+    152,
+    "Wireless Security Protocols and Authentication, continued"
+   ],
+   [
+    186,
+    "Wireless Security Protocols and Authentication, continued"
+   ],
+   [
+    255,
+    "Types of Malware"
+   ],
+   [
+    292,
+    "Types of Malware, continued"
+   ],
+   [
+    308,
+    "Types of Malware, continued"
+   ],
+   [
+    363,
+    "Detection, Removal and Prevention"
+   ],
+   [
+    411,
+    "Detection, Removal and Prevention, continued"
+   ],
+   [
+    456,
+    "Social Engineering Attacks"
+   ],
+   [
+    526,
+    "Threats and Vulnerabilities"
+   ]
+  ]
+ },
+ "4Ahj8SyRzwY": {
+  "course": "aplus",
+  "key": "23-Wireless-Security-Malware-and-Social-Engineering-part-2",
+  "title": "CompTIA A+ 220-1202 Exam Prep Module 23 Part 2 of 2: Threats, Vulnerabilities and Practice",
+  "seconds": 518,
+  "published": "2026-12-29T00:23:32Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    335,
+    "Recall check"
+   ],
+   [
+    435,
+    "Module recap"
+   ]
+  ]
+ },
+ "oeqk-Y0xFJ0": {
+  "course": "aplus",
+  "key": "24-Malware-Removal-Hardening-Mobile-Security-and-Data-Destruction-part-1",
+  "title": "CompTIA A+ 220-1202 Exam Prep Module 24 Part 1 of 2: The Malware Removal Procedure",
+  "seconds": 506,
+  "published": "2026-12-29T00:23:58Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "SOHO Malware Removal Procedure (2.6)"
+   ],
+   [
+    93,
+    "SOHO Malware Removal Procedure (2.6), continued"
+   ],
+   [
+    106,
+    "SOHO Malware Removal Procedure (2.6), continued"
+   ],
+   [
+    152,
+    "SOHO Malware Removal Procedure (2.6), continued"
+   ],
+   [
+    194,
+    "SOHO Malware Removal Procedure (2.6), continued"
+   ],
+   [
+    252,
+    "Workstation Security and Hardening (2.7)"
+   ],
+   [
+    292,
+    "Workstation Security and Hardening (2.7), continued"
+   ],
+   [
+    311,
+    "Workstation Security and Hardening (2.7), continued"
+   ],
+   [
+    360,
+    "Workstation Security and Hardening (2.7), continued"
+   ],
+   [
+    398,
+    "Securing Mobile Devices (2.8)"
+   ],
+   [
+    440,
+    "Securing Mobile Devices (2.8), continued"
+   ],
+   [
+    468,
+    "Securing Mobile Devices (2.8), continued"
+   ]
+  ]
+ },
+ "WoZGwQel-1k": {
+  "course": "aplus",
+  "key": "24-Malware-Removal-Hardening-Mobile-Security-and-Data-Destruction-part-2",
+  "title": "CompTIA A+ 220-1202 Exam Prep Module 24 Part 2 of 2: Data Destruction, Disposal and Practice",
+  "seconds": 550,
+  "published": "2026-12-29T00:24:06Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Data Destruction and Disposal (2.9)"
+   ],
+   [
+    42,
+    "Data Destruction and Disposal (2.9), continued"
+   ],
+   [
+    75,
+    "Data Destruction and Disposal (2.9), continued"
+   ]
+  ]
+ },
+ "qwA62oYfWzA": {
+  "course": "aplus",
+  "key": "25-SOHO-Network-Security-and-Browser-Security-part-1",
+  "title": "CompTIA A+ 220-1202 Exam Prep Module 25 Part 1 of 2: SOHO Router Settings and Secure Management",
+  "seconds": 538,
+  "published": "2026-12-29T00:24:31Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "SOHO Router Settings and Secure Management"
+   ],
+   [
+    101,
+    "SOHO Router Settings and Secure Management, continued"
+   ],
+   [
+    115,
+    "SOHO Router Settings and Secure Management, continued"
+   ],
+   [
+    159,
+    "SOHO Router Settings and Secure Management, continued"
+   ],
+   [
+    190,
+    "SOHO Router Settings and Secure Management, continued"
+   ],
+   [
+    231,
+    "SOHO Router Settings and Secure Management, continued"
+   ],
+   [
+    270,
+    "Wireless-Specific and Firewall Settings"
+   ],
+   [
+    306,
+    "Wireless-Specific and Firewall Settings, continued"
+   ],
+   [
+    353,
+    "Wireless-Specific and Firewall Settings, continued"
+   ],
+   [
+    405,
+    "Browser Downloads, Patching, Extensions and Plug-ins"
+   ],
+   [
+    427,
+    "Browser Downloads, Patching, Extensions and Plug-ins, continued"
+   ],
+   [
+    483,
+    "Browser Downloads, Patching, Extensions and Plug-ins, continued"
+   ]
+  ]
+ },
+ "x_NG1LTjAWQ": {
+  "course": "aplus",
+  "key": "25-SOHO-Network-Security-and-Browser-Security-part-2",
+  "title": "CompTIA A+ 220-1202 Exam Prep Module 25 Part 2 of 2: Certificates, Passwords and Browser Settings",
+  "seconds": 602,
+  "published": "2026-12-29T00:24:49Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Certificates, Passwords and Browser Settings"
+   ],
+   [
+    38,
+    "Certificates, Passwords and Browser Settings, continued"
+   ],
+   [
+    58,
+    "Certificates, Passwords and Browser Settings, continued"
+   ],
+   [
+    110,
+    "Certificates, Passwords and Browser Settings, continued"
+   ],
+   [
+    139,
+    "Certificates, Passwords and Browser Settings, continued"
+   ]
+  ]
+ },
+ "ReH_iunf4ek": {
+  "course": "aplus",
+  "key": "26-Troubleshooting-Windows-and-Mobile-OS-Problems-part-1",
+  "title": "CompTIA A+ 220-1202 Exam Prep Module 26 Part 1 of 2: Startup, Blue Screen and Shutdown Problems",
+  "seconds": 569,
+  "published": "2026-12-29T00:25:10Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Startup, Blue Screen and Shutdown Problems"
+   ],
+   [
+    106,
+    "Startup, Blue Screen and Shutdown Problems, continued"
+   ],
+   [
+    118,
+    "Startup, Blue Screen and Shutdown Problems, continued"
+   ],
+   [
+    144,
+    "Startup, Blue Screen and Shutdown Problems, continued"
+   ],
+   [
+    166,
+    "Startup, Blue Screen and Shutdown Problems, continued"
+   ],
+   [
+    204,
+    "Startup, Blue Screen and Shutdown Problems, continued"
+   ],
+   [
+    240,
+    "Performance and Application Problems"
+   ],
+   [
+    265,
+    "Performance and Application Problems, continued"
+   ],
+   [
+    304,
+    "Performance and Application Problems, continued"
+   ],
+   [
+    325,
+    "Performance and Application Problems, continued"
+   ],
+   [
+    359,
+    "Performance and Application Problems, continued"
+   ],
+   [
+    391,
+    "Profile, Time and Diagnostic Tools"
+   ],
+   [
+    415,
+    "Profile, Time and Diagnostic Tools, continued"
+   ],
+   [
+    438,
+    "Profile, Time and Diagnostic Tools, continued"
+   ],
+   [
+    498,
+    "Mobile Application Problems"
+   ],
+   [
+    537,
+    "Mobile Application Problems, continued"
+   ]
+  ]
+ },
+ "Uc3TzdLnarg": {
+  "course": "aplus",
+  "key": "26-Troubleshooting-Windows-and-Mobile-OS-Problems-part-2",
+  "title": "CompTIA A+ 220-1202 Exam Prep Module 26 Part 2 of 2: Mobile OS and Application Problems",
+  "seconds": 585,
+  "published": "2026-12-29T00:25:33Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Mobile Application Problems, continued"
+   ],
+   [
+    29,
+    "Mobile OS, Battery and Connectivity Problems"
+   ],
+   [
+    63,
+    "Mobile OS, Battery and Connectivity Problems, continued"
+   ],
+   [
+    97,
+    "Mobile OS, Battery and Connectivity Problems, continued"
+   ],
+   [
+    129,
+    "Mobile OS, Battery and Connectivity Problems, continued"
+   ]
+  ]
+ },
+ "oitjV-FIm9Y": {
+  "course": "aplus",
+  "key": "27-Troubleshooting-Security-Problems-part-1",
+  "title": "CompTIA A+ 220-1202 Exam Prep Module 27 Part 1 of 2: Mobile Security Concerns",
+  "seconds": 548,
+  "published": "2026-12-29T00:25:53Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Mobile Security Concerns"
+   ],
+   [
+    105,
+    "Mobile Security Concerns, continued"
+   ],
+   [
+    116,
+    "Mobile Security Concerns, continued"
+   ],
+   [
+    148,
+    "Mobile Security Concerns, continued"
+   ],
+   [
+    167,
+    "Mobile Security Concerns, continued"
+   ],
+   [
+    214,
+    "Mobile Security Symptoms"
+   ],
+   [
+    253,
+    "Mobile Security Symptoms, continued"
+   ],
+   [
+    286,
+    "Mobile Security Symptoms, continued"
+   ],
+   [
+    336,
+    "Mobile Security Symptoms, continued"
+   ],
+   [
+    365,
+    "PC Security Symptoms"
+   ],
+   [
+    386,
+    "PC Security Symptoms, continued"
+   ],
+   [
+    418,
+    "PC Security Symptoms, continued"
+   ],
+   [
+    450,
+    "PC Security Symptoms, continued"
+   ],
+   [
+    471,
+    "PC Security Symptoms, continued"
+   ],
+   [
+    514,
+    "Browser Symptoms"
+   ]
+  ]
+ },
+ "RUYkmJ8kY9w": {
+  "course": "aplus",
+  "key": "27-Troubleshooting-Security-Problems-part-2",
+  "title": "CompTIA A+ 220-1202 Exam Prep Module 27 Part 2 of 2: Browser Symptoms and Choosing the Next Step",
+  "seconds": 533,
+  "published": "2026-12-29T00:26:12Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    351,
+    "Recall check"
+   ],
+   [
+    460,
+    "Module recap"
+   ]
+  ]
+ },
+ "gbDbRZbPuok": {
+  "course": "aplus",
+  "key": "28-Documentation-Change-Management-and-Backup-part-1",
+  "title": "CompTIA A+ 220-1202 Exam Prep Module 28 Part 1 of 2: The Big Picture: Record, Control, Protect",
+  "seconds": 555,
+  "published": "2026-12-29T00:26:29Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "The Big Picture: Record, Control, Protect"
+   ],
+   [
+    97,
+    "The Big Picture: Record, Control, Protect, continued"
+   ],
+   [
+    108,
+    "The Big Picture: Record, Control, Protect, continued"
+   ],
+   [
+    156,
+    "Documentation and Support Systems (4.1)"
+   ],
+   [
+    201,
+    "Documentation and Support Systems (4.1), continued"
+   ],
+   [
+    226,
+    "Documentation and Support Systems (4.1), continued"
+   ],
+   [
+    281,
+    "Documentation and Support Systems (4.1), continued"
+   ],
+   [
+    348,
+    "Change Management (4.2)"
+   ],
+   [
+    385,
+    "Change Management (4.2), continued"
+   ],
+   [
+    421,
+    "Change Management (4.2), continued"
+   ],
+   [
+    486,
+    "Backup and Recovery (4.3)"
+   ],
+   [
+    536,
+    "Backup and Recovery (4.3), continued"
+   ]
+  ]
+ },
+ "zcFSoWM4eKg": {
+  "course": "aplus",
+  "key": "28-Documentation-Change-Management-and-Backup-part-2",
+  "title": "CompTIA A+ 220-1202 Exam Prep Module 28 Part 2 of 2: Backup, Recovery and Practice",
+  "seconds": 540,
+  "published": "2026-12-29T00:26:52Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    348,
+    "Recall check"
+   ],
+   [
+    461,
+    "Module recap"
+   ]
+  ]
+ },
+ "4Cpr_8fLMsU": {
+  "course": "aplus",
+  "key": "29-Safety-Environment-Privacy-and-Licensing-part-1",
+  "title": "CompTIA A+ 220-1202 Exam Prep Module 29 Part 1 of 2: Common Safety Procedures",
+  "seconds": 510,
+  "published": "2026-12-29T00:27:09Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Common Safety Procedures (4.4)"
+   ],
+   [
+    94,
+    "Common Safety Procedures (4.4), continued"
+   ],
+   [
+    105,
+    "Common Safety Procedures (4.4), continued"
+   ],
+   [
+    147,
+    "Common Safety Procedures (4.4), continued"
+   ],
+   [
+    191,
+    "Common Safety Procedures (4.4), continued"
+   ],
+   [
+    231,
+    "Common Safety Procedures (4.4), continued"
+   ],
+   [
+    267,
+    "Environmental Impacts and Controls (4.5)"
+   ],
+   [
+    295,
+    "Environmental Impacts and Controls (4.5), continued"
+   ],
+   [
+    337,
+    "Environmental Impacts and Controls (4.5), continued"
+   ],
+   [
+    369,
+    "Environmental Impacts and Controls (4.5), continued"
+   ],
+   [
+    427,
+    "Prohibited Content, Privacy, Licensing and Policy (4.6)"
+   ],
+   [
+    466,
+    "Prohibited Content, Privacy, Licensing and Policy (4.6), continued"
+   ]
+  ]
+ },
+ "1cHBdFg0DgQ": {
+  "course": "aplus",
+  "key": "29-Safety-Environment-Privacy-and-Licensing-part-2",
+  "title": "CompTIA A+ 220-1202 Exam Prep Module 29 Part 2 of 2: Privacy, Licensing, Policy and Practice",
+  "seconds": 532,
+  "published": "2026-12-29T00:27:23Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Prohibited Content, Privacy, Licensing and Policy (4.6), continued"
+   ],
+   [
+    23,
+    "Prohibited Content, Privacy, Licensing and Policy (4.6), continued"
+   ],
+   [
+    67,
+    "Prohibited Content, Privacy, Licensing and Policy (4.6), continued"
+   ]
+  ]
+ },
+ "Xr-wZhZK1Ok": {
+  "course": "aplus",
+  "key": "30-Professionalism-Scripting-and-Remote-Access-part-1",
+  "title": "CompTIA A+ 220-1202 Exam Prep Module 30 Part 1 of 2: Communication and Professionalism",
+  "seconds": 597,
+  "published": "2026-12-29T00:28:02Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Communication and Professionalism (4.7)"
+   ],
+   [
+    87,
+    "Communication and Professionalism (4.7), continued"
+   ],
+   [
+    97,
+    "Communication and Professionalism (4.7), continued"
+   ],
+   [
+    142,
+    "Communication and Professionalism (4.7), continued"
+   ],
+   [
+    182,
+    "Communication and Professionalism (4.7), continued"
+   ],
+   [
+    217,
+    "Communication and Professionalism (4.7), continued"
+   ],
+   [
+    269,
+    "Scripting Basics (4.8)"
+   ],
+   [
+    333,
+    "Scripting Basics (4.8), continued"
+   ],
+   [
+    386,
+    "Scripting Basics (4.8), continued"
+   ],
+   [
+    441,
+    "Scripting Basics (4.8), continued"
+   ],
+   [
+    486,
+    "Remote Access Technologies (4.9)"
+   ],
+   [
+    548,
+    "Remote Access Technologies (4.9), continued"
+   ]
+  ]
+ },
+ "cQpeyjz-020": {
+  "course": "aplus",
+  "key": "30-Professionalism-Scripting-and-Remote-Access-part-2",
+  "title": "CompTIA A+ 220-1202 Exam Prep Module 30 Part 2 of 2: Remote Access Technologies and Practice",
+  "seconds": 550,
+  "published": "2026-12-29T00:28:09Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Remote Access Technologies (4.9), continued"
+   ],
+   [
+    18,
+    "Remote Access Technologies (4.9), continued"
+   ],
+   [
+    66,
+    "Remote Access Technologies (4.9), continued"
+   ]
+  ]
+ },
+ "E2EmDgkxPcc": {
+  "course": "aplus",
+  "key": "31-Basic-Concepts-of-Artificial-Intelligence-part-1",
+  "title": "CompTIA A+ 220-1202 Exam Prep Module 31 Part 1 of 2: What AI Is and How It Is Used",
+  "seconds": 412,
+  "published": "2026-12-29T09:21:27Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "What AI Is and Application Integration"
+   ],
+   [
+    108,
+    "What AI Is and Application Integration, continued"
+   ],
+   [
+    118,
+    "What AI Is and Application Integration, continued"
+   ],
+   [
+    139,
+    "What AI Is and Application Integration, continued"
+   ],
+   [
+    180,
+    "Policy: Appropriate Use and Plagiarism"
+   ],
+   [
+    222,
+    "Policy: Appropriate Use and Plagiarism, continued"
+   ],
+   [
+    273,
+    "Limitations and Private Versus Public AI"
+   ],
+   [
+    307,
+    "Limitations and Private Versus Public AI, continued"
+   ],
+   [
+    360,
+    "Limitations and Private Versus Public AI, continued"
+   ]
+  ]
+ },
+ "z_B3bDa6Ico": {
+  "course": "aplus",
+  "key": "31-Basic-Concepts-of-Artificial-Intelligence-part-2",
+  "title": "CompTIA A+ 220-1202 Exam Prep Module 31 Part 2 of 2: AI Limits and Practice Questions",
+  "seconds": 422,
+  "published": "2026-12-29T09:21:41Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    255,
+    "Recall check"
+   ],
+   [
+    354,
+    "Module recap"
+   ]
+  ]
+ },
+ "iBYALNY5tNc": {
+  "course": "aplus",
+  "key": "32-Core-2-Review-and-Practice-Exam-part-1",
+  "title": "CompTIA A+ 220-1202 Exam Prep Module 32 Part 1 of 2: Core 2 Review: Operating Systems and Security",
+  "seconds": 761,
+  "published": "2026-12-29T09:22:40Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Operating Systems Review"
+   ],
+   [
+    83,
+    "Operating Systems Review, continued"
+   ],
+   [
+    93,
+    "Operating Systems Review, continued"
+   ],
+   [
+    149,
+    "Operating Systems Review, continued"
+   ],
+   [
+    206,
+    "Operating Systems Review, continued"
+   ],
+   [
+    236,
+    "Operating Systems Review, continued"
+   ],
+   [
+    282,
+    "Operating Systems Review, continued"
+   ],
+   [
+    326,
+    "Security Review"
+   ],
+   [
+    378,
+    "Security Review, continued"
+   ],
+   [
+    410,
+    "Security Review, continued"
+   ],
+   [
+    465,
+    "Security Review, continued"
+   ],
+   [
+    507,
+    "Security Review, continued"
+   ],
+   [
+    546,
+    "Software Troubleshooting Review"
+   ],
+   [
+    597,
+    "Software Troubleshooting Review, continued"
+   ],
+   [
+    649,
+    "Software Troubleshooting Review, continued"
+   ],
+   [
+    695,
+    "Operational Procedures Review"
+   ]
+  ]
+ },
+ "2OuO5ps2x-s": {
+  "course": "aplus",
+  "key": "32-Core-2-Review-and-Practice-Exam-part-2",
+  "title": "CompTIA A+ 220-1202 Exam Prep Module 32 Part 2 of 2: Troubleshooting, Procedures and Practice",
+  "seconds": 724,
+  "published": "2026-12-29T15:52:37Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Operational Procedures Review, continued"
+   ],
+   [
+    74,
+    "Troubleshooting Method and Tricky Pairs"
+   ],
+   [
+    91,
+    "Troubleshooting Method and Tricky Pairs, continued"
+   ],
+   [
+    145,
+    "Troubleshooting Method and Tricky Pairs, continued"
+   ]
+  ]
+ },
  "AFZb5N3_s_I": {
   "course": "az104",
   "key": "00-Exam-Orientation-and-How-to-Study-part-1",
