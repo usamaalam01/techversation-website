@@ -22969,6 +22969,5318 @@
    ]
   ]
  },
+ "ND96RxXA9ds": {
+  "course": "ai200",
+  "key": "00-Exam-Orientation-and-Study-Plan-part-1",
+  "title": "AI-200 Exam Prep Introduction: What AI-200 Is and the Backend It Assumes | Azure AI Cloud Developer",
+  "seconds": 568,
+  "published": "2026-12-29T17:23:15Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "What Exam AI-200 Is and the Backend It Assumes"
+   ],
+   [
+    84,
+    "What Exam AI-200 Is and the Backend It Assumes, continued"
+   ],
+   [
+    116,
+    "What Exam AI-200 Is and the Backend It Assumes, continued"
+   ],
+   [
+    129,
+    "What Exam AI-200 Is and the Backend It Assumes, continued"
+   ],
+   [
+    173,
+    "What Exam AI-200 Is and the Backend It Assumes, continued"
+   ],
+   [
+    210,
+    "What Exam AI-200 Is and the Backend It Assumes, continued"
+   ],
+   [
+    239,
+    "AZ-204 Retirement and What Changed"
+   ],
+   [
+    271,
+    "AZ-204 Retirement and What Changed, continued"
+   ],
+   [
+    327,
+    "AZ-204 Retirement and What Changed, continued"
+   ],
+   [
+    372,
+    "Four Domains and 27 Bullets"
+   ],
+   [
+    433,
+    "Four Domains and 27 Bullets, continued"
+   ],
+   [
+    462,
+    "The Exam Experience"
+   ],
+   [
+    485,
+    "The Exam Experience, continued"
+   ],
+   [
+    519,
+    "The Exam Experience, continued"
+   ]
+  ]
+ },
+ "U8xkxLiR9WY": {
+  "course": "ai200",
+  "key": "00-Exam-Orientation-and-Study-Plan-part-2",
+  "title": "AI-200 Exam Prep Introduction: Tools and a Seven-Week Study Plan | Azure AI Cloud Developer",
+  "seconds": 572,
+  "published": "2026-12-29T17:23:27Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Tools and a Seven-Week Study Plan"
+   ],
+   [
+    27,
+    "Tools and a Seven-Week Study Plan, continued"
+   ],
+   [
+    75,
+    "Tools and a Seven-Week Study Plan, continued"
+   ],
+   [
+    106,
+    "Tools and a Seven-Week Study Plan, continued"
+   ]
+  ]
+ },
+ "MjhSpX5UV-g": {
+  "course": "ai200",
+  "key": "01-Azure-SDKs-Identity-and-Managed-Identity-part-1",
+  "title": "AI-200 Exam Prep Module 1 Part 1 of 2: Azure SDKs: Clients, Credentials, Two Planes | AI-200",
+  "seconds": 604,
+  "published": "2026-12-29T17:23:47Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Azure SDKs: Clients, Credentials and the Two Planes"
+   ],
+   [
+    84,
+    "Azure SDKs: Clients, Credentials and the Two Planes, continued"
+   ],
+   [
+    120,
+    "Azure SDKs: Clients, Credentials and the Two Planes, continued"
+   ],
+   [
+    133,
+    "Azure SDKs: Clients, Credentials and the Two Planes, continued"
+   ],
+   [
+    179,
+    "Azure SDKs: Clients, Credentials and the Two Planes, continued"
+   ],
+   [
+    229,
+    "Credentials and the DefaultAzureCredential Chain"
+   ],
+   [
+    250,
+    "Credentials and the DefaultAzureCredential Chain, continued"
+   ],
+   [
+    301,
+    "Credentials and the DefaultAzureCredential Chain, continued"
+   ],
+   [
+    347,
+    "Credentials and the DefaultAzureCredential Chain, continued"
+   ],
+   [
+    382,
+    "Credentials and the DefaultAzureCredential Chain, continued"
+   ],
+   [
+    395,
+    "Credentials and the DefaultAzureCredential Chain, continued"
+   ],
+   [
+    424,
+    "Managed Identity: System-Assigned and User-Assigned"
+   ],
+   [
+    450,
+    "Managed Identity: System-Assigned and User-Assigned, continued"
+   ],
+   [
+    503,
+    "Managed Identity: System-Assigned and User-Assigned, continued"
+   ],
+   [
+    517,
+    "Managed Identity: System-Assigned and User-Assigned, continued"
+   ],
+   [
+    547,
+    "Managed Identity: System-Assigned and User-Assigned, continued"
+   ],
+   [
+    576,
+    "Managed Identity: System-Assigned and User-Assigned, continued"
+   ]
+  ]
+ },
+ "86e3eI8iG1A": {
+  "course": "ai200",
+  "key": "01-Azure-SDKs-Identity-and-Managed-Identity-part-2",
+  "title": "AI-200 Exam Prep Module 1 Part 2 of 2: RBAC Roles and Why Identity Beats Keys | AI-200",
+  "seconds": 612,
+  "published": "2026-12-29T17:24:15Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Azure RBAC Roles and Why Identity Beats Keys"
+   ],
+   [
+    28,
+    "Azure RBAC Roles and Why Identity Beats Keys, continued"
+   ],
+   [
+    71,
+    "Azure RBAC Roles and Why Identity Beats Keys, continued"
+   ],
+   [
+    93,
+    "Azure RBAC Roles and Why Identity Beats Keys, continued"
+   ],
+   [
+    120,
+    "Azure RBAC Roles and Why Identity Beats Keys, continued"
+   ],
+   [
+    134,
+    "Azure RBAC Roles and Why Identity Beats Keys, continued"
+   ]
+  ]
+ },
+ "ObCxDRdGdEo": {
+  "course": "ai200",
+  "key": "02-Azure-Container-Registry-Images-part-1",
+  "title": "AI-200 Exam Prep Module 2 Part 1 of 2: Registry, Repository, Tag and Digest | AI-200",
+  "seconds": 629,
+  "published": "2026-12-29T17:24:31Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Registry, Repository, Tag and Digest"
+   ],
+   [
+    128,
+    "Registry, Repository, Tag and Digest, continued"
+   ],
+   [
+    141,
+    "Registry, Repository, Tag and Digest, continued"
+   ],
+   [
+    170,
+    "Registry, Repository, Tag and Digest, continued"
+   ],
+   [
+    184,
+    "Registry, Repository, Tag and Digest, continued"
+   ],
+   [
+    216,
+    "Build, Tag, Push and Pull"
+   ],
+   [
+    234,
+    "Build, Tag, Push and Pull, continued"
+   ],
+   [
+    270,
+    "Build, Tag, Push and Pull, continued"
+   ],
+   [
+    299,
+    "Build, Tag, Push and Pull, continued"
+   ],
+   [
+    378,
+    "Versioning: Stable Tags, Unique Tags and Locks"
+   ],
+   [
+    405,
+    "Versioning: Stable Tags, Unique Tags and Locks, continued"
+   ],
+   [
+    441,
+    "Versioning: Stable Tags, Unique Tags and Locks, continued"
+   ],
+   [
+    462,
+    "Versioning: Stable Tags, Unique Tags and Locks, continued"
+   ],
+   [
+    510,
+    "Cleanup, Purge and Import"
+   ],
+   [
+    555,
+    "Cleanup, Purge and Import, continued"
+   ],
+   [
+    589,
+    "Cleanup, Purge and Import, continued"
+   ],
+   [
+    602,
+    "Cleanup, Purge and Import, continued"
+   ]
+  ]
+ },
+ "qHcsFZD4zYE": {
+  "course": "ai200",
+  "key": "02-Azure-Container-Registry-Images-part-2",
+  "title": "AI-200 Exam Prep Module 2 Part 2 of 2: Purge, Import and Access Roles | Azure AI Cloud Developer",
+  "seconds": 637,
+  "published": "2026-12-29T17:25:35Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Cleanup, Purge and Import, continued"
+   ],
+   [
+    47,
+    "Access: Authentication and Roles"
+   ],
+   [
+    87,
+    "Access: Authentication and Roles, continued"
+   ],
+   [
+    116,
+    "Access: Authentication and Roles, continued"
+   ],
+   [
+    175,
+    "Access: Authentication and Roles, continued"
+   ]
+  ]
+ },
+ "pwMWeQq8x08": {
+  "course": "ai200",
+  "key": "03-Azure-Container-Registry-Tasks-part-1",
+  "title": "AI-200 Exam Prep Module 3 Part 1 of 2: ACR Tasks and the Quick Task | Azure AI Cloud Developer",
+  "seconds": 547,
+  "published": "2026-12-29T17:25:27Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "What ACR Tasks Are and the Quick Task"
+   ],
+   [
+    112,
+    "What ACR Tasks Are and the Quick Task, continued"
+   ],
+   [
+    125,
+    "What ACR Tasks Are and the Quick Task, continued"
+   ],
+   [
+    153,
+    "What ACR Tasks Are and the Quick Task, continued"
+   ],
+   [
+    206,
+    "Triggered Tasks: Commit, Base Image Update and Timer"
+   ],
+   [
+    261,
+    "Triggered Tasks: Commit, Base Image Update and Timer, continued"
+   ],
+   [
+    276,
+    "Triggered Tasks: Commit, Base Image Update and Timer, continued"
+   ],
+   [
+    316,
+    "Triggered Tasks: Commit, Base Image Update and Timer, continued"
+   ],
+   [
+    347,
+    "Triggered Tasks: Commit, Base Image Update and Timer, continued"
+   ],
+   [
+    400,
+    "Multi-Step Tasks with a YAML File"
+   ],
+   [
+    435,
+    "Multi-Step Tasks with a YAML File, continued"
+   ],
+   [
+    448,
+    "Multi-Step Tasks with a YAML File, continued"
+   ],
+   [
+    483,
+    "Multi-Step Tasks with a YAML File, continued"
+   ],
+   [
+    515,
+    "Multi-Step Tasks with a YAML File, continued"
+   ]
+  ]
+ },
+ "Az_IkqRZHzw": {
+  "course": "ai200",
+  "key": "03-Azure-Container-Registry-Tasks-part-2",
+  "title": "AI-200 Exam Prep Module 3 Part 2 of 2: Identity, Buildpacks and Run History | AI-200",
+  "seconds": 584,
+  "published": "2026-12-29T17:25:47Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Identity, Buildpacks and Run History"
+   ],
+   [
+    24,
+    "Identity, Buildpacks and Run History, continued"
+   ],
+   [
+    56,
+    "Identity, Buildpacks and Run History, continued"
+   ],
+   [
+    102,
+    "Identity, Buildpacks and Run History, continued"
+   ]
+  ]
+ },
+ "73qr-D7E_ps": {
+  "course": "ai200",
+  "key": "04-Containers-on-Azure-App-Service-part-1",
+  "title": "AI-200 Exam Prep Module 4 Part 1 of 2: Web App for Containers: Plan, Image, Port | AI-200",
+  "seconds": 578,
+  "published": "2026-12-29T17:26:05Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Web App for Containers: Plan, Image and Port"
+   ],
+   [
+    94,
+    "Web App for Containers: Plan, Image and Port, continued"
+   ],
+   [
+    107,
+    "Web App for Containers: Plan, Image and Port, continued"
+   ],
+   [
+    177,
+    "Pulling the Image from Azure Container Registry"
+   ],
+   [
+    225,
+    "Pulling the Image from Azure Container Registry, continued"
+   ],
+   [
+    239,
+    "Pulling the Image from Azure Container Registry, continued"
+   ],
+   [
+    273,
+    "Pulling the Image from Azure Container Registry, continued"
+   ],
+   [
+    322,
+    "Environment Variables from App Settings"
+   ],
+   [
+    364,
+    "Environment Variables from App Settings, continued"
+   ],
+   [
+    390,
+    "Environment Variables from App Settings, continued"
+   ],
+   [
+    403,
+    "Environment Variables from App Settings, continued"
+   ],
+   [
+    425,
+    "Environment Variables from App Settings, continued"
+   ],
+   [
+    438,
+    "Key Vault References for Secrets"
+   ],
+   [
+    457,
+    "Key Vault References for Secrets, continued"
+   ],
+   [
+    521,
+    "Key Vault References for Secrets, continued"
+   ]
+  ]
+ },
+ "LKY-ydv1Spw": {
+  "course": "ai200",
+  "key": "04-Containers-on-Azure-App-Service-part-2",
+  "title": "AI-200 Exam Prep Module 4 Part 2 of 2: Logs, Sidecars and Troubleshooting | Azure AI Cloud Developer",
+  "seconds": 568,
+  "published": "2026-12-29T17:26:39Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Logs, Sidecars and Troubleshooting"
+   ],
+   [
+    21,
+    "Logs, Sidecars and Troubleshooting, continued"
+   ],
+   [
+    55,
+    "Logs, Sidecars and Troubleshooting, continued"
+   ]
+  ]
+ },
+ "Q770eb50hCs": {
+  "course": "ai200",
+  "key": "05-Azure-Container-Apps-Environments-and-Revisions-part-1",
+  "title": "AI-200 Exam Prep Module 5 Part 1 of 2: Environments, Container Apps, Containers | AI-200",
+  "seconds": 616,
+  "published": "2026-12-29T17:27:08Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Environments, Container Apps and Containers"
+   ],
+   [
+    81,
+    "Environments, Container Apps and Containers, continued"
+   ],
+   [
+    93,
+    "Environments, Container Apps and Containers, continued"
+   ],
+   [
+    144,
+    "Environments, Container Apps and Containers, continued"
+   ],
+   [
+    186,
+    "Environments, Container Apps and Containers, continued"
+   ],
+   [
+    217,
+    "Configuring the App: Ingress, Secrets, Variables and Probes"
+   ],
+   [
+    259,
+    "Configuring the App: Ingress, Secrets, Variables and Probes, continued"
+   ],
+   [
+    303,
+    "Configuring the App: Ingress, Secrets, Variables and Probes, continued"
+   ],
+   [
+    336,
+    "Configuring the App: Ingress, Secrets, Variables and Probes, continued"
+   ],
+   [
+    351,
+    "Configuring the App: Ingress, Secrets, Variables and Probes, continued"
+   ],
+   [
+    396,
+    "Configuring the App: Ingress, Secrets, Variables and Probes, continued"
+   ],
+   [
+    439,
+    "Revisions: Scope, Modes and Lifecycle"
+   ],
+   [
+    506,
+    "Revisions: Scope, Modes and Lifecycle, continued"
+   ],
+   [
+    552,
+    "Revisions: Scope, Modes and Lifecycle, continued"
+   ],
+   [
+    586,
+    "Revisions: Scope, Modes and Lifecycle, continued"
+   ]
+  ]
+ },
+ "I9dBNbJJPcw": {
+  "course": "ai200",
+  "key": "05-Azure-Container-Apps-Environments-and-Revisions-part-2",
+  "title": "AI-200 Exam Prep Module 5 Part 2 of 2: Revisions: Scope, Modes and Lifecycle | AI-200",
+  "seconds": 605,
+  "published": "2026-12-29T17:27:38Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Revisions: Scope, Modes and Lifecycle, continued"
+   ],
+   [
+    14,
+    "Revisions: Scope, Modes and Lifecycle, continued"
+   ],
+   [
+    28,
+    "Traffic Splitting, Labels and Rollback"
+   ],
+   [
+    56,
+    "Traffic Splitting, Labels and Rollback, continued"
+   ],
+   [
+    96,
+    "Traffic Splitting, Labels and Rollback, continued"
+   ],
+   [
+    124,
+    "Traffic Splitting, Labels and Rollback, continued"
+   ],
+   [
+    138,
+    "Traffic Splitting, Labels and Rollback, continued"
+   ]
+  ]
+ },
+ "3ffR_D32O3w": {
+  "course": "ai200",
+  "key": "06-Event-Driven-Scaling-with-KEDA-in-Container-Apps-part-1",
+  "title": "AI-200 Exam Prep Module 6 Part 1 of 2: How Scaling Works in Container Apps | AI-200",
+  "seconds": 544,
+  "published": "2026-12-29T17:28:07Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "How Scaling Works in Container Apps"
+   ],
+   [
+    100,
+    "How Scaling Works in Container Apps, continued"
+   ],
+   [
+    112,
+    "How Scaling Works in Container Apps, continued"
+   ],
+   [
+    138,
+    "How Scaling Works in Container Apps, continued"
+   ],
+   [
+    180,
+    "How Scaling Works in Container Apps, continued"
+   ],
+   [
+    211,
+    "How Scaling Works in Container Apps, continued"
+   ],
+   [
+    252,
+    "HTTP and TCP Rules"
+   ],
+   [
+    283,
+    "HTTP and TCP Rules, continued"
+   ],
+   [
+    297,
+    "HTTP and TCP Rules, continued"
+   ],
+   [
+    323,
+    "Custom Rules with KEDA Scalers"
+   ],
+   [
+    359,
+    "Custom Rules with KEDA Scalers, continued"
+   ],
+   [
+    400,
+    "Custom Rules with KEDA Scalers, continued"
+   ],
+   [
+    426,
+    "Custom Rules with KEDA Scalers, continued"
+   ],
+   [
+    455,
+    "Custom Rules with KEDA Scalers, continued"
+   ],
+   [
+    480,
+    "Scale Behavior and Timing"
+   ]
+  ]
+ },
+ "eC8z8Uq1sHQ": {
+  "course": "ai200",
+  "key": "06-Event-Driven-Scaling-with-KEDA-in-Container-Apps-part-2",
+  "title": "AI-200 Exam Prep Module 6 Part 2 of 2: Scale Behavior and Timing | Azure AI Cloud Developer",
+  "seconds": 491,
+  "published": "2026-12-29T17:28:32Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    321,
+    "Recall check"
+   ],
+   [
+    418,
+    "Module recap"
+   ]
+  ]
+ },
+ "ptdzJDyjR0M": {
+  "course": "ai200",
+  "key": "07-Azure-Kubernetes-Service-and-Manifest-Files-part-1",
+  "title": "AI-200 Exam Prep Module 7 Part 1 of 2: AKS and the Manifest Workflow | Azure AI Cloud Developer",
+  "seconds": 617,
+  "published": "2026-12-29T17:29:09Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "AKS and the Manifest Workflow"
+   ],
+   [
+    96,
+    "AKS and the Manifest Workflow, continued"
+   ],
+   [
+    107,
+    "AKS and the Manifest Workflow, continued"
+   ],
+   [
+    145,
+    "AKS and the Manifest Workflow, continued"
+   ],
+   [
+    158,
+    "AKS and the Manifest Workflow, continued"
+   ],
+   [
+    200,
+    "AKS and the Manifest Workflow, continued"
+   ],
+   [
+    245,
+    "The Deployment Manifest"
+   ],
+   [
+    270,
+    "The Deployment Manifest, continued"
+   ],
+   [
+    309,
+    "The Deployment Manifest, continued"
+   ],
+   [
+    335,
+    "The Deployment Manifest, continued"
+   ],
+   [
+    371,
+    "Services, Ingress, ConfigMaps and Secrets"
+   ],
+   [
+    395,
+    "Services, Ingress, ConfigMaps and Secrets, continued"
+   ],
+   [
+    446,
+    "Services, Ingress, ConfigMaps and Secrets, continued"
+   ],
+   [
+    489,
+    "Services, Ingress, ConfigMaps and Secrets, continued"
+   ],
+   [
+    527,
+    "Services, Ingress, ConfigMaps and Secrets, continued"
+   ],
+   [
+    568,
+    "Services, Ingress, ConfigMaps and Secrets, continued"
+   ]
+  ]
+ },
+ "8Pa1G_GfQ0M": {
+  "course": "ai200",
+  "key": "07-Azure-Kubernetes-Service-and-Manifest-Files-part-2",
+  "title": "AI-200 Exam Prep Module 7 Part 2 of 2: Managing the Application on AKS | Azure AI Cloud Developer",
+  "seconds": 662,
+  "published": "2026-12-29T17:29:55Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Managing the Application"
+   ],
+   [
+    17,
+    "Managing the Application, continued"
+   ],
+   [
+    63,
+    "Managing the Application, continued"
+   ],
+   [
+    126,
+    "Managing the Application, continued"
+   ],
+   [
+    166,
+    "Managing the Application, continued"
+   ]
+  ]
+ },
+ "dTaYeI1EDG0": {
+  "course": "ai200",
+  "key": "08-Monitoring-and-Troubleshooting-AKS-and-Container-Apps-part-1",
+  "title": "AI-200 Exam Prep Module 8 Part 1 of 2: Troubleshooting Map: Logs, Events, Connectivity | AI-200",
+  "seconds": 600,
+  "published": "2026-12-29T18:33:35Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "A Troubleshooting Map: Logs, Events, Connectivity"
+   ],
+   [
+    97,
+    "A Troubleshooting Map: Logs, Events, Connectivity, continued"
+   ],
+   [
+    111,
+    "A Troubleshooting Map: Logs, Events, Connectivity, continued"
+   ],
+   [
+    185,
+    "A Troubleshooting Map: Logs, Events, Connectivity, continued"
+   ],
+   [
+    228,
+    "AKS: Inspect Pods, Logs and Events"
+   ],
+   [
+    254,
+    "AKS: Inspect Pods, Logs and Events, continued"
+   ],
+   [
+    295,
+    "AKS: Inspect Pods, Logs and Events, continued"
+   ],
+   [
+    317,
+    "AKS: Inspect Pods, Logs and Events, continued"
+   ],
+   [
+    376,
+    "AKS: Verify End-to-End Connectivity"
+   ],
+   [
+    407,
+    "AKS: Verify End-to-End Connectivity, continued"
+   ],
+   [
+    447,
+    "AKS: Verify End-to-End Connectivity, continued"
+   ],
+   [
+    491,
+    "AKS: Verify End-to-End Connectivity, continued"
+   ],
+   [
+    517,
+    "Container Apps: Logs, Revisions and Connectivity"
+   ],
+   [
+    551,
+    "Container Apps: Logs, Revisions and Connectivity, continued"
+   ]
+  ]
+ },
+ "Ib3xECk4KC4": {
+  "course": "ai200",
+  "key": "08-Monitoring-and-Troubleshooting-AKS-and-Container-Apps-part-2",
+  "title": "AI-200 Exam Prep Module 8 Part 2 of 2: Container Apps Logs, Revisions, Connectivity | AI-200",
+  "seconds": 620,
+  "published": "2026-12-29T18:33:22Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Container Apps: Logs, Revisions and Connectivity, continued"
+   ],
+   [
+    31,
+    "Container Apps: Logs, Revisions and Connectivity, continued"
+   ],
+   [
+    46,
+    "Container Apps: Logs, Revisions and Connectivity, continued"
+   ],
+   [
+    92,
+    "Container Apps: Logs, Revisions and Connectivity, continued"
+   ],
+   [
+    117,
+    "Container Apps: Logs, Revisions and Connectivity, continued"
+   ]
+  ]
+ },
+ "BDwTDjqCPiI": {
+  "course": "ai200",
+  "key": "09-Embeddings-and-Vector-Search-Concepts-part-1",
+  "title": "AI-200 Exam Prep Module 9 Part 1 of 2: What an Embedding Is | Azure AI Cloud Developer",
+  "seconds": 604,
+  "published": "2026-12-29T19:05:16Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "What an Embedding Is"
+   ],
+   [
+    95,
+    "What an Embedding Is, continued"
+   ],
+   [
+    106,
+    "What an Embedding Is, continued"
+   ],
+   [
+    140,
+    "What an Embedding Is, continued"
+   ],
+   [
+    173,
+    "What an Embedding Is, continued"
+   ],
+   [
+    185,
+    "What an Embedding Is, continued"
+   ],
+   [
+    213,
+    "Distance and Similarity Metrics"
+   ],
+   [
+    282,
+    "Distance and Similarity Metrics, continued"
+   ],
+   [
+    329,
+    "Distance and Similarity Metrics, continued"
+   ],
+   [
+    356,
+    "Distance and Similarity Metrics, continued"
+   ],
+   [
+    385,
+    "Exact Versus Approximate Search and Index Families"
+   ],
+   [
+    423,
+    "Exact Versus Approximate Search and Index Families, continued"
+   ],
+   [
+    462,
+    "Exact Versus Approximate Search and Index Families, continued"
+   ],
+   [
+    488,
+    "Exact Versus Approximate Search and Index Families, continued"
+   ],
+   [
+    530,
+    "Exact Versus Approximate Search and Index Families, continued"
+   ],
+   [
+    563,
+    "Retrieval-Augmented Generation and Hybrid Search"
+   ]
+  ]
+ },
+ "XWqJF5eIIqA": {
+  "course": "ai200",
+  "key": "09-Embeddings-and-Vector-Search-Concepts-part-2",
+  "title": "AI-200 Exam Prep Module 9 Part 2 of 2: RAG, Hybrid Search and Choosing a Vector Store | AI-200",
+  "seconds": 598,
+  "published": "2026-12-29T19:37:05Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Retrieval-Augmented Generation and Hybrid Search, continued"
+   ],
+   [
+    51,
+    "Which Data Service for Vectors"
+   ],
+   [
+    83,
+    "Which Data Service for Vectors, continued"
+   ],
+   [
+    99,
+    "Which Data Service for Vectors, continued"
+   ]
+  ]
+ },
+ "lCGN1SuoMFE": {
+  "course": "ai200",
+  "key": "10-Cosmos-DB-for-NoSQL-SDK-and-Queries-part-1",
+  "title": "AI-200 Exam Prep Module 10 Part 1 of 2: The Cosmos DB Model and the SDK Client | AI-200",
+  "seconds": 546,
+  "published": "2026-12-29T19:38:03Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "The Cosmos DB Model and the SDK Client"
+   ],
+   [
+    106,
+    "The Cosmos DB Model and the SDK Client, continued"
+   ],
+   [
+    120,
+    "The Cosmos DB Model and the SDK Client, continued"
+   ],
+   [
+    134,
+    "The Cosmos DB Model and the SDK Client, continued"
+   ],
+   [
+    178,
+    "The Cosmos DB Model and the SDK Client, continued"
+   ],
+   [
+    231,
+    "The Cosmos DB Model and the SDK Client, continued"
+   ],
+   [
+    245,
+    "The Cosmos DB Model and the SDK Client, continued"
+   ],
+   [
+    276,
+    "Create, Write and Read with the Python SDK"
+   ],
+   [
+    307,
+    "Create, Write and Read with the Python SDK, continued"
+   ],
+   [
+    320,
+    "Create, Write and Read with the Python SDK, continued"
+   ],
+   [
+    341,
+    "Create, Write and Read with the Python SDK, continued"
+   ],
+   [
+    380,
+    "Create, Write and Read with the Python SDK, continued"
+   ],
+   [
+    410,
+    "Queries: Language and SDK Behavior"
+   ],
+   [
+    432,
+    "Queries: Language and SDK Behavior, continued"
+   ],
+   [
+    472,
+    "Queries: Language and SDK Behavior, continued"
+   ],
+   [
+    496,
+    "Queries: Language and SDK Behavior, continued"
+   ]
+  ]
+ },
+ "B_6GlIrVCFU": {
+  "course": "ai200",
+  "key": "10-Cosmos-DB-for-NoSQL-SDK-and-Queries-part-2",
+  "title": "AI-200 Exam Prep Module 10 Part 2 of 2: Retries, Throttling and Connecting Well | AI-200",
+  "seconds": 569,
+  "published": "2026-12-29T20:09:52Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Connecting Well: Retries, Throttling and .NET"
+   ],
+   [
+    47,
+    "Connecting Well: Retries, Throttling and .NET, continued"
+   ],
+   [
+    79,
+    "Connecting Well: Retries, Throttling and .NET, continued"
+   ],
+   [
+    93,
+    "Connecting Well: Retries, Throttling and .NET, continued"
+   ]
+  ]
+ },
+ "tkBCBKqjs10": {
+  "course": "ai200",
+  "key": "11-Cosmos-DB-Indexing-Policies-RUs-and-Consistency-part-1",
+  "title": "AI-200 Exam Prep Module 11 Part 1 of 2: Request Units: The Cost Currency | Azure AI Cloud Developer",
+  "seconds": 614,
+  "published": "2026-12-29T20:10:19Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Request Units: The Cost Currency"
+   ],
+   [
+    97,
+    "Request Units: The Cost Currency, continued"
+   ],
+   [
+    111,
+    "Request Units: The Cost Currency, continued"
+   ],
+   [
+    149,
+    "Request Units: The Cost Currency, continued"
+   ],
+   [
+    196,
+    "Request Units: The Cost Currency, continued"
+   ],
+   [
+    235,
+    "Request Units: The Cost Currency, continued"
+   ],
+   [
+    278,
+    "Indexing Policies: Modes and Paths"
+   ],
+   [
+    321,
+    "Indexing Policies: Modes and Paths, continued"
+   ],
+   [
+    353,
+    "Indexing Policies: Modes and Paths, continued"
+   ],
+   [
+    398,
+    "Indexing Policies: Modes and Paths, continued"
+   ],
+   [
+    428,
+    "Composite Indexes and Changing a Policy"
+   ],
+   [
+    450,
+    "Composite Indexes and Changing a Policy, continued"
+   ],
+   [
+    483,
+    "Composite Indexes and Changing a Policy, continued"
+   ],
+   [
+    523,
+    "Composite Indexes and Changing a Policy, continued"
+   ],
+   [
+    536,
+    "Composite Indexes and Changing a Policy, continued"
+   ],
+   [
+    579,
+    "Composite Indexes and Changing a Policy, continued"
+   ]
+  ]
+ },
+ "DkXJfiBkFVw": {
+  "course": "ai200",
+  "key": "11-Cosmos-DB-Indexing-Policies-RUs-and-Consistency-part-2",
+  "title": "AI-200 Exam Prep Module 11 Part 2 of 2: Consistency Levels | Azure AI Cloud Developer",
+  "seconds": 659,
+  "published": "2026-12-30T06:00:00Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Consistency Levels"
+   ],
+   [
+    48,
+    "Consistency Levels, continued"
+   ],
+   [
+    71,
+    "Consistency Levels, continued"
+   ],
+   [
+    108,
+    "Consistency Levels, continued"
+   ],
+   [
+    134,
+    "Consistency Levels, continued"
+   ],
+   [
+    158,
+    "Consistency Levels, continued"
+   ],
+   [
+    170,
+    "Consistency Levels, continued"
+   ],
+   [
+    193,
+    "Consistency Levels, continued"
+   ]
+  ]
+ },
+ "9PaJPzbCjbw": {
+  "course": "ai200",
+  "key": "12-Cosmos-DB-Vector-Search-part-1",
+  "title": "AI-200 Exam Prep Module 12 Part 1 of 2: How Cosmos DB Does Vector Search | Azure AI Cloud Developer",
+  "seconds": 514,
+  "published": "2026-12-30T08:05:07Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "How Cosmos DB for NoSQL does vector search"
+   ],
+   [
+    101,
+    "How Cosmos DB for NoSQL does vector search, continued"
+   ],
+   [
+    116,
+    "How Cosmos DB for NoSQL does vector search, continued"
+   ],
+   [
+    163,
+    "How Cosmos DB for NoSQL does vector search, continued"
+   ],
+   [
+    209,
+    "How Cosmos DB for NoSQL does vector search, continued"
+   ],
+   [
+    250,
+    "The container vector policy"
+   ],
+   [
+    269,
+    "The container vector policy, continued"
+   ],
+   [
+    313,
+    "The container vector policy, continued"
+   ],
+   [
+    345,
+    "Vector index types: flat, quantizedFlat and diskANN"
+   ],
+   [
+    366,
+    "Vector index types: flat, quantizedFlat and diskANN, continued"
+   ],
+   [
+    422,
+    "Vector index types: flat, quantizedFlat and diskANN, continued"
+   ],
+   [
+    474,
+    "Querying with VectorDistance"
+   ],
+   [
+    495,
+    "Querying with VectorDistance, continued"
+   ]
+  ]
+ },
+ "3Zu_NzxiEvQ": {
+  "course": "ai200",
+  "key": "12-Cosmos-DB-Vector-Search-part-2",
+  "title": "AI-200 Exam Prep Module 12 Part 2 of 2: Querying with VectorDistance | Azure AI Cloud Developer",
+  "seconds": 535,
+  "published": "2026-12-30T08:05:44Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    356,
+    "Recall check"
+   ],
+   [
+    458,
+    "Module recap"
+   ]
+  ]
+ },
+ "YIqh4oPVp3w": {
+  "course": "ai200",
+  "key": "13-Cosmos-DB-Change-Feed-Processor-part-1",
+  "title": "AI-200 Exam Prep Module 13 Part 1 of 2: The Change Feed and Its Modes | Azure AI Cloud Developer",
+  "seconds": 499,
+  "published": "2026-12-30T08:06:46Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "The change feed and its modes"
+   ],
+   [
+    88,
+    "The change feed and its modes, continued"
+   ],
+   [
+    99,
+    "The change feed and its modes, continued"
+   ],
+   [
+    121,
+    "The change feed and its modes, continued"
+   ],
+   [
+    155,
+    "The change feed and its modes, continued"
+   ],
+   [
+    181,
+    "The change feed processor"
+   ],
+   [
+    227,
+    "The change feed processor, continued"
+   ],
+   [
+    239,
+    "The change feed processor, continued"
+   ],
+   [
+    275,
+    "The change feed processor, continued"
+   ],
+   [
+    326,
+    "Errors, monitoring and the other ways to read"
+   ],
+   [
+    355,
+    "Errors, monitoring and the other ways to read, continued"
+   ],
+   [
+    395,
+    "Errors, monitoring and the other ways to read, continued"
+   ],
+   [
+    408,
+    "Errors, monitoring and the other ways to read, continued"
+   ],
+   [
+    466,
+    "Errors, monitoring and the other ways to read, continued"
+   ]
+  ]
+ },
+ "N51Ebq-pXHU": {
+  "course": "ai200",
+  "key": "13-Cosmos-DB-Change-Feed-Processor-part-2",
+  "title": "AI-200 Exam Prep Module 13 Part 2 of 2: Errors, Monitoring and Other Read Methods | AI-200",
+  "seconds": 502,
+  "published": "2026-12-30T08:06:59Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    316,
+    "Recall check"
+   ],
+   [
+    421,
+    "Module recap"
+   ]
+  ]
+ },
+ "BozYWoMuavI": {
+  "course": "ai200",
+  "key": "14-PostgreSQL-Connect-Query-and-Connection-Optimization-part-1",
+  "title": "AI-200 Exam Prep Module 14 Part 1 of 2: Connecting to PostgreSQL Flexible Server | AI-200",
+  "seconds": 546,
+  "published": "2026-12-30T08:07:40Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Connecting to Azure Database for PostgreSQL flexible server"
+   ],
+   [
+    88,
+    "Connecting to Azure Database for PostgreSQL flexible server, continued"
+   ],
+   [
+    105,
+    "Connecting to Azure Database for PostgreSQL flexible server, continued"
+   ],
+   [
+    154,
+    "Connecting to Azure Database for PostgreSQL flexible server, continued"
+   ],
+   [
+    197,
+    "Connecting to Azure Database for PostgreSQL flexible server, continued"
+   ],
+   [
+    248,
+    "Query with SDKs: psycopg and Npgsql"
+   ],
+   [
+    273,
+    "Query with SDKs: psycopg and Npgsql, continued"
+   ],
+   [
+    311,
+    "Query with SDKs: psycopg and Npgsql, continued"
+   ],
+   [
+    339,
+    "Query with SDKs: psycopg and Npgsql, continued"
+   ],
+   [
+    352,
+    "Connection optimization"
+   ],
+   [
+    384,
+    "Connection optimization, continued"
+   ],
+   [
+    413,
+    "Connection optimization, continued"
+   ],
+   [
+    425,
+    "Connection optimization, continued"
+   ],
+   [
+    456,
+    "Connection optimization, continued"
+   ],
+   [
+    493,
+    "Connection optimization, continued"
+   ],
+   [
+    506,
+    "Connection optimization, continued"
+   ]
+  ]
+ },
+ "dCvAptTU7qQ": {
+  "course": "ai200",
+  "key": "14-PostgreSQL-Connect-Query-and-Connection-Optimization-part-2",
+  "title": "AI-200 Exam Prep Module 14 Part 2 of 2: Connection Optimization and PgBouncer | AI-200",
+  "seconds": 554,
+  "published": "2026-12-30T08:08:03Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    361,
+    "Recall check"
+   ],
+   [
+    468,
+    "Module recap"
+   ]
+  ]
+ },
+ "7KwmxlFw_kc": {
+  "course": "ai200",
+  "key": "15-PostgreSQL-Schemas-Data-Types-and-Indexing-part-1",
+  "title": "AI-200 Exam Prep Module 15 Part 1 of 2: Enable pgvector and Design the Table | AI-200",
+  "seconds": 631,
+  "published": "2026-12-30T08:08:33Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Enable pgvector and design the table"
+   ],
+   [
+    100,
+    "Enable pgvector and design the table, continued"
+   ],
+   [
+    119,
+    "Enable pgvector and design the table, continued"
+   ],
+   [
+    132,
+    "Enable pgvector and design the table, continued"
+   ],
+   [
+    153,
+    "Enable pgvector and design the table, continued"
+   ],
+   [
+    220,
+    "Enable pgvector and design the table, continued"
+   ],
+   [
+    252,
+    "Enable pgvector and design the table, continued"
+   ],
+   [
+    305,
+    "Vector indexes: IVFFlat, HNSW and DiskANN"
+   ],
+   [
+    330,
+    "Vector indexes: IVFFlat, HNSW and DiskANN, continued"
+   ],
+   [
+    379,
+    "Vector indexes: IVFFlat, HNSW and DiskANN, continued"
+   ],
+   [
+    418,
+    "Vector indexes: IVFFlat, HNSW and DiskANN, continued"
+   ],
+   [
+    458,
+    "Vector indexes: IVFFlat, HNSW and DiskANN, continued"
+   ],
+   [
+    473,
+    "Vector indexes: IVFFlat, HNSW and DiskANN, continued"
+   ],
+   [
+    521,
+    "Vector indexes: IVFFlat, HNSW and DiskANN, continued"
+   ],
+   [
+    570,
+    "Vector indexes: IVFFlat, HNSW and DiskANN, continued"
+   ]
+  ]
+ },
+ "yuU76SJ1nuk": {
+  "course": "ai200",
+  "key": "15-PostgreSQL-Schemas-Data-Types-and-Indexing-part-2",
+  "title": "AI-200 Exam Prep Module 15 Part 2 of 2: Optimize Query Latency and Compute Overhead | AI-200",
+  "seconds": 659,
+  "published": "2026-12-30T08:09:07Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Optimize query latency and pgvector compute overhead"
+   ],
+   [
+    22,
+    "Optimize query latency and pgvector compute overhead, continued"
+   ],
+   [
+    62,
+    "Optimize query latency and pgvector compute overhead, continued"
+   ],
+   [
+    118,
+    "Optimize query latency and pgvector compute overhead, continued"
+   ],
+   [
+    150,
+    "Optimize query latency and pgvector compute overhead, continued"
+   ]
+  ]
+ },
+ "1rThigJ35L0": {
+  "course": "ai200",
+  "key": "16-PostgreSQL-Compute-Memory-and-Storage-for-Vectors-part-1",
+  "title": "AI-200 Exam Prep Module 16 Part 1 of 2: Why Vector Workloads Need Memory | Azure AI Cloud Developer",
+  "seconds": 654,
+  "published": "2026-12-30T08:09:38Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Why Vector Workloads Need Memory"
+   ],
+   [
+    103,
+    "Why Vector Workloads Need Memory, continued"
+   ],
+   [
+    117,
+    "Why Vector Workloads Need Memory, continued"
+   ],
+   [
+    159,
+    "Why Vector Workloads Need Memory, continued"
+   ],
+   [
+    204,
+    "Why Vector Workloads Need Memory, continued"
+   ],
+   [
+    238,
+    "Compute Tiers and Scaling Compute"
+   ],
+   [
+    274,
+    "Compute Tiers and Scaling Compute, continued"
+   ],
+   [
+    321,
+    "Compute Tiers and Scaling Compute, continued"
+   ],
+   [
+    362,
+    "Compute Tiers and Scaling Compute, continued"
+   ],
+   [
+    375,
+    "Compute Tiers and Scaling Compute, continued"
+   ],
+   [
+    401,
+    "Memory Settings for Vector Indexes"
+   ],
+   [
+    445,
+    "Memory Settings for Vector Indexes, continued"
+   ],
+   [
+    479,
+    "Memory Settings for Vector Indexes, continued"
+   ],
+   [
+    511,
+    "Memory Settings for Vector Indexes, continued"
+   ],
+   [
+    524,
+    "Memory Settings for Vector Indexes, continued"
+   ],
+   [
+    551,
+    "Memory Settings for Vector Indexes, continued"
+   ],
+   [
+    596,
+    "Storage, IOPS and Scale-Out"
+   ]
+  ]
+ },
+ "G0hJ9iCbeqg": {
+  "course": "ai200",
+  "key": "16-PostgreSQL-Compute-Memory-and-Storage-for-Vectors-part-2",
+  "title": "AI-200 Exam Prep Module 16 Part 2 of 2: Storage, IOPS and Scale-Out | Azure AI Cloud Developer",
+  "seconds": 601,
+  "published": "2026-12-30T08:10:03Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Storage, IOPS and Scale-Out, continued"
+   ],
+   [
+    42,
+    "Storage, IOPS and Scale-Out, continued"
+   ],
+   [
+    61,
+    "Storage, IOPS and Scale-Out, continued"
+   ],
+   [
+    101,
+    "Storage, IOPS and Scale-Out, continued"
+   ]
+  ]
+ },
+ "JqbKQmMWYxc": {
+  "course": "ai200",
+  "key": "17-PostgreSQL-Vector-Search-and-RAG-part-1",
+  "title": "AI-200 Exam Prep Module 17 Part 1 of 2: Storing Embeddings in PostgreSQL | Azure AI Cloud Developer",
+  "seconds": 622,
+  "published": "2026-12-30T08:11:05Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Storing Embeddings"
+   ],
+   [
+    99,
+    "Storing Embeddings, continued"
+   ],
+   [
+    113,
+    "Storing Embeddings, continued"
+   ],
+   [
+    135,
+    "Storing Embeddings, continued"
+   ],
+   [
+    178,
+    "Storing Embeddings, continued"
+   ],
+   [
+    190,
+    "Storing Embeddings, continued"
+   ],
+   [
+    216,
+    "Semantic Retrieval and Distance"
+   ],
+   [
+    236,
+    "Semantic Retrieval and Distance, continued"
+   ],
+   [
+    298,
+    "Semantic Retrieval and Distance, continued"
+   ],
+   [
+    338,
+    "Semantic Retrieval and Distance, continued"
+   ],
+   [
+    408,
+    "Metadata Filters"
+   ],
+   [
+    445,
+    "Metadata Filters, continued"
+   ],
+   [
+    494,
+    "Metadata Filters, continued"
+   ],
+   [
+    527,
+    "Metadata Filters, continued"
+   ],
+   [
+    539,
+    "Metadata Filters, continued"
+   ],
+   [
+    591,
+    "The RAG Pattern"
+   ]
+  ]
+ },
+ "9mhGrlpX4xM": {
+  "course": "ai200",
+  "key": "17-PostgreSQL-Vector-Search-and-RAG-part-2",
+  "title": "AI-200 Exam Prep Module 17 Part 2 of 2: The RAG Pattern with Metadata Filters | AI-200",
+  "seconds": 613,
+  "published": "2026-12-30T08:10:54Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "The RAG Pattern, continued"
+   ],
+   [
+    50,
+    "The RAG Pattern, continued"
+   ],
+   [
+    62,
+    "The RAG Pattern, continued"
+   ],
+   [
+    90,
+    "The RAG Pattern, continued"
+   ]
+  ]
+ },
+ "TKsJYb03mNo": {
+  "course": "ai200",
+  "key": "18-Azure-Managed-Redis-Data-Operations-part-1",
+  "title": "AI-200 Exam Prep Module 18 Part 1 of 2: What Azure Managed Redis Is | Azure AI Cloud Developer",
+  "seconds": 607,
+  "published": "2026-12-30T16:03:58Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "What Azure Managed Redis Is"
+   ],
+   [
+    88,
+    "What Azure Managed Redis Is, continued"
+   ],
+   [
+    100,
+    "What Azure Managed Redis Is, continued"
+   ],
+   [
+    160,
+    "What Azure Managed Redis Is, continued"
+   ],
+   [
+    216,
+    "What Azure Managed Redis Is, continued"
+   ],
+   [
+    249,
+    "Connect and Store Data"
+   ],
+   [
+    281,
+    "Connect and Store Data, continued"
+   ],
+   [
+    293,
+    "Connect and Store Data, continued"
+   ],
+   [
+    316,
+    "Connect and Store Data, continued"
+   ],
+   [
+    393,
+    "Caching with Expiration"
+   ],
+   [
+    423,
+    "Caching with Expiration, continued"
+   ],
+   [
+    442,
+    "Caching with Expiration, continued"
+   ],
+   [
+    479,
+    "Caching with Expiration, continued"
+   ],
+   [
+    509,
+    "Caching with Expiration, continued"
+   ],
+   [
+    564,
+    "Invalidation Patterns"
+   ]
+  ]
+ },
+ "NQ2iI42Vu_I": {
+  "course": "ai200",
+  "key": "18-Azure-Managed-Redis-Data-Operations-part-2",
+  "title": "AI-200 Exam Prep Module 18 Part 2 of 2: Invalidation Patterns | Azure AI Cloud Developer",
+  "seconds": 606,
+  "published": "2026-12-30T16:04:34Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Invalidation Patterns, continued"
+   ],
+   [
+    41,
+    "Invalidation Patterns, continued"
+   ],
+   [
+    54,
+    "Invalidation Patterns, continued"
+   ],
+   [
+    91,
+    "Invalidation Patterns, continued"
+   ]
+  ]
+ },
+ "-Dw_aVcGJe0": {
+  "course": "ai200",
+  "key": "19-Azure-Managed-Redis-Vector-Indexing-part-1",
+  "title": "AI-200 Exam Prep Module 19 Part 1 of 2: What Vector Search in Redis Needs | Azure AI Cloud Developer",
+  "seconds": 561,
+  "published": "2026-12-30T16:04:46Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "What Vector Search in Azure Managed Redis Needs"
+   ],
+   [
+    89,
+    "What Vector Search in Azure Managed Redis Needs, continued"
+   ],
+   [
+    103,
+    "What Vector Search in Azure Managed Redis Needs, continued"
+   ],
+   [
+    144,
+    "What Vector Search in Azure Managed Redis Needs, continued"
+   ],
+   [
+    184,
+    "What Vector Search in Azure Managed Redis Needs, continued"
+   ],
+   [
+    235,
+    "Creating a Vector Index"
+   ],
+   [
+    261,
+    "Creating a Vector Index, continued"
+   ],
+   [
+    281,
+    "Creating a Vector Index, continued"
+   ],
+   [
+    321,
+    "Creating a Vector Index, continued"
+   ],
+   [
+    364,
+    "Creating a Vector Index, continued"
+   ],
+   [
+    413,
+    "Running a Similarity Query"
+   ],
+   [
+    437,
+    "Running a Similarity Query, continued"
+   ],
+   [
+    480,
+    "Running a Similarity Query, continued"
+   ],
+   [
+    521,
+    "Running a Similarity Query, continued"
+   ]
+  ]
+ },
+ "VkBGCcm3-_U": {
+  "course": "ai200",
+  "key": "19-Azure-Managed-Redis-Vector-Indexing-part-2",
+  "title": "AI-200 Exam Prep Module 19 Part 2 of 2: AI Patterns and Memory Sizing | Azure AI Cloud Developer",
+  "seconds": 566,
+  "published": "2026-12-30T16:05:13Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "AI Patterns and Memory Sizing"
+   ],
+   [
+    36,
+    "AI Patterns and Memory Sizing, continued"
+   ],
+   [
+    86,
+    "AI Patterns and Memory Sizing, continued"
+   ]
+  ]
+ },
+ "NTBDmERk7j8": {
+  "course": "ai200",
+  "key": "20-Azure-Service-Bus-part-1",
+  "title": "AI-200 Exam Prep Module 20 Part 1 of 2: Namespaces, Queues, Topics and Messages | AI-200",
+  "seconds": 622,
+  "published": "2026-12-30T16:05:28Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Namespaces, queues, topics and messages"
+   ],
+   [
+    94,
+    "Namespaces, queues, topics and messages, continued"
+   ],
+   [
+    108,
+    "Namespaces, queues, topics and messages, continued"
+   ],
+   [
+    172,
+    "Namespaces, queues, topics and messages, continued"
+   ],
+   [
+    234,
+    "Namespaces, queues, topics and messages, continued"
+   ],
+   [
+    256,
+    "Namespaces, queues, topics and messages, continued"
+   ],
+   [
+    289,
+    "Sending, receiving and settling messages"
+   ],
+   [
+    315,
+    "Sending, receiving and settling messages, continued"
+   ],
+   [
+    363,
+    "Sending, receiving and settling messages, continued"
+   ],
+   [
+    394,
+    "Sending, receiving and settling messages, continued"
+   ],
+   [
+    408,
+    "Sending, receiving and settling messages, continued"
+   ],
+   [
+    437,
+    "Sending, receiving and settling messages, continued"
+   ],
+   [
+    486,
+    "Dead-letter queues"
+   ],
+   [
+    509,
+    "Dead-letter queues, continued"
+   ],
+   [
+    558,
+    "Dead-letter queues, continued"
+   ],
+   [
+    581,
+    "Dead-letter queues, continued"
+   ]
+  ]
+ },
+ "CPOu91lCHG8": {
+  "course": "ai200",
+  "key": "20-Azure-Service-Bus-part-2",
+  "title": "AI-200 Exam Prep Module 20 Part 2 of 2: Dead-Letter Queues and Subscription Filters | AI-200",
+  "seconds": 616,
+  "published": "2026-12-30T16:05:57Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Dead-letter queues, continued"
+   ],
+   [
+    35,
+    "Topics, subscriptions and filters"
+   ],
+   [
+    82,
+    "Topics, subscriptions and filters, continued"
+   ],
+   [
+    113,
+    "Topics, subscriptions and filters, continued"
+   ],
+   [
+    143,
+    "Topics, subscriptions and filters, continued"
+   ]
+  ]
+ },
+ "_qzxg9_jUYg": {
+  "course": "ai200",
+  "key": "21-Azure-Event-Grid-part-1",
+  "title": "AI-200 Exam Prep Module 21 Part 1 of 2: Events, Topics and Subscriptions | Azure AI Cloud Developer",
+  "seconds": 591,
+  "published": "2026-12-30T16:06:12Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Events, topics and subscriptions"
+   ],
+   [
+    86,
+    "Events, topics and subscriptions, continued"
+   ],
+   [
+    99,
+    "Events, topics and subscriptions, continued"
+   ],
+   [
+    125,
+    "Events, topics and subscriptions, continued"
+   ],
+   [
+    170,
+    "Events, topics and subscriptions, continued"
+   ],
+   [
+    220,
+    "Events, topics and subscriptions, continued"
+   ],
+   [
+    240,
+    "Custom events and publishing"
+   ],
+   [
+    274,
+    "Custom events and publishing, continued"
+   ],
+   [
+    287,
+    "Custom events and publishing, continued"
+   ],
+   [
+    318,
+    "Custom events and publishing, continued"
+   ],
+   [
+    364,
+    "Filters"
+   ],
+   [
+    417,
+    "Filters, continued"
+   ],
+   [
+    471,
+    "Filters, continued"
+   ],
+   [
+    483,
+    "Filters, continued"
+   ],
+   [
+    508,
+    "Handlers, validation and retries"
+   ],
+   [
+    554,
+    "Handlers, validation and retries, continued"
+   ]
+  ]
+ },
+ "aFuPAmLW_qM": {
+  "course": "ai200",
+  "key": "21-Azure-Event-Grid-part-2",
+  "title": "AI-200 Exam Prep Module 21 Part 2 of 2: Handlers, Validation and Retries | Azure AI Cloud Developer",
+  "seconds": 609,
+  "published": "2026-12-30T16:06:53Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Handlers, validation and retries, continued"
+   ],
+   [
+    52,
+    "Handlers, validation and retries, continued"
+   ],
+   [
+    84,
+    "Handlers, validation and retries, continued"
+   ],
+   [
+    97,
+    "Handlers, validation and retries, continued"
+   ],
+   [
+    122,
+    "Handlers, validation and retries, continued"
+   ]
+  ]
+ },
+ "r8vKyW-Ce4k": {
+  "course": "ai200",
+  "key": "22-Azure-Functions-Triggers-Bindings-and-APIs-part-1",
+  "title": "AI-200 Exam Prep Module 22 Part 1 of 2: Function Anatomy: Triggers and Bindings | AI-200",
+  "seconds": 613,
+  "published": "2026-12-30T16:07:07Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Function anatomy: triggers, bindings and the programming model"
+   ],
+   [
+    91,
+    "Function anatomy: triggers, bindings and the programming model, continued"
+   ],
+   [
+    106,
+    "Function anatomy: triggers, bindings and the programming model, continued"
+   ],
+   [
+    148,
+    "Function anatomy: triggers, bindings and the programming model, continued"
+   ],
+   [
+    187,
+    "Function anatomy: triggers, bindings and the programming model, continued"
+   ],
+   [
+    218,
+    "Function anatomy: triggers, bindings and the programming model, continued"
+   ],
+   [
+    254,
+    "Serverless APIs with the HTTP trigger"
+   ],
+   [
+    301,
+    "Serverless APIs with the HTTP trigger, continued"
+   ],
+   [
+    324,
+    "Serverless APIs with the HTTP trigger, continued"
+   ],
+   [
+    353,
+    "Serverless APIs with the HTTP trigger, continued"
+   ],
+   [
+    383,
+    "Serverless APIs with the HTTP trigger, continued"
+   ],
+   [
+    397,
+    "Serverless APIs with the HTTP trigger, continued"
+   ],
+   [
+    424,
+    "Serverless APIs with the HTTP trigger, continued"
+   ],
+   [
+    467,
+    "Triggers for events and messages"
+   ],
+   [
+    506,
+    "Triggers for events and messages, continued"
+   ],
+   [
+    530,
+    "Triggers for events and messages, continued"
+   ],
+   [
+    568,
+    "Triggers for events and messages, continued"
+   ]
+  ]
+ },
+ "fjtCfI2ZkPg": {
+  "course": "ai200",
+  "key": "22-Azure-Functions-Triggers-Bindings-and-APIs-part-2",
+  "title": "AI-200 Exam Prep Module 22 Part 2 of 2: Triggers for Events and Messages | Azure AI Cloud Developer",
+  "seconds": 645,
+  "published": "2026-12-30T16:07:22Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Triggers for events and messages, continued"
+   ],
+   [
+    13,
+    "Triggers for events and messages, continued"
+   ],
+   [
+    40,
+    "Bindings, connections and identity"
+   ],
+   [
+    80,
+    "Bindings, connections and identity, continued"
+   ],
+   [
+    117,
+    "Bindings, connections and identity, continued"
+   ],
+   [
+    147,
+    "Bindings, connections and identity, continued"
+   ]
+  ]
+ },
+ "0tf_K820qSk": {
+  "course": "ai200",
+  "key": "23-Azure-Functions-Configure-and-Deploy-part-1",
+  "title": "AI-200 Exam Prep Module 23 Part 1 of 2: A Function App and Its Hosting Plan | AI-200",
+  "seconds": 687,
+  "published": "2026-12-30T16:07:48Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "A Function App and Its Hosting Plan"
+   ],
+   [
+    103,
+    "A Function App and Its Hosting Plan, continued"
+   ],
+   [
+    116,
+    "A Function App and Its Hosting Plan, continued"
+   ],
+   [
+    185,
+    "A Function App and Its Hosting Plan, continued"
+   ],
+   [
+    247,
+    "Configuring the App: Settings, local.settings.json and host.json"
+   ],
+   [
+    285,
+    "Configuring the App: Settings, local.settings.json and host.json, continued"
+   ],
+   [
+    333,
+    "Configuring the App: Settings, local.settings.json and host.json, continued"
+   ],
+   [
+    372,
+    "Configuring the App: Settings, local.settings.json and host.json, continued"
+   ],
+   [
+    400,
+    "Configuring the App: Settings, local.settings.json and host.json, continued"
+   ],
+   [
+    416,
+    "Configuring the App: Settings, local.settings.json and host.json, continued"
+   ],
+   [
+    447,
+    "Configuring the App: Settings, local.settings.json and host.json, continued"
+   ],
+   [
+    489,
+    "Configuring the App: Settings, local.settings.json and host.json, continued"
+   ],
+   [
+    527,
+    "Access, Keys, CORS and Identity"
+   ],
+   [
+    548,
+    "Access, Keys, CORS and Identity, continued"
+   ],
+   [
+    581,
+    "Deploying a Function App"
+   ],
+   [
+    616,
+    "Deploying a Function App, continued"
+   ],
+   [
+    640,
+    "Deploying a Function App, continued"
+   ],
+   [
+    658,
+    "Deploying a Function App, continued"
+   ]
+  ]
+ },
+ "R8qLiaAIfq0": {
+  "course": "ai200",
+  "key": "23-Azure-Functions-Configure-and-Deploy-part-2",
+  "title": "AI-200 Exam Prep Module 23 Part 2 of 2: Deploying a Function App | Azure AI Cloud Developer",
+  "seconds": 623,
+  "published": "2026-12-30T16:08:07Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Deploying a Function App, continued"
+   ],
+   [
+    31,
+    "Deploying a Function App, continued"
+   ],
+   [
+    72,
+    "Scale, Concurrency and Cold Start"
+   ]
+  ]
+ },
+ "dHNMJnYoLwE": {
+  "course": "ai200",
+  "key": "24-Azure-Key-Vault-Secrets-Rotation-and-Retrieval-part-1",
+  "title": "AI-200 Exam Prep Module 24 Part 1 of 2: Key Vault, Secrets and Who May Read Them | AI-200",
+  "seconds": 626,
+  "published": "2026-12-30T16:08:44Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Key Vault, Secrets and Who May Read Them"
+   ],
+   [
+    92,
+    "Key Vault, Secrets and Who May Read Them, continued"
+   ],
+   [
+    130,
+    "Key Vault, Secrets and Who May Read Them, continued"
+   ],
+   [
+    143,
+    "Key Vault, Secrets and Who May Read Them, continued"
+   ],
+   [
+    187,
+    "Key Vault, Secrets and Who May Read Them, continued"
+   ],
+   [
+    231,
+    "Key Vault, Secrets and Who May Read Them, continued"
+   ],
+   [
+    245,
+    "Key Vault, Secrets and Who May Read Them, continued"
+   ],
+   [
+    274,
+    "Retrieving and Managing Secrets with the SDK"
+   ],
+   [
+    307,
+    "Retrieving and Managing Secrets with the SDK, continued"
+   ],
+   [
+    335,
+    "Retrieving and Managing Secrets with the SDK, continued"
+   ],
+   [
+    378,
+    "Retrieving and Managing Secrets with the SDK, continued"
+   ],
+   [
+    442,
+    "Soft Delete and Purge Protection"
+   ],
+   [
+    481,
+    "Soft Delete and Purge Protection, continued"
+   ],
+   [
+    508,
+    "Rotation: Versions, Events and Automation"
+   ],
+   [
+    532,
+    "Rotation: Versions, Events and Automation, continued"
+   ],
+   [
+    576,
+    "Rotation: Versions, Events and Automation, continued"
+   ],
+   [
+    606,
+    "Rotation: Versions, Events and Automation, continued"
+   ]
+  ]
+ },
+ "PgDREoZN-U8": {
+  "course": "ai200",
+  "key": "24-Azure-Key-Vault-Secrets-Rotation-and-Retrieval-part-2",
+  "title": "AI-200 Exam Prep Module 24 Part 2 of 2: Rotation, Using Secrets in Apps and Audit | AI-200",
+  "seconds": 614,
+  "published": "2026-12-30T16:08:57Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Rotation: Versions, Events and Automation, continued"
+   ],
+   [
+    45,
+    "Using Secrets in Apps, Network Access and Audit"
+   ],
+   [
+    83,
+    "Using Secrets in Apps, Network Access and Audit, continued"
+   ]
+  ]
+ },
+ "ZRRHslMnXX8": {
+  "course": "ai200",
+  "key": "25-Azure-App-Configuration-part-1",
+  "title": "AI-200 Exam Prep Module 25 Part 1 of 2: What App Configuration Stores | Azure AI Cloud Developer",
+  "seconds": 537,
+  "published": "2026-12-30T16:09:19Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "What App Configuration Stores"
+   ],
+   [
+    93,
+    "What App Configuration Stores, continued"
+   ],
+   [
+    145,
+    "What App Configuration Stores, continued"
+   ],
+   [
+    158,
+    "What App Configuration Stores, continued"
+   ],
+   [
+    184,
+    "What App Configuration Stores, continued"
+   ],
+   [
+    227,
+    "Retrieving Settings in Code"
+   ],
+   [
+    266,
+    "Retrieving Settings in Code, continued"
+   ],
+   [
+    296,
+    "Retrieving Settings in Code, continued"
+   ],
+   [
+    308,
+    "Retrieving Settings in Code, continued"
+   ],
+   [
+    340,
+    "Retrieving Settings in Code, continued"
+   ],
+   [
+    353,
+    "Retrieving Settings in Code, continued"
+   ],
+   [
+    384,
+    "Retrieving Settings in Code, continued"
+   ],
+   [
+    404,
+    "Refresh and Snapshots"
+   ],
+   [
+    432,
+    "Refresh and Snapshots, continued"
+   ],
+   [
+    479,
+    "Refresh and Snapshots, continued"
+   ],
+   [
+    507,
+    "Key Vault References and Feature Flags"
+   ]
+  ]
+ },
+ "AA3qBEn2xM8": {
+  "course": "ai200",
+  "key": "25-Azure-App-Configuration-part-2",
+  "title": "AI-200 Exam Prep Module 25 Part 2 of 2: Key Vault References and Feature Flags | AI-200",
+  "seconds": 563,
+  "published": "2026-12-30T16:09:40Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Key Vault References and Feature Flags, continued"
+   ],
+   [
+    35,
+    "Key Vault References and Feature Flags, continued"
+   ],
+   [
+    70,
+    "Key Vault References and Feature Flags, continued"
+   ]
+  ]
+ },
+ "fkD_LjCVOnQ": {
+  "course": "ai200",
+  "key": "26-Distributed-Tracing-with-OpenTelemetry-part-1",
+  "title": "AI-200 Exam Prep Module 26 Part 1 of 2: Traces, Spans and OpenTelemetry Signals | AI-200",
+  "seconds": 700,
+  "published": "2026-12-30T16:10:22Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Traces, Spans and the Signals of OpenTelemetry"
+   ],
+   [
+    103,
+    "Traces, Spans and the Signals of OpenTelemetry, continued"
+   ],
+   [
+    137,
+    "Traces, Spans and the Signals of OpenTelemetry, continued"
+   ],
+   [
+    171,
+    "Traces, Spans and the Signals of OpenTelemetry, continued"
+   ],
+   [
+    186,
+    "Traces, Spans and the Signals of OpenTelemetry, continued"
+   ],
+   [
+    230,
+    "Traces, Spans and the Signals of OpenTelemetry, continued"
+   ],
+   [
+    279,
+    "Context Propagation Across Services"
+   ],
+   [
+    312,
+    "Context Propagation Across Services, continued"
+   ],
+   [
+    342,
+    "Context Propagation Across Services, continued"
+   ],
+   [
+    379,
+    "Context Propagation Across Services, continued"
+   ],
+   [
+    419,
+    "Setting Up the Distro: Python, .NET and Azure Hosts"
+   ],
+   [
+    442,
+    "Setting Up the Distro: Python, .NET and Azure Hosts, continued"
+   ],
+   [
+    488,
+    "Setting Up the Distro: Python, .NET and Azure Hosts, continued"
+   ],
+   [
+    520,
+    "Setting Up the Distro: Python, .NET and Azure Hosts, continued"
+   ],
+   [
+    545,
+    "Setting Up the Distro: Python, .NET and Azure Hosts, continued"
+   ],
+   [
+    592,
+    "Setting Up the Distro: Python, .NET and Azure Hosts, continued"
+   ],
+   [
+    613,
+    "Setting Up the Distro: Python, .NET and Azure Hosts, continued"
+   ],
+   [
+    645,
+    "Setting Up the Distro: Python, .NET and Azure Hosts, continued"
+   ]
+  ]
+ },
+ "M_E5mWo5Iq4": {
+  "course": "ai200",
+  "key": "26-Distributed-Tracing-with-OpenTelemetry-part-2",
+  "title": "AI-200 Exam Prep Module 26 Part 2 of 2: Auto-Instrumentation and Manual Spans | AI-200",
+  "seconds": 686,
+  "published": "2026-12-30T16:10:40Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Auto-Instrumentation and Manual Spans"
+   ],
+   [
+    39,
+    "Auto-Instrumentation and Manual Spans, continued"
+   ],
+   [
+    52,
+    "Auto-Instrumentation and Manual Spans, continued"
+   ],
+   [
+    72,
+    "Auto-Instrumentation and Manual Spans, continued"
+   ],
+   [
+    130,
+    "Reading Traces in Application Insights"
+   ],
+   [
+    177,
+    "Reading Traces in Application Insights, continued"
+   ],
+   [
+    191,
+    "Reading Traces in Application Insights, continued"
+   ]
+  ]
+ },
+ "KN67d20p138": {
+  "course": "ai200",
+  "key": "27-KQL-for-Logs-and-Metrics-part-1",
+  "title": "AI-200 Exam Prep Module 27 Part 1 of 2: Where KQL Runs and How a Query Is Built | AI-200",
+  "seconds": 760,
+  "published": "2026-12-30T16:11:22Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Where KQL Runs and How a Query Is Built"
+   ],
+   [
+    98,
+    "Where KQL Runs and How a Query Is Built, continued"
+   ],
+   [
+    110,
+    "Where KQL Runs and How a Query Is Built, continued"
+   ],
+   [
+    152,
+    "Where KQL Runs and How a Query Is Built, continued"
+   ],
+   [
+    200,
+    "Core Operators You Must Recognize"
+   ],
+   [
+    220,
+    "Core Operators You Must Recognize, continued"
+   ],
+   [
+    235,
+    "Core Operators You Must Recognize, continued"
+   ],
+   [
+    249,
+    "Core Operators You Must Recognize, continued"
+   ],
+   [
+    261,
+    "Core Operators You Must Recognize, continued"
+   ],
+   [
+    274,
+    "Core Operators You Must Recognize, continued"
+   ],
+   [
+    288,
+    "Core Operators You Must Recognize, continued"
+   ],
+   [
+    300,
+    "Core Operators You Must Recognize, continued"
+   ],
+   [
+    312,
+    "Core Operators You Must Recognize, continued"
+   ],
+   [
+    370,
+    "Matching Text, Dynamic Fields, Joins and Unions"
+   ],
+   [
+    439,
+    "Matching Text, Dynamic Fields, Joins and Unions, continued"
+   ],
+   [
+    482,
+    "Matching Text, Dynamic Fields, Joins and Unions, continued"
+   ],
+   [
+    502,
+    "Matching Text, Dynamic Fields, Joins and Unions, continued"
+   ],
+   [
+    530,
+    "Tables and Schemas: Application Insights, Containers, Metrics"
+   ],
+   [
+    557,
+    "Tables and Schemas: Application Insights, Containers, Metrics, continued"
+   ],
+   [
+    640,
+    "Tables and Schemas: Application Insights, Containers, Metrics, continued"
+   ],
+   [
+    713,
+    "Tables and Schemas: Application Insights, Containers, Metrics, continued"
+   ]
+  ]
+ },
+ "BQ0JotrhwsY": {
+  "course": "ai200",
+  "key": "27-KQL-for-Logs-and-Metrics-part-2",
+  "title": "AI-200 Exam Prep Module 27 Part 2 of 2: Classic Queries, Alerts and Running from Code | AI-200",
+  "seconds": 651,
+  "published": "2026-12-30T16:11:14Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "The Classic Queries, Alerts, Workbooks and Running Queries from Code"
+   ],
+   [
+    20,
+    "The Classic Queries, Alerts, Workbooks and Running Queries from Code, continued"
+   ],
+   [
+    47,
+    "The Classic Queries, Alerts, Workbooks and Running Queries from Code, continued"
+   ],
+   [
+    73,
+    "The Classic Queries, Alerts, Workbooks and Running Queries from Code, continued"
+   ],
+   [
+    105,
+    "The Classic Queries, Alerts, Workbooks and Running Queries from Code, continued"
+   ],
+   [
+    120,
+    "The Classic Queries, Alerts, Workbooks and Running Queries from Code, continued"
+   ],
+   [
+    152,
+    "The Classic Queries, Alerts, Workbooks and Running Queries from Code, continued"
+   ]
+  ]
+ },
+ "k-k2HY1bU-w": {
+  "course": "ai200",
+  "key": "28-Review-and-Practice-Questions-Domains-1-and-2-part-1",
+  "title": "AI-200 Exam Prep Module 28 Part 1 of 2: Decision Tables for Domain 1 | Azure AI Cloud Developer",
+  "seconds": 754,
+  "published": "2026-12-30T16:11:43Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Decision Tables for Domain 1: Registry, Build and Hosting"
+   ],
+   [
+    76,
+    "Decision Tables for Domain 1: Registry, Build and Hosting, continued"
+   ],
+   [
+    91,
+    "Decision Tables for Domain 1: Registry, Build and Hosting, continued"
+   ],
+   [
+    137,
+    "Decision Tables for Domain 1: Registry, Build and Hosting, continued"
+   ],
+   [
+    185,
+    "Decision Tables for Domain 1: Registry, Build and Hosting, continued"
+   ],
+   [
+    280,
+    "Domain 1 Trap List: Symptom, Cause, Fix"
+   ],
+   [
+    326,
+    "Domain 1 Trap List: Symptom, Cause, Fix, continued"
+   ],
+   [
+    391,
+    "Domain 1 Trap List: Symptom, Cause, Fix, continued"
+   ],
+   [
+    439,
+    "Decision Tables for Domain 2: Data Services and Vectors"
+   ],
+   [
+    496,
+    "Decision Tables for Domain 2: Data Services and Vectors, continued"
+   ],
+   [
+    536,
+    "Decision Tables for Domain 2: Data Services and Vectors, continued"
+   ],
+   [
+    588,
+    "Decision Tables for Domain 2: Data Services and Vectors, continued"
+   ],
+   [
+    615,
+    "Decision Tables for Domain 2: Data Services and Vectors, continued"
+   ],
+   [
+    682,
+    "Decision Tables for Domain 2: Data Services and Vectors, continued"
+   ],
+   [
+    736,
+    "Spot the Error: One Snippet per Data Service"
+   ]
+  ]
+ },
+ "37mLzVY9xXw": {
+  "course": "ai200",
+  "key": "28-Review-and-Practice-Questions-Domains-1-and-2-part-2",
+  "title": "AI-200 Exam Prep Module 28 Part 2 of 2: Spot the Error: One Snippet per Data Service | AI-200",
+  "seconds": 614,
+  "published": "2026-12-30T16:11:59Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Spot the Error: One Snippet per Data Service, continued"
+   ],
+   [
+    24,
+    "Spot the Error: One Snippet per Data Service, continued"
+   ],
+   [
+    48,
+    "Spot the Error: One Snippet per Data Service, continued"
+   ]
+  ]
+ },
+ "PzldHgV3kXk": {
+  "course": "ai200",
+  "key": "29-Review-and-Practice-Questions-Domains-3-and-4-and-Mixed-Scenarios-part-1",
+  "title": "AI-200 Exam Prep Module 29 Part 1 of 2: Decision Tables for Domains 3 and 4 | AI-200",
+  "seconds": 657,
+  "published": "2026-12-30T16:12:43Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Decision Tables for Domains 3 and 4"
+   ],
+   [
+    82,
+    "Decision Tables for Domains 3 and 4, continued"
+   ],
+   [
+    96,
+    "Decision Tables for Domains 3 and 4, continued"
+   ],
+   [
+    138,
+    "Decision Tables for Domains 3 and 4, continued"
+   ],
+   [
+    196,
+    "Decision Tables for Domains 3 and 4, continued"
+   ],
+   [
+    230,
+    "Decision Tables for Domains 3 and 4, continued"
+   ],
+   [
+    302,
+    "Domain 3 and 4 Traps and the Right Signal"
+   ],
+   [
+    347,
+    "Domain 3 and 4 Traps and the Right Signal, continued"
+   ],
+   [
+    390,
+    "Domain 3 and 4 Traps and the Right Signal, continued"
+   ],
+   [
+    423,
+    "Domain 3 and 4 Traps and the Right Signal, continued"
+   ],
+   [
+    475,
+    "Exam Technique"
+   ],
+   [
+    500,
+    "Exam Technique, continued"
+   ],
+   [
+    541,
+    "Exam Technique, continued"
+   ],
+   [
+    593,
+    "Exam Technique, continued"
+   ],
+   [
+    637,
+    "Choose the Correct Call: One Snippet per Domain"
+   ]
+  ]
+ },
+ "d1Sr6azg5yg": {
+  "course": "ai200",
+  "key": "29-Review-and-Practice-Questions-Domains-3-and-4-and-Mixed-Scenarios-part-2",
+  "title": "AI-200 Exam Prep Module 29 Part 2 of 2: Choose the Correct Call: One Snippet per Domain | AI-200",
+  "seconds": 622,
+  "published": "2026-12-30T16:12:53Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Choose the Correct Call: One Snippet per Domain, continued"
+   ],
+   [
+    23,
+    "Choose the Correct Call: One Snippet per Domain, continued"
+   ],
+   [
+    44,
+    "Choose the Correct Call: One Snippet per Domain, continued"
+   ]
+  ]
+ },
+ "njj3SCPa4r0": {
+  "course": "ace",
+  "key": "00-Exam-Orientation-and-Study-Plan-part-1",
+  "title": "ACE Exam Prep Introduction: What the Exam Is and How It Is Built | Associate Cloud Engineer",
+  "seconds": 511,
+  "published": "2026-12-30T16:15:24Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "What the exam is"
+   ],
+   [
+    73,
+    "What the exam is, continued"
+   ],
+   [
+    82,
+    "What the exam is, continued"
+   ],
+   [
+    119,
+    "What the exam is, continued"
+   ],
+   [
+    145,
+    "The four sections and their weights"
+   ],
+   [
+    197,
+    "The four sections and their weights, continued"
+   ],
+   [
+    245,
+    "What is new compared with the earlier guide"
+   ],
+   [
+    294,
+    "What is new compared with the earlier guide, continued"
+   ],
+   [
+    338,
+    "A six week study plan"
+   ],
+   [
+    404,
+    "A six week study plan, continued"
+   ],
+   [
+    445,
+    "Tools and a practice project"
+   ],
+   [
+    481,
+    "Tools and a practice project, continued"
+   ]
+  ]
+ },
+ "TUTIpNucaFA": {
+  "course": "ace",
+  "key": "00-Exam-Orientation-and-Study-Plan-part-2",
+  "title": "ACE Exam Prep Introduction: Tools, a Practice Project and a Study Plan | Associate Cloud Engineer",
+  "seconds": 484,
+  "published": "2026-12-30T16:15:44Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Tools and a practice project, continued"
+   ],
+   [
+    13,
+    "Tools and a practice project, continued"
+   ],
+   [
+    44,
+    "5.2 How the notes and questions work"
+   ],
+   [
+    85,
+    "5.2 How the notes and questions work, continued"
+   ]
+  ]
+ },
+ "MXbNzpg3wBg": {
+  "course": "ace",
+  "key": "01-Projects-Hierarchy-Org-Policies-and-Quotas-part-1",
+  "title": "ACE Exam Prep Module 1 Part 1 of 2: The Resource Hierarchy and Organization Policies | ACE",
+  "seconds": 561,
+  "published": "2026-12-30T16:16:05Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "The resource hierarchy"
+   ],
+   [
+    96,
+    "The resource hierarchy, continued"
+   ],
+   [
+    106,
+    "The resource hierarchy, continued"
+   ],
+   [
+    165,
+    "The resource hierarchy, continued"
+   ],
+   [
+    189,
+    "The resource hierarchy, continued"
+   ],
+   [
+    224,
+    "Standalone organizations"
+   ],
+   [
+    270,
+    "Standalone organizations, continued"
+   ],
+   [
+    306,
+    "Organization policies"
+   ],
+   [
+    334,
+    "Organization policies, continued"
+   ],
+   [
+    395,
+    "Organization policies, continued"
+   ],
+   [
+    415,
+    "Organization policies, continued"
+   ],
+   [
+    428,
+    "Organization policies, continued"
+   ],
+   [
+    454,
+    "4.1 Granting IAM roles in a project"
+   ],
+   [
+    490,
+    "4.1 Granting IAM roles in a project, continued"
+   ],
+   [
+    504,
+    "4.1 Granting IAM roles in a project, continued"
+   ],
+   [
+    534,
+    "4.2 Enabling APIs"
+   ]
+  ]
+ },
+ "7hhq501IHfw": {
+  "course": "ace",
+  "key": "01-Projects-Hierarchy-Org-Policies-and-Quotas-part-2",
+  "title": "ACE Exam Prep Module 1 Part 2 of 2: APIs, Quotas and Locations | Associate Cloud Engineer",
+  "seconds": 578,
+  "published": "2026-12-30T16:16:20Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "4.2 Enabling APIs, continued"
+   ],
+   [
+    45,
+    "Quotas and locations"
+   ],
+   [
+    81,
+    "Quotas and locations, continued"
+   ],
+   [
+    121,
+    "Quotas and locations, continued"
+   ],
+   [
+    134,
+    "Quotas and locations, continued"
+   ],
+   [
+    163,
+    "Quotas and locations, continued"
+   ],
+   [
+    175,
+    "Quotas and locations, continued"
+   ]
+  ]
+ },
+ "L1wRx_r8aPU": {
+  "course": "ace",
+  "key": "02-Cloud-Identity-Federation-and-Asset-Inventory-part-1",
+  "title": "ACE Exam Prep Module 2 Part 1 of 2: Users and Groups in Cloud Identity | Associate Cloud Engineer",
+  "seconds": 602,
+  "published": "2026-12-30T16:16:45Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Users and groups in Cloud Identity"
+   ],
+   [
+    92,
+    "Users and groups in Cloud Identity, continued"
+   ],
+   [
+    104,
+    "Users and groups in Cloud Identity, continued"
+   ],
+   [
+    128,
+    "Users and groups in Cloud Identity, continued"
+   ],
+   [
+    141,
+    "Users and groups in Cloud Identity, continued"
+   ],
+   [
+    176,
+    "Users and groups in Cloud Identity, continued"
+   ],
+   [
+    210,
+    "Users and groups in Cloud Identity, continued"
+   ],
+   [
+    254,
+    "Workforce Identity Federation"
+   ],
+   [
+    301,
+    "Workforce Identity Federation, continued"
+   ],
+   [
+    346,
+    "Workforce Identity Federation, continued"
+   ],
+   [
+    359,
+    "Workforce Identity Federation, continued"
+   ],
+   [
+    385,
+    "Workforce Identity Federation, continued"
+   ],
+   [
+    422,
+    "Workforce Identity Federation, continued"
+   ],
+   [
+    464,
+    "Setting up cloud networking"
+   ],
+   [
+    503,
+    "Setting up cloud networking, continued"
+   ],
+   [
+    536,
+    "Setting up cloud networking, continued"
+   ],
+   [
+    558,
+    "Provisioning Google Cloud Observability"
+   ]
+  ]
+ },
+ "pedsRJbGOOE": {
+  "course": "ace",
+  "key": "02-Cloud-Identity-Federation-and-Asset-Inventory-part-2",
+  "title": "ACE Exam Prep Module 2 Part 2 of 2: Workforce Federation, Asset Inventory and Observability | ACE",
+  "seconds": 632,
+  "published": "2026-12-30T16:17:11Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Provisioning Google Cloud Observability, continued"
+   ],
+   [
+    27,
+    "Provisioning Google Cloud Observability, continued"
+   ],
+   [
+    40,
+    "Provisioning Google Cloud Observability, continued"
+   ],
+   [
+    78,
+    "Provisioning Google Cloud Observability, continued"
+   ],
+   [
+    108,
+    "Cloud Asset Inventory and Gemini Cloud Assist"
+   ],
+   [
+    163,
+    "Cloud Asset Inventory and Gemini Cloud Assist, continued"
+   ],
+   [
+    192,
+    "Cloud Asset Inventory and Gemini Cloud Assist, continued"
+   ]
+  ]
+ },
+ "Pzm_LaGwkqI": {
+  "course": "ace",
+  "key": "03-Billing-Accounts-Budgets-and-Exports-part-1",
+  "title": "ACE Exam Prep Module 3 Part 1 of 2: Billing Accounts, Linking and Budgets | Associate Cloud Engineer",
+  "seconds": 581,
+  "published": "2026-12-30T16:17:32Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Cloud Billing accounts"
+   ],
+   [
+    77,
+    "Cloud Billing accounts, continued"
+   ],
+   [
+    87,
+    "Cloud Billing accounts, continued"
+   ],
+   [
+    135,
+    "Cloud Billing accounts, continued"
+   ],
+   [
+    182,
+    "Cloud Billing accounts, continued"
+   ],
+   [
+    195,
+    "Cloud Billing accounts, continued"
+   ],
+   [
+    206,
+    "1.1 Creating accounts and choosing how many"
+   ],
+   [
+    245,
+    "1.1 Creating accounts and choosing how many, continued"
+   ],
+   [
+    282,
+    "1.1 Creating accounts and choosing how many, continued"
+   ],
+   [
+    308,
+    "Linking projects to a billing account"
+   ],
+   [
+    337,
+    "Linking projects to a billing account, continued"
+   ],
+   [
+    350,
+    "Linking projects to a billing account, continued"
+   ],
+   [
+    382,
+    "Linking projects to a billing account, continued"
+   ],
+   [
+    407,
+    "Budgets and alerts"
+   ],
+   [
+    459,
+    "Budgets and alerts, continued"
+   ],
+   [
+    495,
+    "Budgets and alerts, continued"
+   ],
+   [
+    507,
+    "Budgets and alerts, continued"
+   ],
+   [
+    540,
+    "Budgets and alerts, continued"
+   ]
+  ]
+ },
+ "1Q6mlZKRpWw": {
+  "course": "ace",
+  "key": "03-Billing-Accounts-Budgets-and-Exports-part-2",
+  "title": "ACE Exam Prep Module 3 Part 2 of 2: Billing Exports and Cost Control | Associate Cloud Engineer",
+  "seconds": 580,
+  "published": "2026-12-30T16:17:45Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Billing exports"
+   ],
+   [
+    31,
+    "Billing exports, continued"
+   ],
+   [
+    71,
+    "Billing exports, continued"
+   ],
+   [
+    83,
+    "Billing exports, continued"
+   ],
+   [
+    119,
+    "Billing exports, continued"
+   ],
+   [
+    154,
+    "Billing exports, continued"
+   ]
+  ]
+ },
+ "bAEJDK4NeO8": {
+  "course": "ace",
+  "key": "04-Choosing-Compute-Services-part-1",
+  "title": "ACE Exam Prep Module 4 Part 1 of 2: The Compute Choices and What Each Gives You | ACE",
+  "seconds": 590,
+  "published": "2026-12-30T16:18:20Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "The compute choices and what each one gives you"
+   ],
+   [
+    79,
+    "The compute choices and what each one gives you, continued"
+   ],
+   [
+    91,
+    "The compute choices and what each one gives you, continued"
+   ],
+   [
+    129,
+    "The compute choices and what each one gives you, continued"
+   ],
+   [
+    173,
+    "The compute choices and what each one gives you, continued"
+   ],
+   [
+    205,
+    "Decision rules for common workloads"
+   ],
+   [
+    255,
+    "Decision rules for common workloads, continued"
+   ],
+   [
+    300,
+    "Decision rules for common workloads, continued"
+   ],
+   [
+    336,
+    "Decision rules for common workloads, continued"
+   ],
+   [
+    386,
+    "Two commands that show the difference"
+   ],
+   [
+    408,
+    "Two commands that show the difference, continued"
+   ],
+   [
+    428,
+    "Two commands that show the difference, continued"
+   ],
+   [
+    441,
+    "GPUs or TPUs"
+   ],
+   [
+    501,
+    "GPUs or TPUs, continued"
+   ],
+   [
+    551,
+    "GPUs or TPUs, continued"
+   ],
+   [
+    577,
+    "GPUs or TPUs, continued"
+   ]
+  ]
+ },
+ "hB6RkuSmIGs": {
+  "course": "ace",
+  "key": "04-Choosing-Compute-Services-part-2",
+  "title": "ACE Exam Prep Module 4 Part 2 of 2: GPUs, TPUs and Worked Choices | Associate Cloud Engineer",
+  "seconds": 600,
+  "published": "2026-12-30T16:18:30Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "GPUs or TPUs, continued"
+   ],
+   [
+    35,
+    "Putting it together: worked choices"
+   ],
+   [
+    75,
+    "Putting it together: worked choices, continued"
+   ],
+   [
+    111,
+    "Putting it together: worked choices, continued"
+   ],
+   [
+    159,
+    "Putting it together: worked choices, continued"
+   ]
+  ]
+ },
+ "l96odHwXbrc": {
+  "course": "ace",
+  "key": "05-Compute-Engine-Instances-OS-Login-VM-Manager-part-1",
+  "title": "ACE Exam Prep Module 5 Part 1 of 2: Launching an Instance: Machine Types, Spot VMs and SSH | ACE",
+  "seconds": 614,
+  "published": "2026-12-30T16:18:56Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Launching an instance: machine type, availability policy and SSH keys"
+   ],
+   [
+    81,
+    "Launching an instance: machine type, availability policy and SSH keys, continued"
+   ],
+   [
+    96,
+    "Launching an instance: machine type, availability policy and SSH keys, continued"
+   ],
+   [
+    151,
+    "Launching an instance: machine type, availability policy and SSH keys, continued"
+   ],
+   [
+    197,
+    "Launching an instance: machine type, availability policy and SSH keys, continued"
+   ],
+   [
+    233,
+    "Launching an instance: machine type, availability policy and SSH keys, continued"
+   ],
+   [
+    275,
+    "Launching an instance: machine type, availability policy and SSH keys, continued"
+   ],
+   [
+    295,
+    "Launching an instance: machine type, availability policy and SSH keys, continued"
+   ],
+   [
+    323,
+    "Custom machine types and Spot VMs"
+   ],
+   [
+    368,
+    "Custom machine types and Spot VMs, continued"
+   ],
+   [
+    415,
+    "Custom machine types and Spot VMs, continued"
+   ],
+   [
+    445,
+    "Custom machine types and Spot VMs, continued"
+   ],
+   [
+    457,
+    "Custom machine types and Spot VMs, continued"
+   ],
+   [
+    495,
+    "Custom machine types and Spot VMs, continued"
+   ],
+   [
+    549,
+    "Custom machine types and Spot VMs, continued"
+   ],
+   [
+    578,
+    "Configuring OS Login"
+   ]
+  ]
+ },
+ "jB_ypBZINs4": {
+  "course": "ace",
+  "key": "05-Compute-Engine-Instances-OS-Login-VM-Manager-part-2",
+  "title": "ACE Exam Prep Module 5 Part 2 of 2: OS Login and VM Manager | Associate Cloud Engineer",
+  "seconds": 667,
+  "published": "2026-12-30T16:19:17Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Configuring OS Login, continued"
+   ],
+   [
+    50,
+    "Configuring OS Login, continued"
+   ],
+   [
+    83,
+    "Configuring OS Login, continued"
+   ],
+   [
+    119,
+    "Configuring VM Manager"
+   ],
+   [
+    149,
+    "Configuring VM Manager, continued"
+   ],
+   [
+    193,
+    "Configuring VM Manager, continued"
+   ],
+   [
+    212,
+    "Configuring VM Manager, continued"
+   ]
+  ]
+ },
+ "7ZjJbWUHwKY": {
+  "course": "ace",
+  "key": "06-Compute-Engine-Disks-and-Managed-Instance-Groups-part-1",
+  "title": "ACE Exam Prep Module 6 Part 1 of 2: Choosing Storage for Compute Engine | Associate Cloud Engineer",
+  "seconds": 615,
+  "published": "2026-12-30T16:19:39Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Choosing storage for Compute Engine"
+   ],
+   [
+    74,
+    "Choosing storage for Compute Engine, continued"
+   ],
+   [
+    87,
+    "Choosing storage for Compute Engine, continued"
+   ],
+   [
+    156,
+    "Choosing storage for Compute Engine, continued"
+   ],
+   [
+    200,
+    "Choosing storage for Compute Engine, continued"
+   ],
+   [
+    236,
+    "Choosing storage for Compute Engine, continued"
+   ],
+   [
+    273,
+    "Working with disks: create, attach, resize"
+   ],
+   [
+    306,
+    "Working with disks: create, attach, resize, continued"
+   ],
+   [
+    337,
+    "Working with disks: create, attach, resize, continued"
+   ],
+   [
+    351,
+    "Working with disks: create, attach, resize, continued"
+   ],
+   [
+    383,
+    "Working with disks: create, attach, resize, continued"
+   ],
+   [
+    441,
+    "Instance templates and managed instance groups"
+   ],
+   [
+    482,
+    "Instance templates and managed instance groups, continued"
+   ],
+   [
+    527,
+    "Instance templates and managed instance groups, continued"
+   ],
+   [
+    541,
+    "Instance templates and managed instance groups, continued"
+   ],
+   [
+    576,
+    "Instance templates and managed instance groups, continued"
+   ]
+  ]
+ },
+ "PEuKLqxJdSE": {
+  "course": "ace",
+  "key": "06-Compute-Engine-Disks-and-Managed-Instance-Groups-part-2",
+  "title": "ACE Exam Prep Module 6 Part 2 of 2: Instance Templates and Autoscaled Groups | ACE",
+  "seconds": 583,
+  "published": "2026-12-30T16:19:59Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Autoscaling, autohealing and updates"
+   ],
+   [
+    36,
+    "Autoscaling, autohealing and updates, continued"
+   ],
+   [
+    66,
+    "Autoscaling, autohealing and updates, continued"
+   ],
+   [
+    80,
+    "Autoscaling, autohealing and updates, continued"
+   ],
+   [
+    121,
+    "Autoscaling, autohealing and updates, continued"
+   ],
+   [
+    142,
+    "Autoscaling, autohealing and updates, continued"
+   ]
+  ]
+ },
+ "tmWmWPuQdBA": {
+  "course": "ace",
+  "key": "07-Deploying-GKE-Clusters-and-Applications-part-1",
+  "title": "ACE Exam Prep Module 7 Part 1 of 2: Kubernetes and GKE in Plain Words | Associate Cloud Engineer",
+  "seconds": 638,
+  "published": "2026-12-30T16:20:18Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Kubernetes and GKE in plain words"
+   ],
+   [
+    103,
+    "Kubernetes and GKE in plain words, continued"
+   ],
+   [
+    127,
+    "Kubernetes and GKE in plain words, continued"
+   ],
+   [
+    141,
+    "Kubernetes and GKE in plain words, continued"
+   ],
+   [
+    200,
+    "Installing and configuring kubectl"
+   ],
+   [
+    249,
+    "Installing and configuring kubectl, continued"
+   ],
+   [
+    286,
+    "Installing and configuring kubectl, continued"
+   ],
+   [
+    340,
+    "Installing and configuring kubectl, continued"
+   ],
+   [
+    392,
+    "Deploying clusters with different configurations"
+   ],
+   [
+    437,
+    "Deploying clusters with different configurations, continued"
+   ],
+   [
+    490,
+    "Deploying clusters with different configurations, continued"
+   ],
+   [
+    532,
+    "Deploying clusters with different configurations, continued"
+   ],
+   [
+    546,
+    "Deploying clusters with different configurations, continued"
+   ],
+   [
+    582,
+    "Deploying a containerized application to GKE"
+   ]
+  ]
+ },
+ "eewcsJKh-JQ": {
+  "course": "ace",
+  "key": "07-Deploying-GKE-Clusters-and-Applications-part-2",
+  "title": "ACE Exam Prep Module 7 Part 2 of 2: Deploying an Application to GKE | Associate Cloud Engineer",
+  "seconds": 637,
+  "published": "2026-12-30T16:20:47Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Deploying a containerized application to GKE, continued"
+   ],
+   [
+    27,
+    "Deploying a containerized application to GKE, continued"
+   ],
+   [
+    51,
+    "Deploying a containerized application to GKE, continued"
+   ],
+   [
+    81,
+    "Deploying a containerized application to GKE, continued"
+   ],
+   [
+    122,
+    "Deploying a containerized application to GKE, continued"
+   ],
+   [
+    158,
+    "Deploying a containerized application to GKE, continued"
+   ]
+  ]
+ },
+ "Iq-R8qYSP1s": {
+  "course": "ace",
+  "key": "08-Serverless-Cloud-Run-and-Event-Triggers-part-1",
+  "title": "ACE Exam Prep Module 8 Part 1 of 2: Serverless on Google Cloud: Cloud Run and Run Functions | ACE",
+  "seconds": 616,
+  "published": "2026-12-30T16:21:11Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "What serverless means on Google Cloud"
+   ],
+   [
+    89,
+    "What serverless means on Google Cloud, continued"
+   ],
+   [
+    122,
+    "What serverless means on Google Cloud, continued"
+   ],
+   [
+    150,
+    "What serverless means on Google Cloud, continued"
+   ],
+   [
+    162,
+    "What serverless means on Google Cloud, continued"
+   ],
+   [
+    208,
+    "What serverless means on Google Cloud, continued"
+   ],
+   [
+    253,
+    "Deploying an application to Cloud Run"
+   ],
+   [
+    280,
+    "Deploying an application to Cloud Run, continued"
+   ],
+   [
+    325,
+    "Deploying an application to Cloud Run, continued"
+   ],
+   [
+    353,
+    "Deploying an application to Cloud Run, continued"
+   ],
+   [
+    392,
+    "Deploying an application to Cloud Run, continued"
+   ],
+   [
+    431,
+    "Deploying Cloud Run functions"
+   ],
+   [
+    460,
+    "Deploying Cloud Run functions, continued"
+   ],
+   [
+    500,
+    "Deploying Cloud Run functions, continued"
+   ],
+   [
+    513,
+    "Deploying Cloud Run functions, continued"
+   ],
+   [
+    528,
+    "Processing Google Cloud events"
+   ],
+   [
+    536,
+    "Processing Google Cloud events, continued"
+   ],
+   [
+    577,
+    "Processing Google Cloud events, continued"
+   ]
+  ]
+ },
+ "I6m88zizbjU": {
+  "course": "ace",
+  "key": "08-Serverless-Cloud-Run-and-Event-Triggers-part-2",
+  "title": "ACE Exam Prep Module 8 Part 2 of 2: Processing Google Cloud Events | Associate Cloud Engineer",
+  "seconds": 657,
+  "published": "2026-12-30T16:21:41Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Processing Google Cloud events, continued"
+   ],
+   [
+    29,
+    "Processing Google Cloud events, continued"
+   ],
+   [
+    43,
+    "Processing Google Cloud events, continued"
+   ],
+   [
+    102,
+    "Processing Google Cloud events, continued"
+   ],
+   [
+    144,
+    "Choosing between the event paths"
+   ],
+   [
+    182,
+    "Choosing between the event paths, continued"
+   ]
+  ]
+ },
+ "EabXdC1OS5c": {
+  "course": "ace",
+  "key": "09-Choosing-Data-Products-Relational-and-Analytics-part-1",
+  "title": "ACE Exam Prep Module 9 Part 1 of 2: How to Choose a Data Product | Associate Cloud Engineer",
+  "seconds": 610,
+  "published": "2026-12-30T16:21:56Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "How to choose a data product"
+   ],
+   [
+    107,
+    "How to choose a data product, continued"
+   ],
+   [
+    119,
+    "How to choose a data product, continued"
+   ],
+   [
+    195,
+    "Cloud SQL"
+   ],
+   [
+    244,
+    "Cloud SQL, continued"
+   ],
+   [
+    289,
+    "Cloud SQL, continued"
+   ],
+   [
+    311,
+    "Cloud SQL, continued"
+   ],
+   [
+    340,
+    "AlloyDB for PostgreSQL"
+   ],
+   [
+    395,
+    "AlloyDB for PostgreSQL, continued"
+   ],
+   [
+    420,
+    "AlloyDB for PostgreSQL, continued"
+   ],
+   [
+    464,
+    "Spanner: relational and global"
+   ],
+   [
+    513,
+    "Spanner: relational and global, continued"
+   ],
+   [
+    549,
+    "Spanner: relational and global, continued"
+   ],
+   [
+    562,
+    "Spanner: relational and global, continued"
+   ]
+  ]
+ },
+ "P5JYHreHjiY": {
+  "course": "ace",
+  "key": "09-Choosing-Data-Products-Relational-and-Analytics-part-2",
+  "title": "ACE Exam Prep Module 9 Part 2 of 2: BigQuery and Analytics | Associate Cloud Engineer",
+  "seconds": 617,
+  "published": "2026-12-30T16:22:47Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "BigQuery: analytics"
+   ],
+   [
+    37,
+    "BigQuery: analytics, continued"
+   ],
+   [
+    77,
+    "BigQuery: analytics, continued"
+   ],
+   [
+    90,
+    "BigQuery: analytics, continued"
+   ],
+   [
+    115,
+    "BigQuery: analytics, continued"
+   ],
+   [
+    137,
+    "Quick selection table"
+   ]
+  ]
+ },
+ "Hb7vnnqEI-w": {
+  "course": "ace",
+  "key": "10-Data-Products-NoSQL-Streaming-and-Redundancy-part-1",
+  "title": "ACE Exam Prep Module 10 Part 1 of 2: NoSQL, Streaming and Caching Products | ACE",
+  "seconds": 629,
+  "published": "2026-12-30T16:22:44Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "NoSQL and caching products"
+   ],
+   [
+    83,
+    "NoSQL and caching products, continued"
+   ],
+   [
+    97,
+    "NoSQL and caching products, continued"
+   ],
+   [
+    150,
+    "NoSQL and caching products, continued"
+   ],
+   [
+    184,
+    "NoSQL and caching products, continued"
+   ],
+   [
+    198,
+    "NoSQL and caching products, continued"
+   ],
+   [
+    238,
+    "NoSQL and caching products, continued"
+   ],
+   [
+    270,
+    "NoSQL and caching products, continued"
+   ],
+   [
+    283,
+    "NoSQL and caching products, continued"
+   ],
+   [
+    308,
+    "NoSQL and caching products, continued"
+   ],
+   [
+    364,
+    "Streaming and messaging products"
+   ],
+   [
+    395,
+    "Streaming and messaging products, continued"
+   ],
+   [
+    444,
+    "Streaming and messaging products, continued"
+   ],
+   [
+    457,
+    "Streaming and messaging products, continued"
+   ],
+   [
+    479,
+    "Streaming and messaging products, continued"
+   ],
+   [
+    528,
+    "Streaming and messaging products, continued"
+   ],
+   [
+    561,
+    "Streaming and messaging products, continued"
+   ],
+   [
+    586,
+    "Streaming and messaging products, continued"
+   ]
+  ]
+ },
+ "dSk8CERwJLE": {
+  "course": "ace",
+  "key": "10-Data-Products-NoSQL-Streaming-and-Redundancy-part-2",
+  "title": "ACE Exam Prep Module 10 Part 2 of 2: Multi-Region Redundancy | Associate Cloud Engineer",
+  "seconds": 635,
+  "published": "2026-12-30T16:23:24Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Maintaining multi-region redundancy (bullet 2.2.4)"
+   ],
+   [
+    36,
+    "Maintaining multi-region redundancy (bullet 2.2.4), continued"
+   ],
+   [
+    115,
+    "Maintaining multi-region redundancy (bullet 2.2.4), continued"
+   ],
+   [
+    143,
+    "Maintaining multi-region redundancy (bullet 2.2.4), continued"
+   ],
+   [
+    194,
+    "Choosing across all data products"
+   ]
+  ]
+ },
+ "XEDVJG4ld_0": {
+  "course": "ace",
+  "key": "11-Cloud-Storage-File-Storage-and-Loading-Data-part-1",
+  "title": "ACE Exam Prep Module 11 Part 1 of 2: Choosing a Storage Product and Storage Classes | ACE",
+  "seconds": 643,
+  "published": "2026-12-30T16:23:21Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Choosing a storage product"
+   ],
+   [
+    85,
+    "Choosing a storage product, continued"
+   ],
+   [
+    97,
+    "Choosing a storage product, continued"
+   ],
+   [
+    167,
+    "Cloud Storage buckets and storage classes"
+   ],
+   [
+    197,
+    "Cloud Storage buckets and storage classes, continued"
+   ],
+   [
+    237,
+    "Cloud Storage buckets and storage classes, continued"
+   ],
+   [
+    284,
+    "Cloud Storage buckets and storage classes, continued"
+   ],
+   [
+    310,
+    "Cloud Storage buckets and storage classes, continued"
+   ],
+   [
+    356,
+    "Cloud Storage buckets and storage classes, continued"
+   ],
+   [
+    393,
+    "Cloud Storage buckets and storage classes, continued"
+   ],
+   [
+    407,
+    "Cloud Storage buckets and storage classes, continued"
+   ],
+   [
+    460,
+    "File storage products"
+   ],
+   [
+    484,
+    "File storage products, continued"
+   ],
+   [
+    532,
+    "File storage products, continued"
+   ],
+   [
+    545,
+    "File storage products, continued"
+   ],
+   [
+    581,
+    "File storage products, continued"
+   ],
+   [
+    606,
+    "File storage products, continued"
+   ]
+  ]
+ },
+ "fyZveRQL9SQ": {
+  "course": "ace",
+  "key": "11-Cloud-Storage-File-Storage-and-Loading-Data-part-2",
+  "title": "ACE Exam Prep Module 11 Part 2 of 2: Loading Data | Associate Cloud Engineer",
+  "seconds": 606,
+  "published": "2026-12-30T16:23:47Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Loading data"
+   ],
+   [
+    29,
+    "Loading data, continued"
+   ],
+   [
+    63,
+    "Loading data, continued"
+   ],
+   [
+    75,
+    "Loading data, continued"
+   ],
+   [
+    101,
+    "Loading data, continued"
+   ],
+   [
+    143,
+    "Loading data, continued"
+   ]
+  ]
+ },
+ "rkejBOVXuRQ": {
+  "course": "ace",
+  "key": "12-VPC-Networks-Subnets-and-Shared-VPC-part-1",
+  "title": "ACE Exam Prep Module 12 Part 1 of 2: VPC Networks, Subnets and Shared VPC | Associate Cloud Engineer",
+  "seconds": 582,
+  "published": "2026-12-30T16:23:58Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "VPC networks and subnets"
+   ],
+   [
+    100,
+    "VPC networks and subnets, continued"
+   ],
+   [
+    114,
+    "VPC networks and subnets, continued"
+   ],
+   [
+    132,
+    "Auto mode and custom mode"
+   ],
+   [
+    181,
+    "Auto mode and custom mode, continued"
+   ],
+   [
+    220,
+    "Creating a custom VPC and subnets"
+   ],
+   [
+    233,
+    "Creating a custom VPC and subnets, continued"
+   ],
+   [
+    272,
+    "Implied rules and the default network"
+   ],
+   [
+    312,
+    "Shared VPC"
+   ],
+   [
+    334,
+    "Shared VPC, continued"
+   ],
+   [
+    374,
+    "Roles"
+   ],
+   [
+    435,
+    "Roles, continued"
+   ],
+   [
+    447,
+    "Roles, continued"
+   ],
+   [
+    481,
+    "VPC Network Peering"
+   ],
+   [
+    516,
+    "VPC Network Peering, continued"
+   ],
+   [
+    554,
+    "VPC Network Peering, continued"
+   ]
+  ]
+ },
+ "Pj_OeFepDjM": {
+  "course": "ace",
+  "key": "12-VPC-Networks-Subnets-and-Shared-VPC-part-2",
+  "title": "ACE Exam Prep Module 12 Part 2 of 2: VPC Network Peering | Associate Cloud Engineer",
+  "seconds": 596,
+  "published": "2026-12-30T16:24:35Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "VPC Network Peering, continued"
+   ],
+   [
+    13,
+    "VPC Network Peering, continued"
+   ],
+   [
+    29,
+    "Shared VPC or peering"
+   ],
+   [
+    71,
+    "Planning notes for the exam"
+   ],
+   [
+    114,
+    "Planning notes for the exam, continued"
+   ]
+  ]
+ },
+ "5_ZCmpTvwu8": {
+  "course": "ace",
+  "key": "13-Firewall-Rules-and-Cloud-NGFW-Policies-part-1",
+  "title": "ACE Exam Prep Module 13 Part 1 of 2: Firewall Rules and Cloud NGFW Building Blocks | ACE",
+  "seconds": 643,
+  "published": "2026-12-30T16:24:50Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Firewall building blocks"
+   ],
+   [
+    113,
+    "Firewall building blocks, continued"
+   ],
+   [
+    126,
+    "Attributes of a rule"
+   ],
+   [
+    171,
+    "Attributes of a rule, continued"
+   ],
+   [
+    211,
+    "Implied rules"
+   ],
+   [
+    247,
+    "VPC firewall rules"
+   ],
+   [
+    271,
+    "VPC firewall rules, continued"
+   ],
+   [
+    284,
+    "VPC firewall rules, continued"
+   ],
+   [
+    329,
+    "VPC firewall rules, continued"
+   ],
+   [
+    382,
+    "Cloud NGFW policies"
+   ],
+   [
+    426,
+    "Evaluation order"
+   ],
+   [
+    455,
+    "Evaluation order, continued"
+   ],
+   [
+    490,
+    "Actions"
+   ],
+   [
+    527,
+    "Actions, continued"
+   ],
+   [
+    539,
+    "Actions, continued"
+   ],
+   [
+    597,
+    "Tags and service accounts in rules"
+   ]
+  ]
+ },
+ "65MIKxKFipM": {
+  "course": "ace",
+  "key": "13-Firewall-Rules-and-Cloud-NGFW-Policies-part-2",
+  "title": "ACE Exam Prep Module 13 Part 2 of 2: Secure Tags and Policy Order | Associate Cloud Engineer",
+  "seconds": 648,
+  "published": "2026-12-30T16:25:10Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Secure tags"
+   ],
+   [
+    42,
+    "Secure tags, continued"
+   ],
+   [
+    67,
+    "Secure tags, continued"
+   ],
+   [
+    85,
+    "Network tags versus service accounts"
+   ],
+   [
+    125,
+    "Choosing and troubleshooting"
+   ],
+   [
+    179,
+    "Choosing and troubleshooting, continued"
+   ]
+  ]
+ },
+ "n1y4aJFU09E": {
+  "course": "ace",
+  "key": "14-Hybrid-Connectivity-VPN-and-Interconnect-part-1",
+  "title": "ACE Exam Prep Module 14 Part 1 of 2: The Connectivity Choices: Cloud VPN and Interconnect | ACE",
+  "seconds": 627,
+  "published": "2026-12-30T16:25:23Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "The connectivity choices"
+   ],
+   [
+    119,
+    "The connectivity choices, continued"
+   ],
+   [
+    147,
+    "The connectivity choices, continued"
+   ],
+   [
+    161,
+    "The connectivity choices, continued"
+   ],
+   [
+    193,
+    "Cloud VPN"
+   ],
+   [
+    210,
+    "Cloud VPN, continued"
+   ],
+   [
+    289,
+    "Cloud VPN, continued"
+   ],
+   [
+    325,
+    "Cloud Router and routing mode"
+   ],
+   [
+    371,
+    "Cloud Router and routing mode, continued"
+   ],
+   [
+    384,
+    "Cloud Router and routing mode, continued"
+   ],
+   [
+    440,
+    "Cloud Interconnect"
+   ],
+   [
+    456,
+    "Types"
+   ],
+   [
+    490,
+    "Types, continued"
+   ],
+   [
+    502,
+    "Types, continued"
+   ],
+   [
+    543,
+    "Types, continued"
+   ],
+   [
+    563,
+    "Types, continued"
+   ],
+   [
+    579,
+    "Choosing between VPN and Interconnect"
+   ]
+  ]
+ },
+ "LTU9du9ZkMc": {
+  "course": "ace",
+  "key": "14-Hybrid-Connectivity-VPN-and-Interconnect-part-2",
+  "title": "ACE Exam Prep Module 14 Part 2 of 2: Peering Options and Cloud Router | Associate Cloud Engineer",
+  "seconds": 631,
+  "published": "2026-12-30T16:26:09Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Peering options"
+   ],
+   [
+    39,
+    "Peering options, continued"
+   ],
+   [
+    76,
+    "Peering options, continued"
+   ],
+   [
+    103,
+    "Planning checklist"
+   ],
+   [
+    132,
+    "Planning checklist, continued"
+   ],
+   [
+    153,
+    "Planning checklist, continued"
+   ]
+  ]
+ },
+ "ibH19E-jDCA": {
+  "course": "ace",
+  "key": "15-Load-Balancers-and-Network-Service-Tiers-part-1",
+  "title": "ACE Exam Prep Module 15 Part 1 of 2: How Cloud Load Balancing Is Organized | ACE",
+  "seconds": 625,
+  "published": "2026-12-30T16:26:25Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "How Cloud Load Balancing is organized"
+   ],
+   [
+    109,
+    "How Cloud Load Balancing is organized, continued"
+   ],
+   [
+    124,
+    "The three families"
+   ],
+   [
+    172,
+    "The three families, continued"
+   ],
+   [
+    201,
+    "Types and scope"
+   ],
+   [
+    249,
+    "Types and scope, continued"
+   ],
+   [
+    288,
+    "Quick decision table"
+   ],
+   [
+    341,
+    "Parts of an Application Load Balancer"
+   ],
+   [
+    393,
+    "Parts of an Application Load Balancer, continued"
+   ],
+   [
+    428,
+    "Parts of an Application Load Balancer, continued"
+   ],
+   [
+    466,
+    "Parts of an Application Load Balancer, continued"
+   ],
+   [
+    507,
+    "Network Service Tiers"
+   ],
+   [
+    567,
+    "Network Service Tiers, continued"
+   ],
+   [
+    607,
+    "Network Service Tiers, continued"
+   ]
+  ]
+ },
+ "0gtJ2XniPxM": {
+  "course": "ace",
+  "key": "15-Load-Balancers-and-Network-Service-Tiers-part-2",
+  "title": "ACE Exam Prep Module 15 Part 2 of 2: Network Service Tiers: Premium or Standard | ACE",
+  "seconds": 585,
+  "published": "2026-12-30T16:26:27Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Network Service Tiers, continued"
+   ],
+   [
+    11,
+    "Premium or Standard"
+   ],
+   [
+    48,
+    "Troubleshooting cues"
+   ],
+   [
+    93,
+    "Backend and balancing details"
+   ],
+   [
+    132,
+    "Backend and balancing details, continued"
+   ]
+  ]
+ },
+ "2H2oBLfo4Pg": {
+  "course": "ace",
+  "key": "16-Infrastructure-as-Code-and-AI-Tooling-part-1",
+  "title": "ACE Exam Prep Module 16 Part 1 of 2: Why Infrastructure as Code: Terraform and Config Connector",
+  "seconds": 600,
+  "published": "2026-12-30T16:26:58Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Why Infrastructure as Code"
+   ],
+   [
+    83,
+    "Why Infrastructure as Code, continued"
+   ],
+   [
+    99,
+    "Why Infrastructure as Code, continued"
+   ],
+   [
+    143,
+    "Why Infrastructure as Code, continued"
+   ],
+   [
+    187,
+    "Terraform and Fabric FAST"
+   ],
+   [
+    212,
+    "Terraform and Fabric FAST, continued"
+   ],
+   [
+    225,
+    "Terraform and Fabric FAST, continued"
+   ],
+   [
+    251,
+    "Terraform and Fabric FAST, continued"
+   ],
+   [
+    285,
+    "Terraform and Fabric FAST, continued"
+   ],
+   [
+    307,
+    "Terraform and Fabric FAST, continued"
+   ],
+   [
+    343,
+    "Config Connector"
+   ],
+   [
+    367,
+    "Config Connector, continued"
+   ],
+   [
+    380,
+    "Config Connector, continued"
+   ],
+   [
+    420,
+    "Helm"
+   ],
+   [
+    444,
+    "Helm, continued"
+   ],
+   [
+    464,
+    "Comparison"
+   ],
+   [
+    492,
+    "AI-assisted planning and implementation"
+   ],
+   [
+    516,
+    "AI-assisted planning and implementation, continued"
+   ],
+   [
+    543,
+    "AI-assisted planning and implementation, continued"
+   ],
+   [
+    571,
+    "Gemini CLI"
+   ]
+  ]
+ },
+ "0dT8fRO5P1k": {
+  "course": "ace",
+  "key": "16-Infrastructure-as-Code-and-AI-Tooling-part-2",
+  "title": "ACE Exam Prep Module 16 Part 2 of 2: Gemini CLI, Gemini Cloud Assist and AI Planning | ACE",
+  "seconds": 615,
+  "published": "2026-12-30T16:27:18Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Gemini CLI, continued"
+   ],
+   [
+    11,
+    "Gemini Cloud Assist"
+   ],
+   [
+    38,
+    "Application Design Center"
+   ],
+   [
+    92,
+    "Choosing among tools"
+   ],
+   [
+    144,
+    "Habits the exam rewards"
+   ]
+  ]
+ },
+ "XsPw9_Z3bh0": {
+  "course": "ace",
+  "key": "17-Managing-Compute-Engine-Snapshots-and-Images-part-1",
+  "title": "ACE Exam Prep Module 17 Part 1 of 2: Connecting to a VM: SSH, IAP and Inventory | ACE",
+  "seconds": 620,
+  "published": "2026-12-30T16:27:42Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Connecting to a VM"
+   ],
+   [
+    81,
+    "Connecting to a VM, continued"
+   ],
+   [
+    122,
+    "Connecting to a VM, continued"
+   ],
+   [
+    135,
+    "Connecting to a VM, continued"
+   ],
+   [
+    159,
+    "Connecting to a VM, continued"
+   ],
+   [
+    212,
+    "Connecting to a VM, continued"
+   ],
+   [
+    234,
+    "Connecting to a VM, continued"
+   ],
+   [
+    247,
+    "Connecting to a VM, continued"
+   ],
+   [
+    287,
+    "Troubleshooting a failed connection"
+   ],
+   [
+    325,
+    "Troubleshooting a failed connection, continued"
+   ],
+   [
+    344,
+    "Troubleshooting a failed connection, continued"
+   ],
+   [
+    385,
+    "Viewing running instances"
+   ],
+   [
+    411,
+    "Viewing running instances, continued"
+   ],
+   [
+    472,
+    "Viewing running instances, continued"
+   ],
+   [
+    494,
+    "Snapshots"
+   ],
+   [
+    515,
+    "Snapshots, continued"
+   ],
+   [
+    551,
+    "Snapshots, continued"
+   ],
+   [
+    573,
+    "Snapshots, continued"
+   ],
+   [
+    585,
+    "Snapshots, continued"
+   ]
+  ]
+ },
+ "BP_zvORvOJ8": {
+  "course": "ace",
+  "key": "17-Managing-Compute-Engine-Snapshots-and-Images-part-2",
+  "title": "ACE Exam Prep Module 17 Part 2 of 2: Snapshots, Images and Scheduled Snapshots | ACE",
+  "seconds": 656,
+  "published": "2026-12-30T16:28:01Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Scheduled snapshots"
+   ],
+   [
+    24,
+    "Scheduled snapshots, continued"
+   ],
+   [
+    71,
+    "Scheduled snapshots, continued"
+   ],
+   [
+    105,
+    "Images"
+   ],
+   [
+    146,
+    "Images, continued"
+   ],
+   [
+    158,
+    "Images, continued"
+   ],
+   [
+    189,
+    "Images, continued"
+   ]
+  ]
+ },
+ "v1ye5-9Rruc": {
+  "course": "ace",
+  "key": "18-Managing-GKE-Node-Pools-and-Autoscaling-part-1",
+  "title": "ACE Exam Prep Module 18 Part 1 of 2: Viewing the GKE Cluster Inventory and Node Pools | ACE",
+  "seconds": 674,
+  "published": "2026-12-30T16:28:31Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Viewing the cluster inventory"
+   ],
+   [
+    95,
+    "Viewing the cluster inventory, continued"
+   ],
+   [
+    108,
+    "Viewing the cluster inventory, continued"
+   ],
+   [
+    121,
+    "Viewing the cluster inventory, continued"
+   ],
+   [
+    165,
+    "Viewing the cluster inventory, continued"
+   ],
+   [
+    200,
+    "Letting GKE pull from Artifact Registry"
+   ],
+   [
+    244,
+    "Letting GKE pull from Artifact Registry, continued"
+   ],
+   [
+    279,
+    "Letting GKE pull from Artifact Registry, continued"
+   ],
+   [
+    324,
+    "Node pools"
+   ],
+   [
+    346,
+    "Node pools, continued"
+   ],
+   [
+    358,
+    "Node pools, continued"
+   ],
+   [
+    399,
+    "Node pools, continued"
+   ],
+   [
+    431,
+    "Node pools, continued"
+   ],
+   [
+    485,
+    "Kubernetes resources you manage"
+   ],
+   [
+    524,
+    "Kubernetes resources you manage, continued"
+   ],
+   [
+    556,
+    "Kubernetes resources you manage, continued"
+   ],
+   [
+    608,
+    "Kubernetes resources you manage, continued"
+   ],
+   [
+    645,
+    "Pod autoscaling: HPA and VPA"
+   ]
+  ]
+ },
+ "EDsHSojTomo": {
+  "course": "ace",
+  "key": "18-Managing-GKE-Node-Pools-and-Autoscaling-part-2",
+  "title": "ACE Exam Prep Module 18 Part 2 of 2: Pod Autoscaling: HPA and VPA | Associate Cloud Engineer",
+  "seconds": 648,
+  "published": "2026-12-30T16:28:49Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Pod autoscaling: HPA and VPA, continued"
+   ],
+   [
+    43,
+    "Pod autoscaling: HPA and VPA, continued"
+   ],
+   [
+    80,
+    "Pod autoscaling: HPA and VPA, continued"
+   ],
+   [
+    109,
+    "Autopilot Pod resource requests"
+   ],
+   [
+    139,
+    "Autopilot Pod resource requests, continued"
+   ],
+   [
+    173,
+    "Autopilot Pod resource requests, continued"
+   ]
+  ]
+ },
+ "C5O_hdkX2lg": {
+  "course": "ace",
+  "key": "19-Managing-Cloud-Run-Accelerators-and-Agents-part-1",
+  "title": "ACE Exam Prep Module 19 Part 1 of 2: Cloud Run Revisions and Traffic Splitting | ACE",
+  "seconds": 669,
+  "published": "2026-12-30T16:29:08Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Deploying new versions of a Cloud Run service"
+   ],
+   [
+    106,
+    "Deploying new versions of a Cloud Run service, continued"
+   ],
+   [
+    117,
+    "Deploying new versions of a Cloud Run service, continued"
+   ],
+   [
+    129,
+    "Deploying new versions of a Cloud Run service, continued"
+   ],
+   [
+    165,
+    "Deploying new versions of a Cloud Run service, continued"
+   ],
+   [
+    191,
+    "Traffic splitting, canaries and rollbacks"
+   ],
+   [
+    212,
+    "Traffic splitting, canaries and rollbacks, continued"
+   ],
+   [
+    259,
+    "Traffic splitting, canaries and rollbacks, continued"
+   ],
+   [
+    297,
+    "Traffic splitting, canaries and rollbacks, continued"
+   ],
+   [
+    332,
+    "Autoscaling Cloud Run"
+   ],
+   [
+    388,
+    "Autoscaling Cloud Run, continued"
+   ],
+   [
+    401,
+    "Autoscaling Cloud Run, continued"
+   ],
+   [
+    443,
+    "Autoscaling Cloud Run, continued"
+   ],
+   [
+    477,
+    "Attaching GPUs and TPUs"
+   ],
+   [
+    497,
+    "Attaching GPUs and TPUs, continued"
+   ],
+   [
+    552,
+    "Attaching GPUs and TPUs, continued"
+   ],
+   [
+    565,
+    "Attaching GPUs and TPUs, continued"
+   ],
+   [
+    627,
+    "Agents on Agent Runtime"
+   ]
+  ]
+ },
+ "mU4rzzvwByQ": {
+  "course": "ace",
+  "key": "19-Managing-Cloud-Run-Accelerators-and-Agents-part-2",
+  "title": "ACE Exam Prep Module 19 Part 2 of 2: Accelerators, Agents, Notebooks and Workstations | ACE",
+  "seconds": 668,
+  "published": "2026-12-30T17:01:50Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Agents on Agent Runtime, continued"
+   ],
+   [
+    51,
+    "Notebooks in Workbench and BigQuery"
+   ],
+   [
+    79,
+    "Notebooks in Workbench and BigQuery, continued"
+   ],
+   [
+    131,
+    "Cloud Workstations"
+   ],
+   [
+    164,
+    "Cloud Workstations, continued"
+   ],
+   [
+    207,
+    "Cloud Workstations, continued"
+   ]
+  ]
+ },
  "AFZb5N3_s_I": {
   "course": "az104",
   "key": "00-Exam-Orientation-and-How-to-Study-part-1",
@@ -45968,16 +51280,6 @@
   "title": "TOGAF 10 Associate Masterclass #00 — Course Introduction",
   "seconds": 1206,
   "published": "2026-06-24T18:47:44Z",
-  "privacy": "public",
-  "embeddable": true,
-  "chapters": []
- },
- "IPOGQh-gsyI": {
-  "course": "togaf",
-  "key": "01-Introduction-to-EA-and-TOGAF",
-  "title": "TOGAF 10 Associate Masterclass #01 — Introduction to EA & TOGAF",
-  "seconds": 1586,
-  "published": "2026-06-24T18:48:07Z",
   "privacy": "public",
   "embeddable": true,
   "chapters": []

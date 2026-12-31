@@ -106,6 +106,7 @@
     "az104",
     "sc200",
     "pl300",
+    "ai200",
     "sc500"
    ]
   },
@@ -19798,15 +19799,15 @@
        "part": 1,
        "id": "IPOGQh-gsyI",
        "title": "Introduction to Enterprise Architecture & TOGAF",
-       "seconds": 1586,
+       "seconds": null,
        "chapters": [],
-       "published": "2026-06-24T18:48:07Z",
+       "published": null,
        "thumb": "img/modules/togaf/01-1.jpg"
       }
      ],
      "deck": "downloads/togaf/01-introduction-to-enterprise-architecture-and-togaf.pptx",
      "deck_kb": 238,
-     "seconds": 1586,
+     "seconds": 0,
      "words": 3806
     },
     {
@@ -20085,7 +20086,7 @@
    ],
    "facts": null,
    "videos": 15,
-   "seconds": 19375,
+   "seconds": 17789,
    "notes": [
     {
      "num": "01",
@@ -64550,7 +64551,7 @@
    "slug": "cissp",
    "institute": "isc2",
    "short": "CISSP",
-   "name": "ISC2 CISSP",
+   "name": "ISC2 Information Systems Security Professional",
    "title": "CISSP Exam Prep Masterclass",
    "accent": "c-cissp",
    "desc": "All eight CISSP domains in 32 modules, from governance and risk to software security, with exam-style questions, diagrams and a review of each half of the outline.",
@@ -68857,6 +68858,4349 @@
      "tn": "Module 31",
      "of": 32,
      "module": "31"
+    }
+   ],
+   "glossary": 0
+  },
+  {
+   "kind": "certification",
+   "topic": null,
+   "slug": "ai200",
+   "institute": "microsoft",
+   "short": "AI-200",
+   "name": "Microsoft Azure AI Cloud Developer",
+   "title": "AI-200 Exam Prep Masterclass",
+   "accent": "c-ai200",
+   "desc": "Developing AI cloud solutions on Azure in 30 modules: containers, Cosmos DB and PostgreSQL with vector search, Redis, Service Bus, Event Grid, Functions, Key Vault, App Configuration, OpenTelemetry and KQL.",
+   "audience": "Developers who build the back end of AI solutions on Azure. AI-200 replaces the retired AZ-204.",
+   "sources": "The official Microsoft AI-200 study guide.",
+   "playlist": "PLFjzEzOXpQzI",
+   "cover": "img/covers/ai200.jpg",
+   "modules": [
+    {
+     "num": "00",
+     "slug": "00-exam-orientation-and-study-plan",
+     "title": "Exam Orientation and Study Plan",
+     "desc": "What Exam AI-200 Is and the Backend It Assumes",
+     "parts": [
+      {
+       "part": 1,
+       "id": "ND96RxXA9ds",
+       "title": "What Exam AI-200 Is and the Backend It Assumes",
+       "seconds": 568,
+       "chapters": [
+        [
+         0,
+         "What Exam AI-200 Is and the Backend It Assumes"
+        ],
+        [
+         84,
+         "What Exam AI-200 Is and the Backend It Assumes, continued"
+        ],
+        [
+         116,
+         "What Exam AI-200 Is and the Backend It Assumes, continued"
+        ],
+        [
+         129,
+         "What Exam AI-200 Is and the Backend It Assumes, continued"
+        ],
+        [
+         173,
+         "What Exam AI-200 Is and the Backend It Assumes, continued"
+        ],
+        [
+         210,
+         "What Exam AI-200 Is and the Backend It Assumes, continued"
+        ],
+        [
+         239,
+         "AZ-204 Retirement and What Changed"
+        ],
+        [
+         271,
+         "AZ-204 Retirement and What Changed, continued"
+        ],
+        [
+         327,
+         "AZ-204 Retirement and What Changed, continued"
+        ],
+        [
+         372,
+         "Four Domains and 27 Bullets"
+        ],
+        [
+         433,
+         "Four Domains and 27 Bullets, continued"
+        ],
+        [
+         462,
+         "The Exam Experience"
+        ],
+        [
+         485,
+         "The Exam Experience, continued"
+        ],
+        [
+         519,
+         "The Exam Experience, continued"
+        ]
+       ],
+       "published": "2026-12-29T17:23:15Z",
+       "thumb": "img/modules/ai200/00-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "U8xkxLiR9WY",
+       "title": "Tools and a Seven-Week Study Plan, recall and recap",
+       "seconds": 572,
+       "chapters": [
+        [
+         0,
+         "Tools and a Seven-Week Study Plan"
+        ],
+        [
+         27,
+         "Tools and a Seven-Week Study Plan, continued"
+        ],
+        [
+         75,
+         "Tools and a Seven-Week Study Plan, continued"
+        ],
+        [
+         106,
+         "Tools and a Seven-Week Study Plan, continued"
+        ]
+       ],
+       "published": "2026-12-29T17:23:27Z",
+       "thumb": "img/modules/ai200/00-2.jpg"
+      }
+     ],
+     "deck": "downloads/ai200/00-exam-orientation-and-study-plan.pptx",
+     "deck_kb": 250,
+     "seconds": 1140,
+     "words": 2550
+    },
+    {
+     "num": "01",
+     "slug": "01-azure-sdks-identity-and-managed-identity",
+     "title": "Azure SDKs, Identity and Managed Identity",
+     "desc": "Azure SDKs: Clients, Credentials and the Two Planes",
+     "parts": [
+      {
+       "part": 1,
+       "id": "MjhSpX5UV-g",
+       "title": "Azure SDKs: Clients, Credentials and the Two Planes",
+       "seconds": 604,
+       "chapters": [
+        [
+         0,
+         "Azure SDKs: Clients, Credentials and the Two Planes"
+        ],
+        [
+         84,
+         "Azure SDKs: Clients, Credentials and the Two Planes, continued"
+        ],
+        [
+         120,
+         "Azure SDKs: Clients, Credentials and the Two Planes, continued"
+        ],
+        [
+         133,
+         "Azure SDKs: Clients, Credentials and the Two Planes, continued"
+        ],
+        [
+         179,
+         "Azure SDKs: Clients, Credentials and the Two Planes, continued"
+        ],
+        [
+         229,
+         "Credentials and the DefaultAzureCredential Chain"
+        ],
+        [
+         250,
+         "Credentials and the DefaultAzureCredential Chain, continued"
+        ],
+        [
+         301,
+         "Credentials and the DefaultAzureCredential Chain, continued"
+        ],
+        [
+         347,
+         "Credentials and the DefaultAzureCredential Chain, continued"
+        ],
+        [
+         382,
+         "Credentials and the DefaultAzureCredential Chain, continued"
+        ],
+        [
+         395,
+         "Credentials and the DefaultAzureCredential Chain, continued"
+        ],
+        [
+         424,
+         "Managed Identity: System-Assigned and User-Assigned"
+        ],
+        [
+         450,
+         "Managed Identity: System-Assigned and User-Assigned, continued"
+        ],
+        [
+         503,
+         "Managed Identity: System-Assigned and User-Assigned, continued"
+        ],
+        [
+         517,
+         "Managed Identity: System-Assigned and User-Assigned, continued"
+        ],
+        [
+         547,
+         "Managed Identity: System-Assigned and User-Assigned, continued"
+        ],
+        [
+         576,
+         "Managed Identity: System-Assigned and User-Assigned, continued"
+        ]
+       ],
+       "published": "2026-12-29T17:23:47Z",
+       "thumb": "img/modules/ai200/01-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "86e3eI8iG1A",
+       "title": "Azure RBAC Roles and Why Identity Beats Keys, recall and recap",
+       "seconds": 612,
+       "chapters": [
+        [
+         0,
+         "Azure RBAC Roles and Why Identity Beats Keys"
+        ],
+        [
+         28,
+         "Azure RBAC Roles and Why Identity Beats Keys, continued"
+        ],
+        [
+         71,
+         "Azure RBAC Roles and Why Identity Beats Keys, continued"
+        ],
+        [
+         93,
+         "Azure RBAC Roles and Why Identity Beats Keys, continued"
+        ],
+        [
+         120,
+         "Azure RBAC Roles and Why Identity Beats Keys, continued"
+        ],
+        [
+         134,
+         "Azure RBAC Roles and Why Identity Beats Keys, continued"
+        ]
+       ],
+       "published": "2026-12-29T17:24:15Z",
+       "thumb": "img/modules/ai200/01-2.jpg"
+      }
+     ],
+     "deck": "downloads/ai200/01-azure-sdks-identity-and-managed-identity.pptx",
+     "deck_kb": 260,
+     "seconds": 1216,
+     "words": 2712
+    },
+    {
+     "num": "02",
+     "slug": "02-build-store-version-and-manage-images-in-azure-container-registry",
+     "title": "Build, Store, Version and Manage Images in Azure Container Registry",
+     "desc": "Registry, Repository, Tag and Digest",
+     "parts": [
+      {
+       "part": 1,
+       "id": "ObCxDRdGdEo",
+       "title": "Registry, Repository, Tag and Digest",
+       "seconds": 629,
+       "chapters": [
+        [
+         0,
+         "Registry, Repository, Tag and Digest"
+        ],
+        [
+         128,
+         "Registry, Repository, Tag and Digest, continued"
+        ],
+        [
+         141,
+         "Registry, Repository, Tag and Digest, continued"
+        ],
+        [
+         170,
+         "Registry, Repository, Tag and Digest, continued"
+        ],
+        [
+         184,
+         "Registry, Repository, Tag and Digest, continued"
+        ],
+        [
+         216,
+         "Build, Tag, Push and Pull"
+        ],
+        [
+         234,
+         "Build, Tag, Push and Pull, continued"
+        ],
+        [
+         270,
+         "Build, Tag, Push and Pull, continued"
+        ],
+        [
+         299,
+         "Build, Tag, Push and Pull, continued"
+        ],
+        [
+         378,
+         "Versioning: Stable Tags, Unique Tags and Locks"
+        ],
+        [
+         405,
+         "Versioning: Stable Tags, Unique Tags and Locks, continued"
+        ],
+        [
+         441,
+         "Versioning: Stable Tags, Unique Tags and Locks, continued"
+        ],
+        [
+         462,
+         "Versioning: Stable Tags, Unique Tags and Locks, continued"
+        ],
+        [
+         510,
+         "Cleanup, Purge and Import"
+        ],
+        [
+         555,
+         "Cleanup, Purge and Import, continued"
+        ],
+        [
+         589,
+         "Cleanup, Purge and Import, continued"
+        ],
+        [
+         602,
+         "Cleanup, Purge and Import, continued"
+        ]
+       ],
+       "published": "2026-12-29T17:24:31Z",
+       "thumb": "img/modules/ai200/02-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "qHcsFZD4zYE",
+       "title": "Cleanup, Purge and Import and Access: Authentication and Roles, recall and recap",
+       "seconds": 637,
+       "chapters": [
+        [
+         0,
+         "Cleanup, Purge and Import, continued"
+        ],
+        [
+         47,
+         "Access: Authentication and Roles"
+        ],
+        [
+         87,
+         "Access: Authentication and Roles, continued"
+        ],
+        [
+         116,
+         "Access: Authentication and Roles, continued"
+        ],
+        [
+         175,
+         "Access: Authentication and Roles, continued"
+        ]
+       ],
+       "published": "2026-12-29T17:25:35Z",
+       "thumb": "img/modules/ai200/02-2.jpg"
+      }
+     ],
+     "deck": "downloads/ai200/02-build-store-version-and-manage-images-in-azure-container-registry.pptx",
+     "deck_kb": 242,
+     "seconds": 1266,
+     "words": 2861
+    },
+    {
+     "num": "03",
+     "slug": "03-build-and-run-images-with-azure-container-registry-tasks",
+     "title": "Build and Run Images with Azure Container Registry Tasks",
+     "desc": "What ACR Tasks Are and the Quick Task",
+     "parts": [
+      {
+       "part": 1,
+       "id": "pwMWeQq8x08",
+       "title": "What ACR Tasks Are and the Quick Task",
+       "seconds": 547,
+       "chapters": [
+        [
+         0,
+         "What ACR Tasks Are and the Quick Task"
+        ],
+        [
+         112,
+         "What ACR Tasks Are and the Quick Task, continued"
+        ],
+        [
+         125,
+         "What ACR Tasks Are and the Quick Task, continued"
+        ],
+        [
+         153,
+         "What ACR Tasks Are and the Quick Task, continued"
+        ],
+        [
+         206,
+         "Triggered Tasks: Commit, Base Image Update and Timer"
+        ],
+        [
+         261,
+         "Triggered Tasks: Commit, Base Image Update and Timer, continued"
+        ],
+        [
+         276,
+         "Triggered Tasks: Commit, Base Image Update and Timer, continued"
+        ],
+        [
+         316,
+         "Triggered Tasks: Commit, Base Image Update and Timer, continued"
+        ],
+        [
+         347,
+         "Triggered Tasks: Commit, Base Image Update and Timer, continued"
+        ],
+        [
+         400,
+         "Multi-Step Tasks with a YAML File"
+        ],
+        [
+         435,
+         "Multi-Step Tasks with a YAML File, continued"
+        ],
+        [
+         448,
+         "Multi-Step Tasks with a YAML File, continued"
+        ],
+        [
+         483,
+         "Multi-Step Tasks with a YAML File, continued"
+        ],
+        [
+         515,
+         "Multi-Step Tasks with a YAML File, continued"
+        ]
+       ],
+       "published": "2026-12-29T17:25:27Z",
+       "thumb": "img/modules/ai200/03-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "Az_IkqRZHzw",
+       "title": "Identity, Buildpacks and Run History, recall and recap",
+       "seconds": 584,
+       "chapters": [
+        [
+         0,
+         "Identity, Buildpacks and Run History"
+        ],
+        [
+         24,
+         "Identity, Buildpacks and Run History, continued"
+        ],
+        [
+         56,
+         "Identity, Buildpacks and Run History, continued"
+        ],
+        [
+         102,
+         "Identity, Buildpacks and Run History, continued"
+        ]
+       ],
+       "published": "2026-12-29T17:25:47Z",
+       "thumb": "img/modules/ai200/03-2.jpg"
+      }
+     ],
+     "deck": "downloads/ai200/03-build-and-run-images-with-azure-container-registry-tasks.pptx",
+     "deck_kb": 232,
+     "seconds": 1131,
+     "words": 2776
+    },
+    {
+     "num": "04",
+     "slug": "04-deploy-containers-to-azure-app-service-with-settings-and-secrets",
+     "title": "Deploy Containers to Azure App Service with Settings and Secrets",
+     "desc": "Web App for Containers: Plan, Image and Port",
+     "parts": [
+      {
+       "part": 1,
+       "id": "73qr-D7E_ps",
+       "title": "Web App for Containers: Plan, Image and Port",
+       "seconds": 578,
+       "chapters": [
+        [
+         0,
+         "Web App for Containers: Plan, Image and Port"
+        ],
+        [
+         94,
+         "Web App for Containers: Plan, Image and Port, continued"
+        ],
+        [
+         107,
+         "Web App for Containers: Plan, Image and Port, continued"
+        ],
+        [
+         177,
+         "Pulling the Image from Azure Container Registry"
+        ],
+        [
+         225,
+         "Pulling the Image from Azure Container Registry, continued"
+        ],
+        [
+         239,
+         "Pulling the Image from Azure Container Registry, continued"
+        ],
+        [
+         273,
+         "Pulling the Image from Azure Container Registry, continued"
+        ],
+        [
+         322,
+         "Environment Variables from App Settings"
+        ],
+        [
+         364,
+         "Environment Variables from App Settings, continued"
+        ],
+        [
+         390,
+         "Environment Variables from App Settings, continued"
+        ],
+        [
+         403,
+         "Environment Variables from App Settings, continued"
+        ],
+        [
+         425,
+         "Environment Variables from App Settings, continued"
+        ],
+        [
+         438,
+         "Key Vault References for Secrets"
+        ],
+        [
+         457,
+         "Key Vault References for Secrets, continued"
+        ],
+        [
+         521,
+         "Key Vault References for Secrets, continued"
+        ]
+       ],
+       "published": "2026-12-29T17:26:05Z",
+       "thumb": "img/modules/ai200/04-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "LKY-ydv1Spw",
+       "title": "Logs, Sidecars and Troubleshooting, recall and recap",
+       "seconds": 568,
+       "chapters": [
+        [
+         0,
+         "Logs, Sidecars and Troubleshooting"
+        ],
+        [
+         21,
+         "Logs, Sidecars and Troubleshooting, continued"
+        ],
+        [
+         55,
+         "Logs, Sidecars and Troubleshooting, continued"
+        ]
+       ],
+       "published": "2026-12-29T17:26:39Z",
+       "thumb": "img/modules/ai200/04-2.jpg"
+      }
+     ],
+     "deck": "downloads/ai200/04-deploy-containers-to-azure-app-service-with-settings-and-secrets.pptx",
+     "deck_kb": 211,
+     "seconds": 1146,
+     "words": 2695
+    },
+    {
+     "num": "05",
+     "slug": "05-azure-container-apps-environments-configuration-and-revisions",
+     "title": "Azure Container Apps: Environments, Configuration and Revisions",
+     "desc": "Environments, Container Apps and Containers",
+     "parts": [
+      {
+       "part": 1,
+       "id": "Q770eb50hCs",
+       "title": "Environments, Container Apps and Containers",
+       "seconds": 616,
+       "chapters": [
+        [
+         0,
+         "Environments, Container Apps and Containers"
+        ],
+        [
+         81,
+         "Environments, Container Apps and Containers, continued"
+        ],
+        [
+         93,
+         "Environments, Container Apps and Containers, continued"
+        ],
+        [
+         144,
+         "Environments, Container Apps and Containers, continued"
+        ],
+        [
+         186,
+         "Environments, Container Apps and Containers, continued"
+        ],
+        [
+         217,
+         "Configuring the App: Ingress, Secrets, Variables and Probes"
+        ],
+        [
+         259,
+         "Configuring the App: Ingress, Secrets, Variables and Probes, continued"
+        ],
+        [
+         303,
+         "Configuring the App: Ingress, Secrets, Variables and Probes, continued"
+        ],
+        [
+         336,
+         "Configuring the App: Ingress, Secrets, Variables and Probes, continued"
+        ],
+        [
+         351,
+         "Configuring the App: Ingress, Secrets, Variables and Probes, continued"
+        ],
+        [
+         396,
+         "Configuring the App: Ingress, Secrets, Variables and Probes, continued"
+        ],
+        [
+         439,
+         "Revisions: Scope, Modes and Lifecycle"
+        ],
+        [
+         506,
+         "Revisions: Scope, Modes and Lifecycle, continued"
+        ],
+        [
+         552,
+         "Revisions: Scope, Modes and Lifecycle, continued"
+        ],
+        [
+         586,
+         "Revisions: Scope, Modes and Lifecycle, continued"
+        ]
+       ],
+       "published": "2026-12-29T17:27:08Z",
+       "thumb": "img/modules/ai200/05-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "I9dBNbJJPcw",
+       "title": "Revisions: Scope, Modes and Lifecycle, recall and recap",
+       "seconds": 605,
+       "chapters": [
+        [
+         0,
+         "Revisions: Scope, Modes and Lifecycle, continued"
+        ],
+        [
+         14,
+         "Revisions: Scope, Modes and Lifecycle, continued"
+        ],
+        [
+         28,
+         "Traffic Splitting, Labels and Rollback"
+        ],
+        [
+         56,
+         "Traffic Splitting, Labels and Rollback, continued"
+        ],
+        [
+         96,
+         "Traffic Splitting, Labels and Rollback, continued"
+        ],
+        [
+         124,
+         "Traffic Splitting, Labels and Rollback, continued"
+        ],
+        [
+         138,
+         "Traffic Splitting, Labels and Rollback, continued"
+        ]
+       ],
+       "published": "2026-12-29T17:27:38Z",
+       "thumb": "img/modules/ai200/05-2.jpg"
+      }
+     ],
+     "deck": "downloads/ai200/05-azure-container-apps-environments-configuration-and-revisions.pptx",
+     "deck_kb": 252,
+     "seconds": 1221,
+     "words": 2699
+    },
+    {
+     "num": "06",
+     "slug": "06-event-driven-scaling-with-keda-in-container-apps",
+     "title": "Event-Driven Scaling with KEDA in Container Apps",
+     "desc": "How Scaling Works in Container Apps",
+     "parts": [
+      {
+       "part": 1,
+       "id": "3ffR_D32O3w",
+       "title": "How Scaling Works in Container Apps",
+       "seconds": 544,
+       "chapters": [
+        [
+         0,
+         "How Scaling Works in Container Apps"
+        ],
+        [
+         100,
+         "How Scaling Works in Container Apps, continued"
+        ],
+        [
+         112,
+         "How Scaling Works in Container Apps, continued"
+        ],
+        [
+         138,
+         "How Scaling Works in Container Apps, continued"
+        ],
+        [
+         180,
+         "How Scaling Works in Container Apps, continued"
+        ],
+        [
+         211,
+         "How Scaling Works in Container Apps, continued"
+        ],
+        [
+         252,
+         "HTTP and TCP Rules"
+        ],
+        [
+         283,
+         "HTTP and TCP Rules, continued"
+        ],
+        [
+         297,
+         "HTTP and TCP Rules, continued"
+        ],
+        [
+         323,
+         "Custom Rules with KEDA Scalers"
+        ],
+        [
+         359,
+         "Custom Rules with KEDA Scalers, continued"
+        ],
+        [
+         400,
+         "Custom Rules with KEDA Scalers, continued"
+        ],
+        [
+         426,
+         "Custom Rules with KEDA Scalers, continued"
+        ],
+        [
+         455,
+         "Custom Rules with KEDA Scalers, continued"
+        ],
+        [
+         480,
+         "Scale Behavior and Timing"
+        ]
+       ],
+       "published": "2026-12-29T17:28:07Z",
+       "thumb": "img/modules/ai200/06-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "eC8z8Uq1sHQ",
+       "title": "Scale Behavior and Timing, recall and recap",
+       "seconds": 491,
+       "chapters": [
+        [
+         0,
+         "Practice questions"
+        ],
+        [
+         321,
+         "Recall check"
+        ],
+        [
+         418,
+         "Module recap"
+        ]
+       ],
+       "published": "2026-12-29T17:28:32Z",
+       "thumb": "img/modules/ai200/06-2.jpg"
+      }
+     ],
+     "deck": "downloads/ai200/06-event-driven-scaling-with-keda-in-container-apps.pptx",
+     "deck_kb": 200,
+     "seconds": 1035,
+     "words": 2392
+    },
+    {
+     "num": "07",
+     "slug": "07-deploy-and-manage-applications-on-aks-with-manifest-files",
+     "title": "Deploy and Manage Applications on AKS with Manifest Files",
+     "desc": "AKS and the Manifest Workflow",
+     "parts": [
+      {
+       "part": 1,
+       "id": "ptdzJDyjR0M",
+       "title": "AKS and the Manifest Workflow",
+       "seconds": 617,
+       "chapters": [
+        [
+         0,
+         "AKS and the Manifest Workflow"
+        ],
+        [
+         96,
+         "AKS and the Manifest Workflow, continued"
+        ],
+        [
+         107,
+         "AKS and the Manifest Workflow, continued"
+        ],
+        [
+         145,
+         "AKS and the Manifest Workflow, continued"
+        ],
+        [
+         158,
+         "AKS and the Manifest Workflow, continued"
+        ],
+        [
+         200,
+         "AKS and the Manifest Workflow, continued"
+        ],
+        [
+         245,
+         "The Deployment Manifest"
+        ],
+        [
+         270,
+         "The Deployment Manifest, continued"
+        ],
+        [
+         309,
+         "The Deployment Manifest, continued"
+        ],
+        [
+         335,
+         "The Deployment Manifest, continued"
+        ],
+        [
+         371,
+         "Services, Ingress, ConfigMaps and Secrets"
+        ],
+        [
+         395,
+         "Services, Ingress, ConfigMaps and Secrets, continued"
+        ],
+        [
+         446,
+         "Services, Ingress, ConfigMaps and Secrets, continued"
+        ],
+        [
+         489,
+         "Services, Ingress, ConfigMaps and Secrets, continued"
+        ],
+        [
+         527,
+         "Services, Ingress, ConfigMaps and Secrets, continued"
+        ],
+        [
+         568,
+         "Services, Ingress, ConfigMaps and Secrets, continued"
+        ]
+       ],
+       "published": "2026-12-29T17:29:09Z",
+       "thumb": "img/modules/ai200/07-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "8Pa1G_GfQ0M",
+       "title": "Managing the Application, recall and recap",
+       "seconds": 662,
+       "chapters": [
+        [
+         0,
+         "Managing the Application"
+        ],
+        [
+         17,
+         "Managing the Application, continued"
+        ],
+        [
+         63,
+         "Managing the Application, continued"
+        ],
+        [
+         126,
+         "Managing the Application, continued"
+        ],
+        [
+         166,
+         "Managing the Application, continued"
+        ]
+       ],
+       "published": "2026-12-29T17:29:55Z",
+       "thumb": "img/modules/ai200/07-2.jpg"
+      }
+     ],
+     "deck": "downloads/ai200/07-deploy-and-manage-applications-on-aks-with-manifest-files.pptx",
+     "deck_kb": 235,
+     "seconds": 1279,
+     "words": 3018
+    },
+    {
+     "num": "08",
+     "slug": "08-monitor-and-troubleshoot-aks-and-container-apps",
+     "title": "Monitor and Troubleshoot AKS and Container Apps",
+     "desc": "A Troubleshooting Map: Logs, Events, Connectivity",
+     "parts": [
+      {
+       "part": 1,
+       "id": "dTaYeI1EDG0",
+       "title": "A Troubleshooting Map: Logs, Events, Connectivity",
+       "seconds": 600,
+       "chapters": [
+        [
+         0,
+         "A Troubleshooting Map: Logs, Events, Connectivity"
+        ],
+        [
+         97,
+         "A Troubleshooting Map: Logs, Events, Connectivity, continued"
+        ],
+        [
+         111,
+         "A Troubleshooting Map: Logs, Events, Connectivity, continued"
+        ],
+        [
+         185,
+         "A Troubleshooting Map: Logs, Events, Connectivity, continued"
+        ],
+        [
+         228,
+         "AKS: Inspect Pods, Logs and Events"
+        ],
+        [
+         254,
+         "AKS: Inspect Pods, Logs and Events, continued"
+        ],
+        [
+         295,
+         "AKS: Inspect Pods, Logs and Events, continued"
+        ],
+        [
+         317,
+         "AKS: Inspect Pods, Logs and Events, continued"
+        ],
+        [
+         376,
+         "AKS: Verify End-to-End Connectivity"
+        ],
+        [
+         407,
+         "AKS: Verify End-to-End Connectivity, continued"
+        ],
+        [
+         447,
+         "AKS: Verify End-to-End Connectivity, continued"
+        ],
+        [
+         491,
+         "AKS: Verify End-to-End Connectivity, continued"
+        ],
+        [
+         517,
+         "Container Apps: Logs, Revisions and Connectivity"
+        ],
+        [
+         551,
+         "Container Apps: Logs, Revisions and Connectivity, continued"
+        ]
+       ],
+       "published": "2026-12-29T18:33:35Z",
+       "thumb": "img/modules/ai200/08-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "Ib3xECk4KC4",
+       "title": "Container Apps: Logs, Revisions and Connectivity, recall and recap",
+       "seconds": 620,
+       "chapters": [
+        [
+         0,
+         "Container Apps: Logs, Revisions and Connectivity, continued"
+        ],
+        [
+         31,
+         "Container Apps: Logs, Revisions and Connectivity, continued"
+        ],
+        [
+         46,
+         "Container Apps: Logs, Revisions and Connectivity, continued"
+        ],
+        [
+         92,
+         "Container Apps: Logs, Revisions and Connectivity, continued"
+        ],
+        [
+         117,
+         "Container Apps: Logs, Revisions and Connectivity, continued"
+        ]
+       ],
+       "published": "2026-12-29T18:33:22Z",
+       "thumb": "img/modules/ai200/08-2.jpg"
+      }
+     ],
+     "deck": "downloads/ai200/08-monitor-and-troubleshoot-aks-and-container-apps.pptx",
+     "deck_kb": 290,
+     "seconds": 1220,
+     "words": 2761
+    },
+    {
+     "num": "09",
+     "slug": "09-embeddings-and-vector-search-concepts-for-data-services-support",
+     "title": "Embeddings and Vector Search Concepts for Data Services (support)",
+     "desc": "What an Embedding Is",
+     "parts": [
+      {
+       "part": 1,
+       "id": "BDwTDjqCPiI",
+       "title": "What an Embedding Is",
+       "seconds": 604,
+       "chapters": [
+        [
+         0,
+         "What an Embedding Is"
+        ],
+        [
+         95,
+         "What an Embedding Is, continued"
+        ],
+        [
+         106,
+         "What an Embedding Is, continued"
+        ],
+        [
+         140,
+         "What an Embedding Is, continued"
+        ],
+        [
+         173,
+         "What an Embedding Is, continued"
+        ],
+        [
+         185,
+         "What an Embedding Is, continued"
+        ],
+        [
+         213,
+         "Distance and Similarity Metrics"
+        ],
+        [
+         282,
+         "Distance and Similarity Metrics, continued"
+        ],
+        [
+         329,
+         "Distance and Similarity Metrics, continued"
+        ],
+        [
+         356,
+         "Distance and Similarity Metrics, continued"
+        ],
+        [
+         385,
+         "Exact Versus Approximate Search and Index Families"
+        ],
+        [
+         423,
+         "Exact Versus Approximate Search and Index Families, continued"
+        ],
+        [
+         462,
+         "Exact Versus Approximate Search and Index Families, continued"
+        ],
+        [
+         488,
+         "Exact Versus Approximate Search and Index Families, continued"
+        ],
+        [
+         530,
+         "Exact Versus Approximate Search and Index Families, continued"
+        ],
+        [
+         563,
+         "Retrieval-Augmented Generation and Hybrid Search"
+        ]
+       ],
+       "published": "2026-12-29T19:05:16Z",
+       "thumb": "img/modules/ai200/09-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "XWqJF5eIIqA",
+       "title": "Retrieval-Augmented Generation and Hybrid Search and Which Data Service for Vectors, recall and recap",
+       "seconds": 598,
+       "chapters": [
+        [
+         0,
+         "Retrieval-Augmented Generation and Hybrid Search, continued"
+        ],
+        [
+         51,
+         "Which Data Service for Vectors"
+        ],
+        [
+         83,
+         "Which Data Service for Vectors, continued"
+        ],
+        [
+         99,
+         "Which Data Service for Vectors, continued"
+        ]
+       ],
+       "published": "2026-12-29T19:37:05Z",
+       "thumb": "img/modules/ai200/09-2.jpg"
+      }
+     ],
+     "deck": "downloads/ai200/09-embeddings-and-vector-search-concepts-for-data-services-support.pptx",
+     "deck_kb": 253,
+     "seconds": 1202,
+     "words": 2685
+    },
+    {
+     "num": "10",
+     "slug": "10-azure-cosmos-db-for-nosql-sdk-and-queries",
+     "title": "Azure Cosmos DB for NoSQL: SDK and Queries",
+     "desc": "The Cosmos DB Model and the SDK Client",
+     "parts": [
+      {
+       "part": 1,
+       "id": "lCGN1SuoMFE",
+       "title": "The Cosmos DB Model and the SDK Client",
+       "seconds": 546,
+       "chapters": [
+        [
+         0,
+         "The Cosmos DB Model and the SDK Client"
+        ],
+        [
+         106,
+         "The Cosmos DB Model and the SDK Client, continued"
+        ],
+        [
+         120,
+         "The Cosmos DB Model and the SDK Client, continued"
+        ],
+        [
+         134,
+         "The Cosmos DB Model and the SDK Client, continued"
+        ],
+        [
+         178,
+         "The Cosmos DB Model and the SDK Client, continued"
+        ],
+        [
+         231,
+         "The Cosmos DB Model and the SDK Client, continued"
+        ],
+        [
+         245,
+         "The Cosmos DB Model and the SDK Client, continued"
+        ],
+        [
+         276,
+         "Create, Write and Read with the Python SDK"
+        ],
+        [
+         307,
+         "Create, Write and Read with the Python SDK, continued"
+        ],
+        [
+         320,
+         "Create, Write and Read with the Python SDK, continued"
+        ],
+        [
+         341,
+         "Create, Write and Read with the Python SDK, continued"
+        ],
+        [
+         380,
+         "Create, Write and Read with the Python SDK, continued"
+        ],
+        [
+         410,
+         "Queries: Language and SDK Behavior"
+        ],
+        [
+         432,
+         "Queries: Language and SDK Behavior, continued"
+        ],
+        [
+         472,
+         "Queries: Language and SDK Behavior, continued"
+        ],
+        [
+         496,
+         "Queries: Language and SDK Behavior, continued"
+        ]
+       ],
+       "published": "2026-12-29T19:38:03Z",
+       "thumb": "img/modules/ai200/10-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "B_6GlIrVCFU",
+       "title": "Connecting Well: Retries, Throttling and .NET, recall and recap",
+       "seconds": 569,
+       "chapters": [
+        [
+         0,
+         "Connecting Well: Retries, Throttling and .NET"
+        ],
+        [
+         47,
+         "Connecting Well: Retries, Throttling and .NET, continued"
+        ],
+        [
+         79,
+         "Connecting Well: Retries, Throttling and .NET, continued"
+        ],
+        [
+         93,
+         "Connecting Well: Retries, Throttling and .NET, continued"
+        ]
+       ],
+       "published": "2026-12-29T20:09:52Z",
+       "thumb": "img/modules/ai200/10-2.jpg"
+      }
+     ],
+     "deck": "downloads/ai200/10-azure-cosmos-db-for-nosql-sdk-and-queries.pptx",
+     "deck_kb": 242,
+     "seconds": 1115,
+     "words": 2637
+    },
+    {
+     "num": "11",
+     "slug": "11-cosmos-db-indexing-policies-request-units-and-consistency-levels",
+     "title": "Cosmos DB: Indexing Policies, Request Units and Consistency Levels",
+     "desc": "Request Units: The Cost Currency",
+     "parts": [
+      {
+       "part": 1,
+       "id": "tkBCBKqjs10",
+       "title": "Request Units: The Cost Currency",
+       "seconds": 614,
+       "chapters": [
+        [
+         0,
+         "Request Units: The Cost Currency"
+        ],
+        [
+         97,
+         "Request Units: The Cost Currency, continued"
+        ],
+        [
+         111,
+         "Request Units: The Cost Currency, continued"
+        ],
+        [
+         149,
+         "Request Units: The Cost Currency, continued"
+        ],
+        [
+         196,
+         "Request Units: The Cost Currency, continued"
+        ],
+        [
+         235,
+         "Request Units: The Cost Currency, continued"
+        ],
+        [
+         278,
+         "Indexing Policies: Modes and Paths"
+        ],
+        [
+         321,
+         "Indexing Policies: Modes and Paths, continued"
+        ],
+        [
+         353,
+         "Indexing Policies: Modes and Paths, continued"
+        ],
+        [
+         398,
+         "Indexing Policies: Modes and Paths, continued"
+        ],
+        [
+         428,
+         "Composite Indexes and Changing a Policy"
+        ],
+        [
+         450,
+         "Composite Indexes and Changing a Policy, continued"
+        ],
+        [
+         483,
+         "Composite Indexes and Changing a Policy, continued"
+        ],
+        [
+         523,
+         "Composite Indexes and Changing a Policy, continued"
+        ],
+        [
+         536,
+         "Composite Indexes and Changing a Policy, continued"
+        ],
+        [
+         579,
+         "Composite Indexes and Changing a Policy, continued"
+        ]
+       ],
+       "published": "2026-12-29T20:10:19Z",
+       "thumb": "img/modules/ai200/11-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "DkXJfiBkFVw",
+       "title": "Consistency Levels, recall and recap",
+       "seconds": 659,
+       "chapters": [
+        [
+         0,
+         "Consistency Levels"
+        ],
+        [
+         48,
+         "Consistency Levels, continued"
+        ],
+        [
+         71,
+         "Consistency Levels, continued"
+        ],
+        [
+         108,
+         "Consistency Levels, continued"
+        ],
+        [
+         134,
+         "Consistency Levels, continued"
+        ],
+        [
+         158,
+         "Consistency Levels, continued"
+        ],
+        [
+         170,
+         "Consistency Levels, continued"
+        ],
+        [
+         193,
+         "Consistency Levels, continued"
+        ]
+       ],
+       "published": "2026-12-30T06:00:00Z",
+       "thumb": "img/modules/ai200/11-2.jpg"
+      }
+     ],
+     "deck": "downloads/ai200/11-cosmos-db-indexing-policies-request-units-and-consistency-levels.pptx",
+     "deck_kb": 252,
+     "seconds": 1273,
+     "words": 2902
+    },
+    {
+     "num": "12",
+     "slug": "12-cosmos-db-embeddings-and-vector-similarity-search",
+     "title": "Cosmos DB: Embeddings and Vector Similarity Search",
+     "desc": "How Cosmos DB for NoSQL does vector search",
+     "parts": [
+      {
+       "part": 1,
+       "id": "9PaJPzbCjbw",
+       "title": "How Cosmos DB for NoSQL does vector search",
+       "seconds": 514,
+       "chapters": [
+        [
+         0,
+         "How Cosmos DB for NoSQL does vector search"
+        ],
+        [
+         101,
+         "How Cosmos DB for NoSQL does vector search, continued"
+        ],
+        [
+         116,
+         "How Cosmos DB for NoSQL does vector search, continued"
+        ],
+        [
+         163,
+         "How Cosmos DB for NoSQL does vector search, continued"
+        ],
+        [
+         209,
+         "How Cosmos DB for NoSQL does vector search, continued"
+        ],
+        [
+         250,
+         "The container vector policy"
+        ],
+        [
+         269,
+         "The container vector policy, continued"
+        ],
+        [
+         313,
+         "The container vector policy, continued"
+        ],
+        [
+         345,
+         "Vector index types: flat, quantizedFlat and diskANN"
+        ],
+        [
+         366,
+         "Vector index types: flat, quantizedFlat and diskANN, continued"
+        ],
+        [
+         422,
+         "Vector index types: flat, quantizedFlat and diskANN, continued"
+        ],
+        [
+         474,
+         "Querying with VectorDistance"
+        ],
+        [
+         495,
+         "Querying with VectorDistance, continued"
+        ]
+       ],
+       "published": "2026-12-30T08:05:07Z",
+       "thumb": "img/modules/ai200/12-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "3Zu_NzxiEvQ",
+       "title": "Querying with VectorDistance, recall and recap",
+       "seconds": 535,
+       "chapters": [
+        [
+         0,
+         "Practice questions"
+        ],
+        [
+         356,
+         "Recall check"
+        ],
+        [
+         458,
+         "Module recap"
+        ]
+       ],
+       "published": "2026-12-30T08:05:44Z",
+       "thumb": "img/modules/ai200/12-2.jpg"
+      }
+     ],
+     "deck": "downloads/ai200/12-cosmos-db-embeddings-and-vector-similarity-search.pptx",
+     "deck_kb": 254,
+     "seconds": 1049,
+     "words": 2372
+    },
+    {
+     "num": "13",
+     "slug": "13-cosmos-db-change-feed-processor",
+     "title": "Cosmos DB: Change Feed Processor",
+     "desc": "The change feed and its modes",
+     "parts": [
+      {
+       "part": 1,
+       "id": "YIqh4oPVp3w",
+       "title": "The change feed and its modes",
+       "seconds": 499,
+       "chapters": [
+        [
+         0,
+         "The change feed and its modes"
+        ],
+        [
+         88,
+         "The change feed and its modes, continued"
+        ],
+        [
+         99,
+         "The change feed and its modes, continued"
+        ],
+        [
+         121,
+         "The change feed and its modes, continued"
+        ],
+        [
+         155,
+         "The change feed and its modes, continued"
+        ],
+        [
+         181,
+         "The change feed processor"
+        ],
+        [
+         227,
+         "The change feed processor, continued"
+        ],
+        [
+         239,
+         "The change feed processor, continued"
+        ],
+        [
+         275,
+         "The change feed processor, continued"
+        ],
+        [
+         326,
+         "Errors, monitoring and the other ways to read"
+        ],
+        [
+         355,
+         "Errors, monitoring and the other ways to read, continued"
+        ],
+        [
+         395,
+         "Errors, monitoring and the other ways to read, continued"
+        ],
+        [
+         408,
+         "Errors, monitoring and the other ways to read, continued"
+        ],
+        [
+         466,
+         "Errors, monitoring and the other ways to read, continued"
+        ]
+       ],
+       "published": "2026-12-30T08:06:46Z",
+       "thumb": "img/modules/ai200/13-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "N51Ebq-pXHU",
+       "title": "Errors, monitoring and the other ways to read, recall and recap",
+       "seconds": 502,
+       "chapters": [
+        [
+         0,
+         "Practice questions"
+        ],
+        [
+         316,
+         "Recall check"
+        ],
+        [
+         421,
+         "Module recap"
+        ]
+       ],
+       "published": "2026-12-30T08:06:59Z",
+       "thumb": "img/modules/ai200/13-2.jpg"
+      }
+     ],
+     "deck": "downloads/ai200/13-cosmos-db-change-feed-processor.pptx",
+     "deck_kb": 224,
+     "seconds": 1001,
+     "words": 2281
+    },
+    {
+     "num": "14",
+     "slug": "14-azure-database-for-postgresql-connect-query-and-optimize-connections",
+     "title": "Azure Database for PostgreSQL: Connect, Query and Optimize Connections",
+     "desc": "Connecting to Azure Database for PostgreSQL flexible server",
+     "parts": [
+      {
+       "part": 1,
+       "id": "BozYWoMuavI",
+       "title": "Connecting to Azure Database for PostgreSQL flexible server",
+       "seconds": 546,
+       "chapters": [
+        [
+         0,
+         "Connecting to Azure Database for PostgreSQL flexible server"
+        ],
+        [
+         88,
+         "Connecting to Azure Database for PostgreSQL flexible server, continued"
+        ],
+        [
+         105,
+         "Connecting to Azure Database for PostgreSQL flexible server, continued"
+        ],
+        [
+         154,
+         "Connecting to Azure Database for PostgreSQL flexible server, continued"
+        ],
+        [
+         197,
+         "Connecting to Azure Database for PostgreSQL flexible server, continued"
+        ],
+        [
+         248,
+         "Query with SDKs: psycopg and Npgsql"
+        ],
+        [
+         273,
+         "Query with SDKs: psycopg and Npgsql, continued"
+        ],
+        [
+         311,
+         "Query with SDKs: psycopg and Npgsql, continued"
+        ],
+        [
+         339,
+         "Query with SDKs: psycopg and Npgsql, continued"
+        ],
+        [
+         352,
+         "Connection optimization"
+        ],
+        [
+         384,
+         "Connection optimization, continued"
+        ],
+        [
+         413,
+         "Connection optimization, continued"
+        ],
+        [
+         425,
+         "Connection optimization, continued"
+        ],
+        [
+         456,
+         "Connection optimization, continued"
+        ],
+        [
+         493,
+         "Connection optimization, continued"
+        ],
+        [
+         506,
+         "Connection optimization, continued"
+        ]
+       ],
+       "published": "2026-12-30T08:07:40Z",
+       "thumb": "img/modules/ai200/14-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "dCvAptTU7qQ",
+       "title": "Connection optimization, recall and recap",
+       "seconds": 554,
+       "chapters": [
+        [
+         0,
+         "Practice questions"
+        ],
+        [
+         361,
+         "Recall check"
+        ],
+        [
+         468,
+         "Module recap"
+        ]
+       ],
+       "published": "2026-12-30T08:08:03Z",
+       "thumb": "img/modules/ai200/14-2.jpg"
+      }
+     ],
+     "deck": "downloads/ai200/14-azure-database-for-postgresql-connect-query-and-optimize-connections.pptx",
+     "deck_kb": 237,
+     "seconds": 1100,
+     "words": 2494
+    },
+    {
+     "num": "15",
+     "slug": "15-postgresql-schemas-data-types-and-indexing-strategies-for-pgvector",
+     "title": "PostgreSQL: Schemas, Data Types and Indexing Strategies for pgvector",
+     "desc": "Enable pgvector and design the table",
+     "parts": [
+      {
+       "part": 1,
+       "id": "7KwmxlFw_kc",
+       "title": "Enable pgvector and design the table",
+       "seconds": 631,
+       "chapters": [
+        [
+         0,
+         "Enable pgvector and design the table"
+        ],
+        [
+         100,
+         "Enable pgvector and design the table, continued"
+        ],
+        [
+         119,
+         "Enable pgvector and design the table, continued"
+        ],
+        [
+         132,
+         "Enable pgvector and design the table, continued"
+        ],
+        [
+         153,
+         "Enable pgvector and design the table, continued"
+        ],
+        [
+         220,
+         "Enable pgvector and design the table, continued"
+        ],
+        [
+         252,
+         "Enable pgvector and design the table, continued"
+        ],
+        [
+         305,
+         "Vector indexes: IVFFlat, HNSW and DiskANN"
+        ],
+        [
+         330,
+         "Vector indexes: IVFFlat, HNSW and DiskANN, continued"
+        ],
+        [
+         379,
+         "Vector indexes: IVFFlat, HNSW and DiskANN, continued"
+        ],
+        [
+         418,
+         "Vector indexes: IVFFlat, HNSW and DiskANN, continued"
+        ],
+        [
+         458,
+         "Vector indexes: IVFFlat, HNSW and DiskANN, continued"
+        ],
+        [
+         473,
+         "Vector indexes: IVFFlat, HNSW and DiskANN, continued"
+        ],
+        [
+         521,
+         "Vector indexes: IVFFlat, HNSW and DiskANN, continued"
+        ],
+        [
+         570,
+         "Vector indexes: IVFFlat, HNSW and DiskANN, continued"
+        ]
+       ],
+       "published": "2026-12-30T08:08:33Z",
+       "thumb": "img/modules/ai200/15-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "yuU76SJ1nuk",
+       "title": "Optimize query latency and pgvector compute overhead, recall and recap",
+       "seconds": 659,
+       "chapters": [
+        [
+         0,
+         "Optimize query latency and pgvector compute overhead"
+        ],
+        [
+         22,
+         "Optimize query latency and pgvector compute overhead, continued"
+        ],
+        [
+         62,
+         "Optimize query latency and pgvector compute overhead, continued"
+        ],
+        [
+         118,
+         "Optimize query latency and pgvector compute overhead, continued"
+        ],
+        [
+         150,
+         "Optimize query latency and pgvector compute overhead, continued"
+        ]
+       ],
+       "published": "2026-12-30T08:09:07Z",
+       "thumb": "img/modules/ai200/15-2.jpg"
+      }
+     ],
+     "deck": "downloads/ai200/15-postgresql-schemas-data-types-and-indexing-strategies-for-pgvector.pptx",
+     "deck_kb": 286,
+     "seconds": 1290,
+     "words": 3009
+    },
+    {
+     "num": "16",
+     "slug": "16-postgresql-compute-memory-and-storage-for-vector-workloads",
+     "title": "PostgreSQL: Compute, Memory and Storage for Vector Workloads",
+     "desc": "Why Vector Workloads Need Memory",
+     "parts": [
+      {
+       "part": 1,
+       "id": "1rThigJ35L0",
+       "title": "Why Vector Workloads Need Memory",
+       "seconds": 654,
+       "chapters": [
+        [
+         0,
+         "Why Vector Workloads Need Memory"
+        ],
+        [
+         103,
+         "Why Vector Workloads Need Memory, continued"
+        ],
+        [
+         117,
+         "Why Vector Workloads Need Memory, continued"
+        ],
+        [
+         159,
+         "Why Vector Workloads Need Memory, continued"
+        ],
+        [
+         204,
+         "Why Vector Workloads Need Memory, continued"
+        ],
+        [
+         238,
+         "Compute Tiers and Scaling Compute"
+        ],
+        [
+         274,
+         "Compute Tiers and Scaling Compute, continued"
+        ],
+        [
+         321,
+         "Compute Tiers and Scaling Compute, continued"
+        ],
+        [
+         362,
+         "Compute Tiers and Scaling Compute, continued"
+        ],
+        [
+         375,
+         "Compute Tiers and Scaling Compute, continued"
+        ],
+        [
+         401,
+         "Memory Settings for Vector Indexes"
+        ],
+        [
+         445,
+         "Memory Settings for Vector Indexes, continued"
+        ],
+        [
+         479,
+         "Memory Settings for Vector Indexes, continued"
+        ],
+        [
+         511,
+         "Memory Settings for Vector Indexes, continued"
+        ],
+        [
+         524,
+         "Memory Settings for Vector Indexes, continued"
+        ],
+        [
+         551,
+         "Memory Settings for Vector Indexes, continued"
+        ],
+        [
+         596,
+         "Storage, IOPS and Scale-Out"
+        ]
+       ],
+       "published": "2026-12-30T08:09:38Z",
+       "thumb": "img/modules/ai200/16-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "G0hJ9iCbeqg",
+       "title": "Storage, IOPS and Scale-Out, recall and recap",
+       "seconds": 601,
+       "chapters": [
+        [
+         0,
+         "Storage, IOPS and Scale-Out, continued"
+        ],
+        [
+         42,
+         "Storage, IOPS and Scale-Out, continued"
+        ],
+        [
+         61,
+         "Storage, IOPS and Scale-Out, continued"
+        ],
+        [
+         101,
+         "Storage, IOPS and Scale-Out, continued"
+        ]
+       ],
+       "published": "2026-12-30T08:10:03Z",
+       "thumb": "img/modules/ai200/16-2.jpg"
+      }
+     ],
+     "deck": "downloads/ai200/16-postgresql-compute-memory-and-storage-for-vector-workloads.pptx",
+     "deck_kb": 245,
+     "seconds": 1255,
+     "words": 2854
+    },
+    {
+     "num": "17",
+     "slug": "17-postgresql-vector-similarity-search-and-rag-with-metadata-filters",
+     "title": "PostgreSQL: Vector Similarity Search and RAG with Metadata Filters",
+     "desc": "Storing Embeddings",
+     "parts": [
+      {
+       "part": 1,
+       "id": "JqbKQmMWYxc",
+       "title": "Storing Embeddings",
+       "seconds": 622,
+       "chapters": [
+        [
+         0,
+         "Storing Embeddings"
+        ],
+        [
+         99,
+         "Storing Embeddings, continued"
+        ],
+        [
+         113,
+         "Storing Embeddings, continued"
+        ],
+        [
+         135,
+         "Storing Embeddings, continued"
+        ],
+        [
+         178,
+         "Storing Embeddings, continued"
+        ],
+        [
+         190,
+         "Storing Embeddings, continued"
+        ],
+        [
+         216,
+         "Semantic Retrieval and Distance"
+        ],
+        [
+         236,
+         "Semantic Retrieval and Distance, continued"
+        ],
+        [
+         298,
+         "Semantic Retrieval and Distance, continued"
+        ],
+        [
+         338,
+         "Semantic Retrieval and Distance, continued"
+        ],
+        [
+         408,
+         "Metadata Filters"
+        ],
+        [
+         445,
+         "Metadata Filters, continued"
+        ],
+        [
+         494,
+         "Metadata Filters, continued"
+        ],
+        [
+         527,
+         "Metadata Filters, continued"
+        ],
+        [
+         539,
+         "Metadata Filters, continued"
+        ],
+        [
+         591,
+         "The RAG Pattern"
+        ]
+       ],
+       "published": "2026-12-30T08:11:05Z",
+       "thumb": "img/modules/ai200/17-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "9mhGrlpX4xM",
+       "title": "The RAG Pattern, recall and recap",
+       "seconds": 613,
+       "chapters": [
+        [
+         0,
+         "The RAG Pattern, continued"
+        ],
+        [
+         50,
+         "The RAG Pattern, continued"
+        ],
+        [
+         62,
+         "The RAG Pattern, continued"
+        ],
+        [
+         90,
+         "The RAG Pattern, continued"
+        ]
+       ],
+       "published": "2026-12-30T08:10:54Z",
+       "thumb": "img/modules/ai200/17-2.jpg"
+      }
+     ],
+     "deck": "downloads/ai200/17-postgresql-vector-similarity-search-and-rag-with-metadata-filters.pptx",
+     "deck_kb": 214,
+     "seconds": 1235,
+     "words": 2750
+    },
+    {
+     "num": "18",
+     "slug": "18-azure-managed-redis-caching-expiration-and-invalidation",
+     "title": "Azure Managed Redis: Caching, Expiration and Invalidation",
+     "desc": "What Azure Managed Redis Is",
+     "parts": [
+      {
+       "part": 1,
+       "id": "TKsJYb03mNo",
+       "title": "What Azure Managed Redis Is",
+       "seconds": 607,
+       "chapters": [
+        [
+         0,
+         "What Azure Managed Redis Is"
+        ],
+        [
+         88,
+         "What Azure Managed Redis Is, continued"
+        ],
+        [
+         100,
+         "What Azure Managed Redis Is, continued"
+        ],
+        [
+         160,
+         "What Azure Managed Redis Is, continued"
+        ],
+        [
+         216,
+         "What Azure Managed Redis Is, continued"
+        ],
+        [
+         249,
+         "Connect and Store Data"
+        ],
+        [
+         281,
+         "Connect and Store Data, continued"
+        ],
+        [
+         293,
+         "Connect and Store Data, continued"
+        ],
+        [
+         316,
+         "Connect and Store Data, continued"
+        ],
+        [
+         393,
+         "Caching with Expiration"
+        ],
+        [
+         423,
+         "Caching with Expiration, continued"
+        ],
+        [
+         442,
+         "Caching with Expiration, continued"
+        ],
+        [
+         479,
+         "Caching with Expiration, continued"
+        ],
+        [
+         509,
+         "Caching with Expiration, continued"
+        ],
+        [
+         564,
+         "Invalidation Patterns"
+        ]
+       ],
+       "published": "2026-12-30T16:03:58Z",
+       "thumb": "img/modules/ai200/18-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "NQ2iI42Vu_I",
+       "title": "Invalidation Patterns, recall and recap",
+       "seconds": 606,
+       "chapters": [
+        [
+         0,
+         "Invalidation Patterns, continued"
+        ],
+        [
+         41,
+         "Invalidation Patterns, continued"
+        ],
+        [
+         54,
+         "Invalidation Patterns, continued"
+        ],
+        [
+         91,
+         "Invalidation Patterns, continued"
+        ]
+       ],
+       "published": "2026-12-30T16:04:34Z",
+       "thumb": "img/modules/ai200/18-2.jpg"
+      }
+     ],
+     "deck": "downloads/ai200/18-azure-managed-redis-caching-expiration-and-invalidation.pptx",
+     "deck_kb": 218,
+     "seconds": 1213,
+     "words": 2810
+    },
+    {
+     "num": "19",
+     "slug": "19-azure-managed-redis-vector-indexing-and-similarity-search",
+     "title": "Azure Managed Redis: Vector Indexing and Similarity Search",
+     "desc": "What Vector Search in Azure Managed Redis Needs",
+     "parts": [
+      {
+       "part": 1,
+       "id": "-Dw_aVcGJe0",
+       "title": "What Vector Search in Azure Managed Redis Needs",
+       "seconds": 561,
+       "chapters": [
+        [
+         0,
+         "What Vector Search in Azure Managed Redis Needs"
+        ],
+        [
+         89,
+         "What Vector Search in Azure Managed Redis Needs, continued"
+        ],
+        [
+         103,
+         "What Vector Search in Azure Managed Redis Needs, continued"
+        ],
+        [
+         144,
+         "What Vector Search in Azure Managed Redis Needs, continued"
+        ],
+        [
+         184,
+         "What Vector Search in Azure Managed Redis Needs, continued"
+        ],
+        [
+         235,
+         "Creating a Vector Index"
+        ],
+        [
+         261,
+         "Creating a Vector Index, continued"
+        ],
+        [
+         281,
+         "Creating a Vector Index, continued"
+        ],
+        [
+         321,
+         "Creating a Vector Index, continued"
+        ],
+        [
+         364,
+         "Creating a Vector Index, continued"
+        ],
+        [
+         413,
+         "Running a Similarity Query"
+        ],
+        [
+         437,
+         "Running a Similarity Query, continued"
+        ],
+        [
+         480,
+         "Running a Similarity Query, continued"
+        ],
+        [
+         521,
+         "Running a Similarity Query, continued"
+        ]
+       ],
+       "published": "2026-12-30T16:04:46Z",
+       "thumb": "img/modules/ai200/19-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "VkBGCcm3-_U",
+       "title": "AI Patterns and Memory Sizing, recall and recap",
+       "seconds": 566,
+       "chapters": [
+        [
+         0,
+         "AI Patterns and Memory Sizing"
+        ],
+        [
+         36,
+         "AI Patterns and Memory Sizing, continued"
+        ],
+        [
+         86,
+         "AI Patterns and Memory Sizing, continued"
+        ]
+       ],
+       "published": "2026-12-30T16:05:13Z",
+       "thumb": "img/modules/ai200/19-2.jpg"
+      }
+     ],
+     "deck": "downloads/ai200/19-azure-managed-redis-vector-indexing-and-similarity-search.pptx",
+     "deck_kb": 237,
+     "seconds": 1127,
+     "words": 2553
+    },
+    {
+     "num": "20",
+     "slug": "20-azure-service-bus-queues-topics-subscriptions-and-dead-letter-queues",
+     "title": "Azure Service Bus: Queues, Topics, Subscriptions and Dead-Letter Queues",
+     "desc": "Namespaces, queues, topics and messages",
+     "parts": [
+      {
+       "part": 1,
+       "id": "NTBDmERk7j8",
+       "title": "Namespaces, queues, topics and messages",
+       "seconds": 622,
+       "chapters": [
+        [
+         0,
+         "Namespaces, queues, topics and messages"
+        ],
+        [
+         94,
+         "Namespaces, queues, topics and messages, continued"
+        ],
+        [
+         108,
+         "Namespaces, queues, topics and messages, continued"
+        ],
+        [
+         172,
+         "Namespaces, queues, topics and messages, continued"
+        ],
+        [
+         234,
+         "Namespaces, queues, topics and messages, continued"
+        ],
+        [
+         256,
+         "Namespaces, queues, topics and messages, continued"
+        ],
+        [
+         289,
+         "Sending, receiving and settling messages"
+        ],
+        [
+         315,
+         "Sending, receiving and settling messages, continued"
+        ],
+        [
+         363,
+         "Sending, receiving and settling messages, continued"
+        ],
+        [
+         394,
+         "Sending, receiving and settling messages, continued"
+        ],
+        [
+         408,
+         "Sending, receiving and settling messages, continued"
+        ],
+        [
+         437,
+         "Sending, receiving and settling messages, continued"
+        ],
+        [
+         486,
+         "Dead-letter queues"
+        ],
+        [
+         509,
+         "Dead-letter queues, continued"
+        ],
+        [
+         558,
+         "Dead-letter queues, continued"
+        ],
+        [
+         581,
+         "Dead-letter queues, continued"
+        ]
+       ],
+       "published": "2026-12-30T16:05:28Z",
+       "thumb": "img/modules/ai200/20-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "CPOu91lCHG8",
+       "title": "Dead-letter queues and Topics, subscriptions and filters, recall and recap",
+       "seconds": 616,
+       "chapters": [
+        [
+         0,
+         "Dead-letter queues, continued"
+        ],
+        [
+         35,
+         "Topics, subscriptions and filters"
+        ],
+        [
+         82,
+         "Topics, subscriptions and filters, continued"
+        ],
+        [
+         113,
+         "Topics, subscriptions and filters, continued"
+        ],
+        [
+         143,
+         "Topics, subscriptions and filters, continued"
+        ]
+       ],
+       "published": "2026-12-30T16:05:57Z",
+       "thumb": "img/modules/ai200/20-2.jpg"
+      }
+     ],
+     "deck": "downloads/ai200/20-azure-service-bus-queues-topics-subscriptions-and-dead-letter-queues.pptx",
+     "deck_kb": 240,
+     "seconds": 1238,
+     "words": 2682
+    },
+    {
+     "num": "21",
+     "slug": "21-azure-event-grid-filters-custom-events-and-retries",
+     "title": "Azure Event Grid: Filters, Custom Events and Retries",
+     "desc": "Events, topics and subscriptions",
+     "parts": [
+      {
+       "part": 1,
+       "id": "_qzxg9_jUYg",
+       "title": "Events, topics and subscriptions",
+       "seconds": 591,
+       "chapters": [
+        [
+         0,
+         "Events, topics and subscriptions"
+        ],
+        [
+         86,
+         "Events, topics and subscriptions, continued"
+        ],
+        [
+         99,
+         "Events, topics and subscriptions, continued"
+        ],
+        [
+         125,
+         "Events, topics and subscriptions, continued"
+        ],
+        [
+         170,
+         "Events, topics and subscriptions, continued"
+        ],
+        [
+         220,
+         "Events, topics and subscriptions, continued"
+        ],
+        [
+         240,
+         "Custom events and publishing"
+        ],
+        [
+         274,
+         "Custom events and publishing, continued"
+        ],
+        [
+         287,
+         "Custom events and publishing, continued"
+        ],
+        [
+         318,
+         "Custom events and publishing, continued"
+        ],
+        [
+         364,
+         "Filters"
+        ],
+        [
+         417,
+         "Filters, continued"
+        ],
+        [
+         471,
+         "Filters, continued"
+        ],
+        [
+         483,
+         "Filters, continued"
+        ],
+        [
+         508,
+         "Handlers, validation and retries"
+        ],
+        [
+         554,
+         "Handlers, validation and retries, continued"
+        ]
+       ],
+       "published": "2026-12-30T16:06:12Z",
+       "thumb": "img/modules/ai200/21-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "aFuPAmLW_qM",
+       "title": "Handlers, validation and retries, recall and recap",
+       "seconds": 609,
+       "chapters": [
+        [
+         0,
+         "Handlers, validation and retries, continued"
+        ],
+        [
+         52,
+         "Handlers, validation and retries, continued"
+        ],
+        [
+         84,
+         "Handlers, validation and retries, continued"
+        ],
+        [
+         97,
+         "Handlers, validation and retries, continued"
+        ],
+        [
+         122,
+         "Handlers, validation and retries, continued"
+        ]
+       ],
+       "published": "2026-12-30T16:06:53Z",
+       "thumb": "img/modules/ai200/21-2.jpg"
+      }
+     ],
+     "deck": "downloads/ai200/21-azure-event-grid-filters-custom-events-and-retries.pptx",
+     "deck_kb": 245,
+     "seconds": 1200,
+     "words": 2672
+    },
+    {
+     "num": "22",
+     "slug": "22-azure-functions-serverless-apis-triggers-and-bindings",
+     "title": "Azure Functions: Serverless APIs, Triggers and Bindings",
+     "desc": "Function anatomy: triggers, bindings and the programming model",
+     "parts": [
+      {
+       "part": 1,
+       "id": "r8vKyW-Ce4k",
+       "title": "Function anatomy: triggers, bindings and the programming model",
+       "seconds": 613,
+       "chapters": [
+        [
+         0,
+         "Function anatomy: triggers, bindings and the programming model"
+        ],
+        [
+         91,
+         "Function anatomy: triggers, bindings and the programming model, continued"
+        ],
+        [
+         106,
+         "Function anatomy: triggers, bindings and the programming model, continued"
+        ],
+        [
+         148,
+         "Function anatomy: triggers, bindings and the programming model, continued"
+        ],
+        [
+         187,
+         "Function anatomy: triggers, bindings and the programming model, continued"
+        ],
+        [
+         218,
+         "Function anatomy: triggers, bindings and the programming model, continued"
+        ],
+        [
+         254,
+         "Serverless APIs with the HTTP trigger"
+        ],
+        [
+         301,
+         "Serverless APIs with the HTTP trigger, continued"
+        ],
+        [
+         324,
+         "Serverless APIs with the HTTP trigger, continued"
+        ],
+        [
+         353,
+         "Serverless APIs with the HTTP trigger, continued"
+        ],
+        [
+         383,
+         "Serverless APIs with the HTTP trigger, continued"
+        ],
+        [
+         397,
+         "Serverless APIs with the HTTP trigger, continued"
+        ],
+        [
+         424,
+         "Serverless APIs with the HTTP trigger, continued"
+        ],
+        [
+         467,
+         "Triggers for events and messages"
+        ],
+        [
+         506,
+         "Triggers for events and messages, continued"
+        ],
+        [
+         530,
+         "Triggers for events and messages, continued"
+        ],
+        [
+         568,
+         "Triggers for events and messages, continued"
+        ]
+       ],
+       "published": "2026-12-30T16:07:07Z",
+       "thumb": "img/modules/ai200/22-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "fjtCfI2ZkPg",
+       "title": "Triggers for events and messages, recall and recap",
+       "seconds": 645,
+       "chapters": [
+        [
+         0,
+         "Triggers for events and messages, continued"
+        ],
+        [
+         13,
+         "Triggers for events and messages, continued"
+        ],
+        [
+         40,
+         "Bindings, connections and identity"
+        ],
+        [
+         80,
+         "Bindings, connections and identity, continued"
+        ],
+        [
+         117,
+         "Bindings, connections and identity, continued"
+        ],
+        [
+         147,
+         "Bindings, connections and identity, continued"
+        ]
+       ],
+       "published": "2026-12-30T16:07:22Z",
+       "thumb": "img/modules/ai200/22-2.jpg"
+      }
+     ],
+     "deck": "downloads/ai200/22-azure-functions-serverless-apis-triggers-and-bindings.pptx",
+     "deck_kb": 233,
+     "seconds": 1258,
+     "words": 3055
+    },
+    {
+     "num": "23",
+     "slug": "23-azure-functions-configure-and-deploy-function-apps",
+     "title": "Azure Functions: Configure and Deploy Function Apps",
+     "desc": "A Function App and Its Hosting Plan",
+     "parts": [
+      {
+       "part": 1,
+       "id": "0tf_K820qSk",
+       "title": "A Function App and Its Hosting Plan",
+       "seconds": 687,
+       "chapters": [
+        [
+         0,
+         "A Function App and Its Hosting Plan"
+        ],
+        [
+         103,
+         "A Function App and Its Hosting Plan, continued"
+        ],
+        [
+         116,
+         "A Function App and Its Hosting Plan, continued"
+        ],
+        [
+         185,
+         "A Function App and Its Hosting Plan, continued"
+        ],
+        [
+         247,
+         "Configuring the App: Settings, local.settings.json and host.json"
+        ],
+        [
+         285,
+         "Configuring the App: Settings, local.settings.json and host.json, continued"
+        ],
+        [
+         333,
+         "Configuring the App: Settings, local.settings.json and host.json, continued"
+        ],
+        [
+         372,
+         "Configuring the App: Settings, local.settings.json and host.json, continued"
+        ],
+        [
+         400,
+         "Configuring the App: Settings, local.settings.json and host.json, continued"
+        ],
+        [
+         416,
+         "Configuring the App: Settings, local.settings.json and host.json, continued"
+        ],
+        [
+         447,
+         "Configuring the App: Settings, local.settings.json and host.json, continued"
+        ],
+        [
+         489,
+         "Configuring the App: Settings, local.settings.json and host.json, continued"
+        ],
+        [
+         527,
+         "Access, Keys, CORS and Identity"
+        ],
+        [
+         548,
+         "Access, Keys, CORS and Identity, continued"
+        ],
+        [
+         581,
+         "Deploying a Function App"
+        ],
+        [
+         616,
+         "Deploying a Function App, continued"
+        ],
+        [
+         640,
+         "Deploying a Function App, continued"
+        ],
+        [
+         658,
+         "Deploying a Function App, continued"
+        ]
+       ],
+       "published": "2026-12-30T16:07:48Z",
+       "thumb": "img/modules/ai200/23-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "R8qLiaAIfq0",
+       "title": "Deploying a Function App, recall and recap",
+       "seconds": 623,
+       "chapters": [
+        [
+         0,
+         "Deploying a Function App, continued"
+        ],
+        [
+         31,
+         "Deploying a Function App, continued"
+        ],
+        [
+         72,
+         "Scale, Concurrency and Cold Start"
+        ]
+       ],
+       "published": "2026-12-30T16:08:07Z",
+       "thumb": "img/modules/ai200/23-2.jpg"
+      }
+     ],
+     "deck": "downloads/ai200/23-azure-functions-configure-and-deploy-function-apps.pptx",
+     "deck_kb": 247,
+     "seconds": 1310,
+     "words": 2867
+    },
+    {
+     "num": "24",
+     "slug": "24-azure-key-vault-secrets-rotation-and-retrieval",
+     "title": "Azure Key Vault: Secrets, Rotation and Retrieval",
+     "desc": "Key Vault, Secrets and Who May Read Them",
+     "parts": [
+      {
+       "part": 1,
+       "id": "dHNMJnYoLwE",
+       "title": "Key Vault, Secrets and Who May Read Them",
+       "seconds": 626,
+       "chapters": [
+        [
+         0,
+         "Key Vault, Secrets and Who May Read Them"
+        ],
+        [
+         92,
+         "Key Vault, Secrets and Who May Read Them, continued"
+        ],
+        [
+         130,
+         "Key Vault, Secrets and Who May Read Them, continued"
+        ],
+        [
+         143,
+         "Key Vault, Secrets and Who May Read Them, continued"
+        ],
+        [
+         187,
+         "Key Vault, Secrets and Who May Read Them, continued"
+        ],
+        [
+         231,
+         "Key Vault, Secrets and Who May Read Them, continued"
+        ],
+        [
+         245,
+         "Key Vault, Secrets and Who May Read Them, continued"
+        ],
+        [
+         274,
+         "Retrieving and Managing Secrets with the SDK"
+        ],
+        [
+         307,
+         "Retrieving and Managing Secrets with the SDK, continued"
+        ],
+        [
+         335,
+         "Retrieving and Managing Secrets with the SDK, continued"
+        ],
+        [
+         378,
+         "Retrieving and Managing Secrets with the SDK, continued"
+        ],
+        [
+         442,
+         "Soft Delete and Purge Protection"
+        ],
+        [
+         481,
+         "Soft Delete and Purge Protection, continued"
+        ],
+        [
+         508,
+         "Rotation: Versions, Events and Automation"
+        ],
+        [
+         532,
+         "Rotation: Versions, Events and Automation, continued"
+        ],
+        [
+         576,
+         "Rotation: Versions, Events and Automation, continued"
+        ],
+        [
+         606,
+         "Rotation: Versions, Events and Automation, continued"
+        ]
+       ],
+       "published": "2026-12-30T16:08:44Z",
+       "thumb": "img/modules/ai200/24-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "PgDREoZN-U8",
+       "title": "Rotation: Versions, Events and Automation and Using Secrets in Apps, Network Access and Audit, recall and recap",
+       "seconds": 614,
+       "chapters": [
+        [
+         0,
+         "Rotation: Versions, Events and Automation, continued"
+        ],
+        [
+         45,
+         "Using Secrets in Apps, Network Access and Audit"
+        ],
+        [
+         83,
+         "Using Secrets in Apps, Network Access and Audit, continued"
+        ]
+       ],
+       "published": "2026-12-30T16:08:57Z",
+       "thumb": "img/modules/ai200/24-2.jpg"
+      }
+     ],
+     "deck": "downloads/ai200/24-azure-key-vault-secrets-rotation-and-retrieval.pptx",
+     "deck_kb": 253,
+     "seconds": 1240,
+     "words": 2813
+    },
+    {
+     "num": "25",
+     "slug": "25-azure-app-configuration-store-and-retrieve-settings",
+     "title": "Azure App Configuration: Store and Retrieve Settings",
+     "desc": "What App Configuration Stores",
+     "parts": [
+      {
+       "part": 1,
+       "id": "ZRRHslMnXX8",
+       "title": "What App Configuration Stores",
+       "seconds": 537,
+       "chapters": [
+        [
+         0,
+         "What App Configuration Stores"
+        ],
+        [
+         93,
+         "What App Configuration Stores, continued"
+        ],
+        [
+         145,
+         "What App Configuration Stores, continued"
+        ],
+        [
+         158,
+         "What App Configuration Stores, continued"
+        ],
+        [
+         184,
+         "What App Configuration Stores, continued"
+        ],
+        [
+         227,
+         "Retrieving Settings in Code"
+        ],
+        [
+         266,
+         "Retrieving Settings in Code, continued"
+        ],
+        [
+         296,
+         "Retrieving Settings in Code, continued"
+        ],
+        [
+         308,
+         "Retrieving Settings in Code, continued"
+        ],
+        [
+         340,
+         "Retrieving Settings in Code, continued"
+        ],
+        [
+         353,
+         "Retrieving Settings in Code, continued"
+        ],
+        [
+         384,
+         "Retrieving Settings in Code, continued"
+        ],
+        [
+         404,
+         "Refresh and Snapshots"
+        ],
+        [
+         432,
+         "Refresh and Snapshots, continued"
+        ],
+        [
+         479,
+         "Refresh and Snapshots, continued"
+        ],
+        [
+         507,
+         "Key Vault References and Feature Flags"
+        ]
+       ],
+       "published": "2026-12-30T16:09:19Z",
+       "thumb": "img/modules/ai200/25-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "AA3qBEn2xM8",
+       "title": "Key Vault References and Feature Flags, recall and recap",
+       "seconds": 563,
+       "chapters": [
+        [
+         0,
+         "Key Vault References and Feature Flags, continued"
+        ],
+        [
+         35,
+         "Key Vault References and Feature Flags, continued"
+        ],
+        [
+         70,
+         "Key Vault References and Feature Flags, continued"
+        ]
+       ],
+       "published": "2026-12-30T16:09:40Z",
+       "thumb": "img/modules/ai200/25-2.jpg"
+      }
+     ],
+     "deck": "downloads/ai200/25-azure-app-configuration-store-and-retrieve-settings.pptx",
+     "deck_kb": 215,
+     "seconds": 1100,
+     "words": 2440
+    },
+    {
+     "num": "26",
+     "slug": "26-trace-distributed-systems-with-opentelemetry-sdks",
+     "title": "Trace Distributed Systems with OpenTelemetry SDKs",
+     "desc": "Traces, Spans and the Signals of OpenTelemetry",
+     "parts": [
+      {
+       "part": 1,
+       "id": "fkD_LjCVOnQ",
+       "title": "Traces, Spans and the Signals of OpenTelemetry",
+       "seconds": 700,
+       "chapters": [
+        [
+         0,
+         "Traces, Spans and the Signals of OpenTelemetry"
+        ],
+        [
+         103,
+         "Traces, Spans and the Signals of OpenTelemetry, continued"
+        ],
+        [
+         137,
+         "Traces, Spans and the Signals of OpenTelemetry, continued"
+        ],
+        [
+         171,
+         "Traces, Spans and the Signals of OpenTelemetry, continued"
+        ],
+        [
+         186,
+         "Traces, Spans and the Signals of OpenTelemetry, continued"
+        ],
+        [
+         230,
+         "Traces, Spans and the Signals of OpenTelemetry, continued"
+        ],
+        [
+         279,
+         "Context Propagation Across Services"
+        ],
+        [
+         312,
+         "Context Propagation Across Services, continued"
+        ],
+        [
+         342,
+         "Context Propagation Across Services, continued"
+        ],
+        [
+         379,
+         "Context Propagation Across Services, continued"
+        ],
+        [
+         419,
+         "Setting Up the Distro: Python, .NET and Azure Hosts"
+        ],
+        [
+         442,
+         "Setting Up the Distro: Python, .NET and Azure Hosts, continued"
+        ],
+        [
+         488,
+         "Setting Up the Distro: Python, .NET and Azure Hosts, continued"
+        ],
+        [
+         520,
+         "Setting Up the Distro: Python, .NET and Azure Hosts, continued"
+        ],
+        [
+         545,
+         "Setting Up the Distro: Python, .NET and Azure Hosts, continued"
+        ],
+        [
+         592,
+         "Setting Up the Distro: Python, .NET and Azure Hosts, continued"
+        ],
+        [
+         613,
+         "Setting Up the Distro: Python, .NET and Azure Hosts, continued"
+        ],
+        [
+         645,
+         "Setting Up the Distro: Python, .NET and Azure Hosts, continued"
+        ]
+       ],
+       "published": "2026-12-30T16:10:22Z",
+       "thumb": "img/modules/ai200/26-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "M_E5mWo5Iq4",
+       "title": "Auto-Instrumentation and Manual Spans, recall and recap",
+       "seconds": 686,
+       "chapters": [
+        [
+         0,
+         "Auto-Instrumentation and Manual Spans"
+        ],
+        [
+         39,
+         "Auto-Instrumentation and Manual Spans, continued"
+        ],
+        [
+         52,
+         "Auto-Instrumentation and Manual Spans, continued"
+        ],
+        [
+         72,
+         "Auto-Instrumentation and Manual Spans, continued"
+        ],
+        [
+         130,
+         "Reading Traces in Application Insights"
+        ],
+        [
+         177,
+         "Reading Traces in Application Insights, continued"
+        ],
+        [
+         191,
+         "Reading Traces in Application Insights, continued"
+        ]
+       ],
+       "published": "2026-12-30T16:10:40Z",
+       "thumb": "img/modules/ai200/26-2.jpg"
+      }
+     ],
+     "deck": "downloads/ai200/26-trace-distributed-systems-with-opentelemetry-sdks.pptx",
+     "deck_kb": 255,
+     "seconds": 1386,
+     "words": 3179
+    },
+    {
+     "num": "27",
+     "slug": "27-write-kql-queries-to-analyze-logs-and-metrics",
+     "title": "Write KQL Queries to Analyze Logs and Metrics",
+     "desc": "Where KQL Runs and How a Query Is Built",
+     "parts": [
+      {
+       "part": 1,
+       "id": "KN67d20p138",
+       "title": "Where KQL Runs and How a Query Is Built",
+       "seconds": 760,
+       "chapters": [
+        [
+         0,
+         "Where KQL Runs and How a Query Is Built"
+        ],
+        [
+         98,
+         "Where KQL Runs and How a Query Is Built, continued"
+        ],
+        [
+         110,
+         "Where KQL Runs and How a Query Is Built, continued"
+        ],
+        [
+         152,
+         "Where KQL Runs and How a Query Is Built, continued"
+        ],
+        [
+         200,
+         "Core Operators You Must Recognize"
+        ],
+        [
+         220,
+         "Core Operators You Must Recognize, continued"
+        ],
+        [
+         235,
+         "Core Operators You Must Recognize, continued"
+        ],
+        [
+         249,
+         "Core Operators You Must Recognize, continued"
+        ],
+        [
+         261,
+         "Core Operators You Must Recognize, continued"
+        ],
+        [
+         274,
+         "Core Operators You Must Recognize, continued"
+        ],
+        [
+         288,
+         "Core Operators You Must Recognize, continued"
+        ],
+        [
+         300,
+         "Core Operators You Must Recognize, continued"
+        ],
+        [
+         312,
+         "Core Operators You Must Recognize, continued"
+        ],
+        [
+         370,
+         "Matching Text, Dynamic Fields, Joins and Unions"
+        ],
+        [
+         439,
+         "Matching Text, Dynamic Fields, Joins and Unions, continued"
+        ],
+        [
+         482,
+         "Matching Text, Dynamic Fields, Joins and Unions, continued"
+        ],
+        [
+         502,
+         "Matching Text, Dynamic Fields, Joins and Unions, continued"
+        ],
+        [
+         530,
+         "Tables and Schemas: Application Insights, Containers, Metrics"
+        ],
+        [
+         557,
+         "Tables and Schemas: Application Insights, Containers, Metrics, continued"
+        ],
+        [
+         640,
+         "Tables and Schemas: Application Insights, Containers, Metrics, continued"
+        ],
+        [
+         713,
+         "Tables and Schemas: Application Insights, Containers, Metrics, continued"
+        ]
+       ],
+       "published": "2026-12-30T16:11:22Z",
+       "thumb": "img/modules/ai200/27-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "BQ0JotrhwsY",
+       "title": "The Classic Queries, Alerts, Workbooks and Running Queries from Code, recall and recap",
+       "seconds": 651,
+       "chapters": [
+        [
+         0,
+         "The Classic Queries, Alerts, Workbooks and Running Queries from Code"
+        ],
+        [
+         20,
+         "The Classic Queries, Alerts, Workbooks and Running Queries from Code, continued"
+        ],
+        [
+         47,
+         "The Classic Queries, Alerts, Workbooks and Running Queries from Code, continued"
+        ],
+        [
+         73,
+         "The Classic Queries, Alerts, Workbooks and Running Queries from Code, continued"
+        ],
+        [
+         105,
+         "The Classic Queries, Alerts, Workbooks and Running Queries from Code, continued"
+        ],
+        [
+         120,
+         "The Classic Queries, Alerts, Workbooks and Running Queries from Code, continued"
+        ],
+        [
+         152,
+         "The Classic Queries, Alerts, Workbooks and Running Queries from Code, continued"
+        ]
+       ],
+       "published": "2026-12-30T16:11:14Z",
+       "thumb": "img/modules/ai200/27-2.jpg"
+      }
+     ],
+     "deck": "downloads/ai200/27-write-kql-queries-to-analyze-logs-and-metrics.pptx",
+     "deck_kb": 258,
+     "seconds": 1411,
+     "words": 3035
+    },
+    {
+     "num": "28",
+     "slug": "28-review-and-practice-questions-domains-1-and-2-containers-and-data-services",
+     "title": "Review and Practice Questions: Domains 1 and 2 (containers and data services)",
+     "desc": "Decision Tables for Domain 1: Registry, Build and Hosting",
+     "parts": [
+      {
+       "part": 1,
+       "id": "k-k2HY1bU-w",
+       "title": "Decision Tables for Domain 1: Registry, Build and Hosting",
+       "seconds": 754,
+       "chapters": [
+        [
+         0,
+         "Decision Tables for Domain 1: Registry, Build and Hosting"
+        ],
+        [
+         76,
+         "Decision Tables for Domain 1: Registry, Build and Hosting, continued"
+        ],
+        [
+         91,
+         "Decision Tables for Domain 1: Registry, Build and Hosting, continued"
+        ],
+        [
+         137,
+         "Decision Tables for Domain 1: Registry, Build and Hosting, continued"
+        ],
+        [
+         185,
+         "Decision Tables for Domain 1: Registry, Build and Hosting, continued"
+        ],
+        [
+         280,
+         "Domain 1 Trap List: Symptom, Cause, Fix"
+        ],
+        [
+         326,
+         "Domain 1 Trap List: Symptom, Cause, Fix, continued"
+        ],
+        [
+         391,
+         "Domain 1 Trap List: Symptom, Cause, Fix, continued"
+        ],
+        [
+         439,
+         "Decision Tables for Domain 2: Data Services and Vectors"
+        ],
+        [
+         496,
+         "Decision Tables for Domain 2: Data Services and Vectors, continued"
+        ],
+        [
+         536,
+         "Decision Tables for Domain 2: Data Services and Vectors, continued"
+        ],
+        [
+         588,
+         "Decision Tables for Domain 2: Data Services and Vectors, continued"
+        ],
+        [
+         615,
+         "Decision Tables for Domain 2: Data Services and Vectors, continued"
+        ],
+        [
+         682,
+         "Decision Tables for Domain 2: Data Services and Vectors, continued"
+        ],
+        [
+         736,
+         "Spot the Error: One Snippet per Data Service"
+        ]
+       ],
+       "published": "2026-12-30T16:11:43Z",
+       "thumb": "img/modules/ai200/28-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "37mLzVY9xXw",
+       "title": "Spot the Error: One Snippet per Data Service, recall and recap",
+       "seconds": 614,
+       "chapters": [
+        [
+         0,
+         "Spot the Error: One Snippet per Data Service, continued"
+        ],
+        [
+         24,
+         "Spot the Error: One Snippet per Data Service, continued"
+        ],
+        [
+         48,
+         "Spot the Error: One Snippet per Data Service, continued"
+        ]
+       ],
+       "published": "2026-12-30T16:11:59Z",
+       "thumb": "img/modules/ai200/28-2.jpg"
+      }
+     ],
+     "deck": "downloads/ai200/28-review-and-practice-questions-domains-1-and-2-containers-and-data-services.pptx",
+     "deck_kb": 311,
+     "seconds": 1368,
+     "words": 2973
+    },
+    {
+     "num": "29",
+     "slug": "29-review-and-practice-questions-domains-3-and-4-and-mixed-scenarios-exam-technique",
+     "title": "Review and Practice Questions: Domains 3 and 4 and Mixed Scenarios (exam technique)",
+     "desc": "Decision Tables for Domains 3 and 4",
+     "parts": [
+      {
+       "part": 1,
+       "id": "PzldHgV3kXk",
+       "title": "Decision Tables for Domains 3 and 4",
+       "seconds": 657,
+       "chapters": [
+        [
+         0,
+         "Decision Tables for Domains 3 and 4"
+        ],
+        [
+         82,
+         "Decision Tables for Domains 3 and 4, continued"
+        ],
+        [
+         96,
+         "Decision Tables for Domains 3 and 4, continued"
+        ],
+        [
+         138,
+         "Decision Tables for Domains 3 and 4, continued"
+        ],
+        [
+         196,
+         "Decision Tables for Domains 3 and 4, continued"
+        ],
+        [
+         230,
+         "Decision Tables for Domains 3 and 4, continued"
+        ],
+        [
+         302,
+         "Domain 3 and 4 Traps and the Right Signal"
+        ],
+        [
+         347,
+         "Domain 3 and 4 Traps and the Right Signal, continued"
+        ],
+        [
+         390,
+         "Domain 3 and 4 Traps and the Right Signal, continued"
+        ],
+        [
+         423,
+         "Domain 3 and 4 Traps and the Right Signal, continued"
+        ],
+        [
+         475,
+         "Exam Technique"
+        ],
+        [
+         500,
+         "Exam Technique, continued"
+        ],
+        [
+         541,
+         "Exam Technique, continued"
+        ],
+        [
+         593,
+         "Exam Technique, continued"
+        ],
+        [
+         637,
+         "Choose the Correct Call: One Snippet per Domain"
+        ]
+       ],
+       "published": "2026-12-30T16:12:43Z",
+       "thumb": "img/modules/ai200/29-1.jpg"
+      },
+      {
+       "part": 2,
+       "id": "d1Sr6azg5yg",
+       "title": "Choose the Correct Call: One Snippet per Domain, recall and recap",
+       "seconds": 622,
+       "chapters": [
+        [
+         0,
+         "Choose the Correct Call: One Snippet per Domain, continued"
+        ],
+        [
+         23,
+         "Choose the Correct Call: One Snippet per Domain, continued"
+        ],
+        [
+         44,
+         "Choose the Correct Call: One Snippet per Domain, continued"
+        ]
+       ],
+       "published": "2026-12-30T16:12:53Z",
+       "thumb": "img/modules/ai200/29-2.jpg"
+      }
+     ],
+     "deck": "downloads/ai200/29-review-and-practice-questions-domains-3-and-4-and-mixed-scenarios-exam-technique.pptx",
+     "deck_kb": 258,
+     "seconds": 1279,
+     "words": 2767
+    }
+   ],
+   "facts": {
+    "questions": "Not published",
+    "time": "120 min",
+    "passing": "700 of 1,000",
+    "source": "learn.microsoft.com",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/exams/ai-200/"
+   },
+   "videos": 60,
+   "seconds": 36304,
+   "notes": [
+    {
+     "num": "00",
+     "slug": "00-exam-orientation-and-study-plan",
+     "title": "Exam Orientation and Study Plan",
+     "group": "Start here",
+     "tasks": 0,
+     "los": [],
+     "minutes": 11,
+     "check": {
+      "src_words": 2155,
+      "page_words": 2193,
+      "src_tables": 6,
+      "tables": 6,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 7,
+      "sections": 7
+     },
+     "modules": [
+      "00"
+     ],
+     "domain": "",
+     "ref": "Module 0",
+     "tn": "Module 00",
+     "of": 30,
+     "module": "00"
+    },
+    {
+     "num": "01",
+     "slug": "01-azure-sdks-identity-and-managed-identity",
+     "title": "Azure SDKs, Identity and Managed Identity",
+     "group": "Start here",
+     "tasks": 0,
+     "los": [],
+     "minutes": 11,
+     "check": {
+      "src_words": 2281,
+      "page_words": 2320,
+      "src_tables": 5,
+      "tables": 5,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 6,
+      "sections": 6
+     },
+     "modules": [
+      "01"
+     ],
+     "domain": "",
+     "ref": "Module 1",
+     "tn": "Module 01",
+     "of": 30,
+     "module": "01"
+    },
+    {
+     "num": "02",
+     "slug": "02-build-store-version-and-manage-images-in-azure-container-registry",
+     "title": "Build, Store, Version and Manage Images in Azure Container Registry",
+     "group": "Domain 1: Develop containerized solutions",
+     "tasks": 0,
+     "los": [],
+     "minutes": 12,
+     "check": {
+      "src_words": 2382,
+      "page_words": 2435,
+      "src_tables": 6,
+      "tables": 6,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 7,
+      "sections": 7
+     },
+     "modules": [
+      "02"
+     ],
+     "domain": "",
+     "ref": "Module 2",
+     "tn": "Module 02",
+     "of": 30,
+     "module": "02"
+    },
+    {
+     "num": "03",
+     "slug": "03-build-and-run-images-with-azure-container-registry-tasks",
+     "title": "Build and Run Images with Azure Container Registry Tasks",
+     "group": "Domain 1: Develop containerized solutions",
+     "tasks": 0,
+     "los": [],
+     "minutes": 11,
+     "check": {
+      "src_words": 2327,
+      "page_words": 2373,
+      "src_tables": 4,
+      "tables": 4,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 6,
+      "sections": 6
+     },
+     "modules": [
+      "03"
+     ],
+     "domain": "",
+     "ref": "Module 3",
+     "tn": "Module 03",
+     "of": 30,
+     "module": "03"
+    },
+    {
+     "num": "04",
+     "slug": "04-deploy-containers-to-azure-app-service-with-settings-and-secrets",
+     "title": "Deploy Containers to Azure App Service with Settings and Secrets",
+     "group": "Domain 1: Develop containerized solutions",
+     "tasks": 0,
+     "los": [],
+     "minutes": 11,
+     "check": {
+      "src_words": 2370,
+      "page_words": 2411,
+      "src_tables": 4,
+      "tables": 4,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 7,
+      "sections": 7
+     },
+     "modules": [
+      "04"
+     ],
+     "domain": "",
+     "ref": "Module 4",
+     "tn": "Module 04",
+     "of": 30,
+     "module": "04"
+    },
+    {
+     "num": "05",
+     "slug": "05-azure-container-apps-environments-configuration-and-revisions",
+     "title": "Azure Container Apps: Environments, Configuration and Revisions",
+     "group": "Domain 1: Develop containerized solutions",
+     "tasks": 0,
+     "los": [],
+     "minutes": 12,
+     "check": {
+      "src_words": 2435,
+      "page_words": 2491,
+      "src_tables": 4,
+      "tables": 4,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 6,
+      "sections": 6
+     },
+     "modules": [
+      "05"
+     ],
+     "domain": "",
+     "ref": "Module 5",
+     "tn": "Module 05",
+     "of": 30,
+     "module": "05"
+    },
+    {
+     "num": "06",
+     "slug": "06-event-driven-scaling-with-keda-in-container-apps",
+     "title": "Event-Driven Scaling with KEDA in Container Apps",
+     "group": "Domain 1: Develop containerized solutions",
+     "tasks": 0,
+     "los": [],
+     "minutes": 10,
+     "check": {
+      "src_words": 2048,
+      "page_words": 2083,
+      "src_tables": 4,
+      "tables": 4,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 6,
+      "sections": 6
+     },
+     "modules": [
+      "06"
+     ],
+     "domain": "",
+     "ref": "Module 6",
+     "tn": "Module 06",
+     "of": 30,
+     "module": "06"
+    },
+    {
+     "num": "07",
+     "slug": "07-deploy-and-manage-applications-on-aks-with-manifest-files",
+     "title": "Deploy and Manage Applications on AKS with Manifest Files",
+     "group": "Domain 1: Develop containerized solutions",
+     "tasks": 0,
+     "los": [],
+     "minutes": 12,
+     "check": {
+      "src_words": 2523,
+      "page_words": 2565,
+      "src_tables": 4,
+      "tables": 4,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 6,
+      "sections": 6
+     },
+     "modules": [
+      "07"
+     ],
+     "domain": "",
+     "ref": "Module 7",
+     "tn": "Module 07",
+     "of": 30,
+     "module": "07"
+    },
+    {
+     "num": "08",
+     "slug": "08-monitor-and-troubleshoot-aks-and-container-apps",
+     "title": "Monitor and Troubleshoot AKS and Container Apps",
+     "group": "Domain 1: Develop containerized solutions",
+     "tasks": 0,
+     "los": [],
+     "minutes": 11,
+     "check": {
+      "src_words": 2309,
+      "page_words": 2385,
+      "src_tables": 3,
+      "tables": 3,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 6,
+      "sections": 6
+     },
+     "modules": [
+      "08"
+     ],
+     "domain": "",
+     "ref": "Module 8",
+     "tn": "Module 08",
+     "of": 30,
+     "module": "08"
+    },
+    {
+     "num": "09",
+     "slug": "09-embeddings-and-vector-search-concepts-for-data-services-support",
+     "title": "Embeddings and Vector Search Concepts for Data Services (support)",
+     "group": "Domain 2: Azure data management services",
+     "tasks": 0,
+     "los": [],
+     "minutes": 11,
+     "check": {
+      "src_words": 2226,
+      "page_words": 2285,
+      "src_tables": 4,
+      "tables": 4,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 7,
+      "sections": 7
+     },
+     "modules": [
+      "09"
+     ],
+     "domain": "",
+     "ref": "Module 9",
+     "tn": "Module 09",
+     "of": 30,
+     "module": "09"
+    },
+    {
+     "num": "10",
+     "slug": "10-azure-cosmos-db-for-nosql-sdk-and-queries",
+     "title": "Azure Cosmos DB for NoSQL: SDK and Queries",
+     "group": "Domain 2: Azure data management services",
+     "tasks": 0,
+     "los": [],
+     "minutes": 11,
+     "check": {
+      "src_words": 2369,
+      "page_words": 2408,
+      "src_tables": 2,
+      "tables": 2,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 6,
+      "sections": 6
+     },
+     "modules": [
+      "10"
+     ],
+     "domain": "",
+     "ref": "Module 10",
+     "tn": "Module 10",
+     "of": 30,
+     "module": "10"
+    },
+    {
+     "num": "11",
+     "slug": "11-cosmos-db-indexing-policies-request-units-and-consistency-levels",
+     "title": "Cosmos DB: Indexing Policies, Request Units and Consistency Levels",
+     "group": "Domain 2: Azure data management services",
+     "tasks": 0,
+     "los": [],
+     "minutes": 12,
+     "check": {
+      "src_words": 2597,
+      "page_words": 2633,
+      "src_tables": 4,
+      "tables": 4,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 6,
+      "sections": 6
+     },
+     "modules": [
+      "11"
+     ],
+     "domain": "",
+     "ref": "Module 11",
+     "tn": "Module 11",
+     "of": 30,
+     "module": "11"
+    },
+    {
+     "num": "12",
+     "slug": "12-cosmos-db-embeddings-and-vector-similarity-search",
+     "title": "Cosmos DB: Embeddings and Vector Similarity Search",
+     "group": "Domain 2: Azure data management services",
+     "tasks": 0,
+     "los": [],
+     "minutes": 10,
+     "check": {
+      "src_words": 2015,
+      "page_words": 2047,
+      "src_tables": 4,
+      "tables": 4,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 6,
+      "sections": 6
+     },
+     "modules": [
+      "12"
+     ],
+     "domain": "",
+     "ref": "Module 12",
+     "tn": "Module 12",
+     "of": 30,
+     "module": "12"
+    },
+    {
+     "num": "13",
+     "slug": "13-cosmos-db-change-feed-processor",
+     "title": "Cosmos DB: Change Feed Processor",
+     "group": "Domain 2: Azure data management services",
+     "tasks": 0,
+     "los": [],
+     "minutes": 10,
+     "check": {
+      "src_words": 2102,
+      "page_words": 2138,
+      "src_tables": 4,
+      "tables": 4,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 5,
+      "sections": 5
+     },
+     "modules": [
+      "13"
+     ],
+     "domain": "",
+     "ref": "Module 13",
+     "tn": "Module 13",
+     "of": 30,
+     "module": "13"
+    },
+    {
+     "num": "14",
+     "slug": "14-azure-database-for-postgresql-connect-query-and-optimize-connections",
+     "title": "Azure Database for PostgreSQL: Connect, Query and Optimize Connections",
+     "group": "Domain 2: Azure data management services",
+     "tasks": 0,
+     "los": [],
+     "minutes": 10,
+     "check": {
+      "src_words": 2170,
+      "page_words": 2207,
+      "src_tables": 4,
+      "tables": 4,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 5,
+      "sections": 5
+     },
+     "modules": [
+      "14"
+     ],
+     "domain": "",
+     "ref": "Module 14",
+     "tn": "Module 14",
+     "of": 30,
+     "module": "14"
+    },
+    {
+     "num": "15",
+     "slug": "15-postgresql-schemas-data-types-and-indexing-strategies-for-pgvector",
+     "title": "PostgreSQL: Schemas, Data Types and Indexing Strategies for pgvector",
+     "group": "Domain 2: Azure data management services",
+     "tasks": 0,
+     "los": [],
+     "minutes": 11,
+     "check": {
+      "src_words": 2433,
+      "page_words": 2491,
+      "src_tables": 5,
+      "tables": 5,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 5,
+      "sections": 5
+     },
+     "modules": [
+      "15"
+     ],
+     "domain": "",
+     "ref": "Module 15",
+     "tn": "Module 15",
+     "of": 30,
+     "module": "15"
+    },
+    {
+     "num": "16",
+     "slug": "16-postgresql-compute-memory-and-storage-for-vector-workloads",
+     "title": "PostgreSQL: Compute, Memory and Storage for Vector Workloads",
+     "group": "Domain 2: Azure data management services",
+     "tasks": 0,
+     "los": [],
+     "minutes": 11,
+     "check": {
+      "src_words": 2326,
+      "page_words": 2358,
+      "src_tables": 5,
+      "tables": 5,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 6,
+      "sections": 6
+     },
+     "modules": [
+      "16"
+     ],
+     "domain": "",
+     "ref": "Module 16",
+     "tn": "Module 16",
+     "of": 30,
+     "module": "16"
+    },
+    {
+     "num": "17",
+     "slug": "17-postgresql-vector-similarity-search-and-rag-with-metadata-filters",
+     "title": "PostgreSQL: Vector Similarity Search and RAG with Metadata Filters",
+     "group": "Domain 2: Azure data management services",
+     "tasks": 0,
+     "los": [],
+     "minutes": 12,
+     "check": {
+      "src_words": 2482,
+      "page_words": 2570,
+      "src_tables": 5,
+      "tables": 5,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 6,
+      "sections": 6
+     },
+     "modules": [
+      "17"
+     ],
+     "domain": "",
+     "ref": "Module 17",
+     "tn": "Module 17",
+     "of": 30,
+     "module": "17"
+    },
+    {
+     "num": "18",
+     "slug": "18-azure-managed-redis-caching-expiration-and-invalidation",
+     "title": "Azure Managed Redis: Caching, Expiration and Invalidation",
+     "group": "Domain 2: Azure data management services",
+     "tasks": 0,
+     "los": [],
+     "minutes": 11,
+     "check": {
+      "src_words": 2335,
+      "page_words": 2370,
+      "src_tables": 5,
+      "tables": 5,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 6,
+      "sections": 6
+     },
+     "modules": [
+      "18"
+     ],
+     "domain": "",
+     "ref": "Module 18",
+     "tn": "Module 18",
+     "of": 30,
+     "module": "18"
+    },
+    {
+     "num": "19",
+     "slug": "19-azure-managed-redis-vector-indexing-and-similarity-search",
+     "title": "Azure Managed Redis: Vector Indexing and Similarity Search",
+     "group": "Domain 2: Azure data management services",
+     "tasks": 0,
+     "los": [],
+     "minutes": 11,
+     "check": {
+      "src_words": 2249,
+      "page_words": 2298,
+      "src_tables": 5,
+      "tables": 5,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 6,
+      "sections": 6
+     },
+     "modules": [
+      "19"
+     ],
+     "domain": "",
+     "ref": "Module 19",
+     "tn": "Module 19",
+     "of": 30,
+     "module": "19"
+    },
+    {
+     "num": "20",
+     "slug": "20-azure-service-bus-queues-topics-subscriptions-and-dead-letter-queues",
+     "title": "Azure Service Bus: Queues, Topics, Subscriptions and Dead-Letter Queues",
+     "group": "Domain 3: Connect to and consume Azure services",
+     "tasks": 0,
+     "los": [],
+     "minutes": 12,
+     "check": {
+      "src_words": 2569,
+      "page_words": 2614,
+      "src_tables": 8,
+      "tables": 8,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 6,
+      "sections": 6
+     },
+     "modules": [
+      "20"
+     ],
+     "domain": "",
+     "ref": "Module 20",
+     "tn": "Module 20",
+     "of": 30,
+     "module": "20"
+    },
+    {
+     "num": "21",
+     "slug": "21-azure-event-grid-filters-custom-events-and-retries",
+     "title": "Azure Event Grid: Filters, Custom Events and Retries",
+     "group": "Domain 3: Connect to and consume Azure services",
+     "tasks": 0,
+     "los": [],
+     "minutes": 12,
+     "check": {
+      "src_words": 2397,
+      "page_words": 2437,
+      "src_tables": 6,
+      "tables": 6,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 6,
+      "sections": 6
+     },
+     "modules": [
+      "21"
+     ],
+     "domain": "",
+     "ref": "Module 21",
+     "tn": "Module 21",
+     "of": 30,
+     "module": "21"
+    },
+    {
+     "num": "22",
+     "slug": "22-azure-functions-serverless-apis-triggers-and-bindings",
+     "title": "Azure Functions: Serverless APIs, Triggers and Bindings",
+     "group": "Domain 3: Connect to and consume Azure services",
+     "tasks": 0,
+     "los": [],
+     "minutes": 12,
+     "check": {
+      "src_words": 2457,
+      "page_words": 2495,
+      "src_tables": 5,
+      "tables": 5,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 6,
+      "sections": 6
+     },
+     "modules": [
+      "22"
+     ],
+     "domain": "",
+     "ref": "Module 22",
+     "tn": "Module 22",
+     "of": 30,
+     "module": "22"
+    },
+    {
+     "num": "23",
+     "slug": "23-azure-functions-configure-and-deploy-function-apps",
+     "title": "Azure Functions: Configure and Deploy Function Apps",
+     "group": "Domain 3: Connect to and consume Azure services",
+     "tasks": 0,
+     "los": [],
+     "minutes": 12,
+     "check": {
+      "src_words": 2451,
+      "page_words": 2497,
+      "src_tables": 5,
+      "tables": 5,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 7,
+      "sections": 7
+     },
+     "modules": [
+      "23"
+     ],
+     "domain": "",
+     "ref": "Module 23",
+     "tn": "Module 23",
+     "of": 30,
+     "module": "23"
+    },
+    {
+     "num": "24",
+     "slug": "24-azure-key-vault-secrets-rotation-and-retrieval",
+     "title": "Azure Key Vault: Secrets, Rotation and Retrieval",
+     "group": "Domain 4: Secure, monitor and troubleshoot",
+     "tasks": 0,
+     "los": [],
+     "minutes": 12,
+     "check": {
+      "src_words": 2447,
+      "page_words": 2507,
+      "src_tables": 5,
+      "tables": 5,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 7,
+      "sections": 7
+     },
+     "modules": [
+      "24"
+     ],
+     "domain": "",
+     "ref": "Module 24",
+     "tn": "Module 24",
+     "of": 30,
+     "module": "24"
+    },
+    {
+     "num": "25",
+     "slug": "25-azure-app-configuration-store-and-retrieve-settings",
+     "title": "Azure App Configuration: Store and Retrieve Settings",
+     "group": "Domain 4: Secure, monitor and troubleshoot",
+     "tasks": 0,
+     "los": [],
+     "minutes": 11,
+     "check": {
+      "src_words": 2207,
+      "page_words": 2243,
+      "src_tables": 4,
+      "tables": 4,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 6,
+      "sections": 6
+     },
+     "modules": [
+      "25"
+     ],
+     "domain": "",
+     "ref": "Module 25",
+     "tn": "Module 25",
+     "of": 30,
+     "module": "25"
+    },
+    {
+     "num": "26",
+     "slug": "26-trace-distributed-systems-with-opentelemetry-sdks",
+     "title": "Trace Distributed Systems with OpenTelemetry SDKs",
+     "group": "Domain 4: Secure, monitor and troubleshoot",
+     "tasks": 0,
+     "los": [],
+     "minutes": 12,
+     "check": {
+      "src_words": 2598,
+      "page_words": 2637,
+      "src_tables": 4,
+      "tables": 4,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 7,
+      "sections": 7
+     },
+     "modules": [
+      "26"
+     ],
+     "domain": "",
+     "ref": "Module 26",
+     "tn": "Module 26",
+     "of": 30,
+     "module": "26"
+    },
+    {
+     "num": "27",
+     "slug": "27-write-kql-queries-to-analyze-logs-and-metrics",
+     "title": "Write KQL Queries to Analyze Logs and Metrics",
+     "group": "Domain 4: Secure, monitor and troubleshoot",
+     "tasks": 0,
+     "los": [],
+     "minutes": 12,
+     "check": {
+      "src_words": 2558,
+      "page_words": 2598,
+      "src_tables": 8,
+      "tables": 8,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 6,
+      "scenario": 6,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 7,
+      "sections": 7
+     },
+     "modules": [
+      "27"
+     ],
+     "domain": "",
+     "ref": "Module 27",
+     "tn": "Module 27",
+     "of": 30,
+     "module": "27"
+    },
+    {
+     "num": "28",
+     "slug": "28-review-and-practice-questions-domains-1-and-2-containers-and-data-services",
+     "title": "Review and Practice Questions: Domains 1 and 2 (containers and data services)",
+     "group": "Review and practice",
+     "tasks": 0,
+     "los": [],
+     "minutes": 12,
+     "check": {
+      "src_words": 2466,
+      "page_words": 2525,
+      "src_tables": 8,
+      "tables": 8,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 8,
+      "scenario": 8,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 6,
+      "sections": 6
+     },
+     "modules": [
+      "28"
+     ],
+     "domain": "",
+     "ref": "Module 28",
+     "tn": "Module 28",
+     "of": 30,
+     "module": "28"
+    },
+    {
+     "num": "29",
+     "slug": "29-review-and-practice-questions-domains-3-and-4-and-mixed-scenarios-exam-technique",
+     "title": "Review and Practice Questions: Domains 3 and 4 and Mixed Scenarios (exam technique)",
+     "group": "Review and practice",
+     "tasks": 0,
+     "los": [],
+     "minutes": 12,
+     "check": {
+      "src_words": 2491,
+      "page_words": 2532,
+      "src_tables": 4,
+      "tables": 4,
+      "src_images": 1,
+      "images": 1,
+      "src_scenario": 8,
+      "scenario": 8,
+      "src_recall": 6,
+      "recall": 6,
+      "src_sections": 6,
+      "sections": 6
+     },
+     "modules": [
+      "29"
+     ],
+     "domain": "",
+     "ref": "Module 29",
+     "tn": "Module 29",
+     "of": 30,
+     "module": "29"
     }
    ],
    "glossary": 0
