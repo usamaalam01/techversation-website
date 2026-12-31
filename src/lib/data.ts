@@ -8,7 +8,7 @@ export type NoteMeta = { num: string; slug: string; title: string; group: string
 export type Course = {
   slug: string; institute: string; short: string; name: string; title: string; accent: string; desc: string; audience: string; sources: string;
   kind: string; topic: string | null; playlist: string; cover: string; modules: Module[]; facts: { questions: string; time: string; passing: string; source: string; url: string } | null;
-  videos: number; seconds: number; notes: NoteMeta[] | null; glossary: number;
+  videos: number; seconds: number; notes: NoteMeta[] | null; glossary: number; pending?: boolean;
 };
 export type Institute = { id: string; name: string; full: string; mono: string; certs: string[]; soon?: string[]; hidden?: boolean };
 export type Soon = { slug: string; institute: string | null; short: string; name: string; kind: string; desc: string };

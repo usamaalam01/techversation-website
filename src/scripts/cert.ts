@@ -1,6 +1,6 @@
 import { getDone } from './common';
 
-const data: { slug: string; modules: { num: string; url: string }[] } = JSON.parse(document.getElementById('course-data')!.textContent!);
+const data: { slug: string; pending?: boolean; modules: { num: string; url: string }[] } = JSON.parse(document.getElementById('course-data')!.textContent!);
 
 // tabs, with the tab name in the address so a tab can be linked
 const tabs = Array.from(document.querySelectorAll<HTMLButtonElement>('#tabs .tab'));
@@ -10,7 +10,7 @@ function show(tab: string) {
   panels.forEach((p) => (p.hidden = p.id !== 'p-' + tab));
 }
 tabs.forEach((t) => t.addEventListener('click', () => { show(t.dataset.tab!); history.replaceState(null, '', '#' + t.dataset.tab); }));
-const fromHash = () => { const w = location.hash.slice(1); show(tabs.some((t) => t.dataset.tab === w) ? w : 'video'); };
+const fromHash = () => { const w = location.hash.slice(1); show(tabs.some((t) => t.dataset.tab === w) ? w : (data.pending ? 'notes' : 'video')); };
 fromHash();
 window.addEventListener('hashchange', fromHash);
 document.getElementById('to-notes')?.addEventListener('click', (e) => { e.preventDefault(); show('notes'); history.replaceState(null, '', '#notes'); document.getElementById('tabs')!.scrollIntoView({ behavior: 'smooth' }); });

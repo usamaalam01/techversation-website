@@ -156,7 +156,7 @@ COURSES = {
                   desc="All eight CISSP domains in 32 modules, from governance and risk to software security, with exam-style questions, diagrams and a review of each half of the outline.",
                   audience="Security practitioners and managers preparing for the CISSP exam who want the manager's point of view: risk first, then the control.",
                   sources="The official ISC2 CISSP exam outline."),
-    "ai200": dict(folder="AI-200", institute="microsoft", short="AI-200", name="Microsoft Azure AI Cloud Developer", title="AI-200 Exam Prep Masterclass", accent="c-ai200",
+    "ai200": dict(hold=True, folder="AI-200", institute="microsoft", short="AI-200", name="Microsoft Azure AI Cloud Developer", title="AI-200 Exam Prep Masterclass", accent="c-ai200",
                   desc="Developing AI cloud solutions on Azure in 30 modules: containers, Cosmos DB and PostgreSQL with vector search, Redis, Service Bus, Event Grid, Functions, Key Vault, App Configuration, OpenTelemetry and KQL.",
                   audience="Developers who build the back end of AI solutions on Azure. AI-200 replaces the retired AZ-204.",
                   sources="The official Microsoft AI-200 study guide."),
@@ -164,6 +164,31 @@ COURSES = {
                 desc="The hands-on Google Cloud exam in 29 modules: projects and billing, Compute Engine, GKE, Cloud Run, data products, storage, VPC networks and firewalls, monitoring and logging, IAM and service accounts.",
                 audience="IT staff and developers who deploy and operate solutions on Google Cloud and want to pass the Associate Cloud Engineer exam.",
                 sources="The official Google Cloud Associate Cloud Engineer exam guide."),
+    "psm1": dict(folder="PSM-I", institute="scrum-org", short="PSM I", name="Professional Scrum Master I", title="PSM I Exam Prep Masterclass", accent="c-psm1",
+                 desc="The Scrum exam in 20 modules: the Scrum Guide word by word, the three accountabilities, the five events, the artifacts and commitments, forecasting, product value, self-management, coaching and the traps the exam sets.",
+                 audience="Scrum Masters, Product Owners, Developers and managers who want to pass the PSM I exam and understand Scrum exactly as the Scrum Guide states it.",
+                 sources="The Scrum Guide and the Scrum.org Professional Scrum Master I focus areas."),
+    # pending=True: the study notes are published and the video course is "coming soon" (no upload_progress.json yet; the video parts are filled in later)
+    "pspo": dict(folder="PSPO-I", institute="scrum-org", pending=True, short="PSPO I", name="Professional Scrum Product Owner I", title="PSPO I Exam Prep Masterclass", accent="c-pspo",
+                 desc="The Product Owner exam in 20 modules: the Scrum Guide for Product Owners, stances and anti-patterns, vision and Product Goal, strategy, forecasting, ordering and refining the Product Backlog, discovery, Evidence-Based Management, stakeholders and the traps the exam sets.",
+                 audience="Product Owners, Product Managers, Scrum Masters and stakeholders who want to pass the PSPO I exam and manage products with agility.",
+                 sources="The Scrum Guide and the Scrum.org Professional Scrum Product Owner I focus areas."),
+    "cism": dict(folder="ISACA-CISM", institute="isaca", pending=True, short="CISM", name="ISACA Information Security Manager", title="CISM Exam Prep Masterclass", accent="c-cism",
+                 desc="All four CISM domains in 25 modules: governance, risk management, the security program and incident management, taught from the manager's point of view, with exam-style questions and two review modules.",
+                 audience="Security managers, aspiring security managers and auditors preparing for the CISM exam who want the business-first view: risk and business goals before the control.",
+                 sources="The official ISACA CISM exam content outline."),
+    "sc500": dict(folder="SC-500", institute="microsoft", pending=True, short="SC-500", name="Microsoft Cloud and AI Security Engineer", title="SC-500 Exam Prep Masterclass", accent="c-sc500",
+                  desc="Securing identity, storage, databases, networking, compute and AI workloads on Azure, and managing security posture with Defender for Cloud and Microsoft Sentinel, in 27 modules with exam-style questions.",
+                  audience="Security engineers and Azure administrators preparing for the SC-500 exam, and anyone who secures Azure and AI workloads.",
+                  sources="The official Microsoft SC-500 study guide and the Microsoft Learn documentation of each service."),
+    "cimp": dict(folder="IMI-CIMP", institute="imi", pending=True, short="CIMP", name="IMI Identity Management Professional", title="CIMP Exam Prep Masterclass", accent="c-cimp",
+                 desc="The ten Critical Risk Domains of the CIMP exam in 23 modules: threat management, project management, product selection, software and cloud security, IAM architecture and protocols, IoT and API security, AI, compliance and digital identity guidelines.",
+                 audience="Identity and access management practitioners, architects and project leads preparing for the Identity Management Institute CIMP exam.",
+                 sources="The public Identity Management Institute CIMP program pages and study guide contents, NIST digital identity guidelines and the standards they name."),
+    "cpmai": dict(folder="PMI-CPMAI", institute="pmi", pending=True, short="PMI-CPMAI", name="PMI Professional in Managing AI", title="PMI-CPMAI Exam Prep Masterclass", accent="c-cpmai",
+                  desc="Managing AI projects in 22 modules: the phased methodology, business needs and AI feasibility, data needs, model development and evaluation, operationalizing the solution and responsible, trustworthy AI, with exam-style questions.",
+                  audience="Project managers, product leaders and AI team leads preparing for the PMI-CPMAI exam.",
+                  sources="The official PMI-CPMAI exam content outline and PMI's public AI guidance."),
     "ai901": dict(folder="AI-901", institute="microsoft", short="AI-901", name="Microsoft Azure AI Fundamentals", title="AI-901 Exam Prep Masterclass", accent="c-ai901",
                   desc="AI concepts and building AI solutions with Microsoft Foundry: models, prompts, agents, text, speech, vision and information extraction.",
                   audience="Students, career changers and developers starting with AI on Azure who read basic Python. The retired AI-900 is replaced by this exam.",
@@ -182,7 +207,7 @@ COURSES = {
                   sources="Public laws, standards and frameworks, such as the NIST AI Risk Management Framework and ISO/IEC 42001, and the course's own running case."),
 }
 INSTITUTES = [
-    dict(id="pmi", name="PMI", full="Project Management Institute", mono="PMI", certs=["pmp"]),
+    dict(id="pmi", name="PMI", full="Project Management Institute", mono="PMI", certs=["pmp", "cpmai"]),
     dict(id="scrum-alliance", name="Scrum Alliance", full="Scrum Alliance", mono="SA", certs=["csm"]),
     dict(id="iapp", name="IAPP", full="International Association of Privacy Professionals", mono="IAPP", certs=["aigp"]),
     dict(id="linux-foundation", name="Linux Foundation", full="The Linux Foundation and CNCF", mono="LF", certs=["kcna", "cka", "ckad"]),
@@ -191,10 +216,13 @@ INSTITUTES = [
     dict(id="aws", name="AWS", full="Amazon Web Services", mono="AWS", certs=["clf", "aif", "saa", "dea", "dva"]),
     dict(id="anthropic", name="Anthropic", full="Anthropic Partner Academy", mono="ANT", certs=["ccar", "ccdv", "ccao", "ccarp"]),
     dict(id="comptia", name="CompTIA", full="CompTIA", mono="CT", certs=["sy0801", "netplus", "aplus"]),
-    dict(id="microsoft", name="Microsoft", full="Microsoft", mono="MS", certs=["az900", "ai901", "sc900", "az104", "sc200", "pl300", "ai200"]),
+    dict(id="microsoft", name="Microsoft", full="Microsoft", mono="MS", certs=["az900", "ai901", "sc900", "az104", "sc200", "pl300", "ai200", "sc500"]),
     dict(id="peoplecert", name="PeopleCert", full="PeopleCert (ITIL and PRINCE2)", mono="PC", certs=["itil", "prince2", "p2p"]),
     dict(id="isc2", name="ISC2", full="ISC2, the International Information System Security Certification Consortium", mono="ISC2", certs=["cc", "cissp"]),
     dict(id="google-cloud", name="Google Cloud", full="Google Cloud", mono="GC", certs=["cdl", "ace"]),
+    dict(id="scrum-org", name="Scrum.org", full="Scrum.org", mono="SO", certs=["psm1", "pspo"]),
+    dict(id="isaca", name="ISACA", full="ISACA", mono="ISACA", certs=["cism"]),
+    dict(id="imi", name="Identity Management Institute", full="Identity Management Institute", mono="IMI", certs=["cimp"]),
     dict(id="hashicorp", name="HashiCorp", full="HashiCorp, an IBM company", mono="HC", certs=["tf"]),
     dict(id="training", name="Training", full="Techversation training courses", mono="TV", certs=[], hidden=True),
 ]
@@ -223,6 +251,12 @@ FACTS = dict(
     cissp=dict(questions="100 to 150 (adaptive)", time="3 hours", passing="700 of 1,000", source="isc2.org", url="https://www.isc2.org/certifications/cissp"),
     ai200=dict(questions="Not published", time="120 min", passing="700 of 1,000", source="learn.microsoft.com", url="https://learn.microsoft.com/en-us/credentials/certifications/exams/ai-200/"),
     ace=dict(questions="About 50 to 60", time="About 2 hours", passing="Not published", source="cloud.google.com", url="https://cloud.google.com/learn/certification/cloud-engineer"),
+    psm1=dict(questions="80", time="60 minutes", passing="85 percent", source="scrum.org", url="https://www.scrum.org/professional-scrum-master-i-certification"),
+    pspo=dict(questions="80", time="60 minutes", passing="85 percent", source="scrum.org", url="https://www.scrum.org/professional-scrum-product-owner-i-certification"),
+    cism=dict(questions="150", time="See the exam page", passing="See the exam page", source="isaca.org", url="https://www.isaca.org/credentialing/cism"),
+    sc500=dict(questions="See the exam page", time="120 min", passing="700 of 1,000", source="learn.microsoft.com", url="https://learn.microsoft.com/en-us/credentials/certifications/cloud-and-ai-security-engineer-associate/"),
+    cimp=dict(questions="100", time="See the exam page", passing="70 correct (70%)", source="identitymanagementinstitute.org", url="https://identitymanagementinstitute.org/cimp-program-overview/"),
+    cpmai=dict(questions="120 (100 scored)", time="160 min", passing="Not published", source="pmi.org", url="https://www.pmi.org/certifications"),
     aplus=dict(questions="Up to 90 per exam", time="90 min per exam", passing="675 (Core 1) and 700 (Core 2) of 900", source="comptia.org", url="https://www.comptia.org/en-us/certifications/a/"),
     netplus=dict(questions="Up to 90", time="90 min", passing="720 of 900", source="comptia.org", url="https://www.comptia.org/en-us/certifications/network/"),
     itil=dict(questions="40", time="60 min", passing="26 of 40 (65%)", source="peoplecert.org", url="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-5-foundation-version-50-4154"),
@@ -293,6 +327,17 @@ def cdmp_thumb(num):
     n = lambda f: int(re.search(r"\((\d+)\)", f.name).group(1))
     fs = sorted(d.glob("ChatGPT Image Jun 21, 2026, 01_02_*.png"), key=n) + sorted(d.glob("ChatGPT Image Jun 21, 2026, 01_06_*.png"), key=n)
     return fs[int(num)]
+
+
+def build_pending_course(slug, c):
+    """A course whose study notes are published before its videos: no modules, no playlist, a cover only."""
+    folder = OC / c["folder"]
+    cover = f"img/covers/{slug}.jpg"
+    src = folder / "thumbnails" / "covers" / f"{c['folder']}-cover.png"
+    (PUB / cover).parent.mkdir(parents=True, exist_ok=True)
+    Image.open(src).convert("RGB").resize((960, 540), Image.LANCZOS).save(PUB / cover, "JPEG", quality=82, optimize=True)
+    return dict(kind="certification", topic=None, slug=slug, institute=c["institute"], short=c["short"], name=c["name"], title=c["title"], accent=c["accent"], desc=c["desc"], audience=c["audience"],
+                sources=c["sources"], playlist="", pending=True, cover=cover, modules=[], facts=FACTS.get(slug), videos=0, seconds=0), []
 
 
 def build_course(slug, c):
@@ -464,6 +509,31 @@ NOTES = {
                         ("Section 2: Planning and implementing a cloud solution (30%)", {"%02d" % i for i in range(4, 17)}),
                         ("Section 3: Ensuring the successful operation of a cloud solution (30%)", {"%02d" % i for i in range(17, 25)}),
                         ("Section 4: Configuring access and security (20%)", {"25", "26"}), ("Review and practice", {"27", "28"})]),
+    "psm1": dict(root=OC / "PSM-I" / "study-notes", glob="Module_*.md", qa=True, header="bold", kind="Module", link_word="Module",
+                 groups=[("Start here", {"00"}), ("Focus Area 1: Understanding and applying the Scrum framework", {"%02d" % i for i in list(range(1, 11)) + [12, 13]}),
+                         ("Focus Area 1 and 3: Product Backlog and its management", {"11"}), ("Focus Area 3: Managing products with agility", {"14", "15"}),
+                         ("Focus Area 2: Developing people and teams", {"16", "17"}), ("Review and practice", {"18", "19"})]),
+    "pspo": dict(root=OC / "PSPO-I" / "study-notes", glob="Module_*.md", qa=True, header="bold", kind="Module", link_word="Module",
+                 groups=[("Start here", {"00"}), ("Focus Area 1: Understanding and applying the Scrum framework", {"01", "02", "03", "04"}),
+                         ("Focus Area 3: Managing products with agility", {"%02d" % i for i in range(5, 14)}),
+                         ("Focus Area 1: The Sprint and the Increment", {"14", "15", "17"}), ("Focus Area 2: Developing people and teams", {"16"}), ("Review and practice", {"18", "19"})]),
+    "cism": dict(root=OC / "ISACA-CISM" / "study-notes", glob="Module_*.md", qa=True, header="bold", kind="Module", link_word="Module",
+                 groups=[("Start here", {"00"}), ("Domain 1: Information Security Governance (18%)", {"01", "02", "03"}), ("Domain 2: Information Security Risk Management (20%)", {"04", "05", "06"}),
+                         ("Domain 3: Information Security Program (33%)", {"%02d" % i for i in range(7, 17)}), ("Domain 4: Incident Management (29%)", {"%02d" % i for i in range(17, 23)}),
+                         ("Review and practice exams", {"23", "24"})]),
+    "sc500": dict(root=OC / "SC-500" / "study-notes", glob="Module_*.md", qa=True, header="bold", kind="Module", link_word="Module",
+                  groups=[("Start here", {"00"}), ("Section 1: Manage identity, access, and governance (20-25%)", {"%02d" % i for i in range(1, 7)}),
+                          ("Section 2: Secure storage, databases, and networking (25-30%)", {"%02d" % i for i in range(7, 12)}), ("Section 3: Secure compute (20-25%)", {"%02d" % i for i in range(12, 20)}),
+                          ("Section 4: Manage and monitor security posture (20-25%)", {"%02d" % i for i in range(20, 25)}), ("Review and practice questions", {"25", "26"})]),
+    "cimp": dict(root=OC / "IMI-CIMP" / "study-notes", glob="Module_*.md", qa=True, header="bold", kind="Module", link_word="Module",
+                 groups=[("Start here", {"00", "01"}), ("CRD 1: Threat Management", {"02", "03", "04"}), ("CRD 2: Project Management", {"05", "06"}),
+                         ("CRD 3: Product Selection and Implementation", {"07", "08"}), ("CRD 4: Software Security", {"09", "10"}), ("CRD 5: Cloud Security", {"11", "12"}),
+                         ("CRD 6: IAM Architecture, Protocols and Standards", {"13", "14"}), ("CRD 7: IoT and API Security", {"15", "16"}), ("CRD 8: Artificial Intelligence and Machine Learning", {"17"}),
+                         ("CRD 9: Compliance Assurance", {"18"}), ("CRD 10: Digital Identity Guidelines", {"19", "20"}), ("Review and practice exams", {"21", "22"})]),
+    "cpmai": dict(root=OC / "PMI-CPMAI" / "study-notes", glob="Module_*.md", qa=True, header="bold", kind="Module", link_word="Module",
+                  groups=[("Start here", {"00", "01"}), ("Domain II: Identify Business Needs and Solutions (26%)", {"02", "03", "04", "05", "06"}), ("Domain III: Identify Data Needs (26%)", {"07", "08", "09", "10"}),
+                          ("Domain IV: Manage AI Model Development and Evaluation (16%)", {"11", "12", "13"}), ("Domain V: Operationalize AI Solution (17%)", {"14", "15", "16"}),
+                          ("Domain I: Support Responsible and Trustworthy AI Efforts (15%)", {"17", "18", "19"}), ("Review and practice exams", {"20", "21"})]),
     "aplus": dict(root=OC / "APlus" / "study-notes", glob="Module_*.md", qa=True, header="bold", kind="Module", link_word="Module",
                   groups=[("Start here", {"00"}), ("Core 1: Mobile devices (13%)", {"01", "02"}), ("Core 1: Networking (23%)", {"03", "04", "05", "06"}),
                           ("Core 1: Hardware (25%)", {"07", "08", "09", "10"}), ("Core 1: Virtualization and cloud computing (11%)", {"11"}),
@@ -570,6 +640,19 @@ def main():
     site = dict(institutes=INSTITUTES, soon=SOON, courses=[])
     allwarn = []
     for slug, c in COURSES.items():
+        if c.get("hold"):      # uploaded, but the YouTube step (titles, covers, readback) is not finished: not published yet
+            print(f"{slug}: held back")
+            continue
+        if c.get("pending") and not (OC / c["folder"] / "upload_progress.json").exists():
+            if not (OC / c["folder"] / "thumbnails" / "covers" / f"{c['folder']}-cover.png").exists() or not (NOTES[slug]["root"]).exists():
+                print(f"{slug}: skipped (pending course without a cover or study notes yet)")
+                continue
+            course, warns = build_pending_course(slug, c)
+            notes = build_notes(NOTES[slug], slug, c["institute"], [], DATA, PUB)
+            course["notes"], course["glossary"] = notes, 0
+            site["courses"].append(course)
+            print(f"{slug}: PENDING videos, notes {len(notes) if notes else 0}")
+            continue
         if not (OC / c["folder"] / "upload_progress.json").exists():
             print(f"{slug}: skipped (no uploaded videos yet)")
             continue

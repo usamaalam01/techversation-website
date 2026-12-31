@@ -9,8 +9,8 @@ const { course: c, wide = false } = Astro.props;
     <div class="kicker">{c.kind === 'training' ? `Training · ${c.topic}` : inst(c.institute).name}</div>
     <h3>{c.title}</h3>
     <p class="desc">{c.desc}</p>
-    <div class="badges"><span class="badge accent">Video course</span>{c.notes ? <span class="badge">Study notes</span> : <span class="badge">Notes later</span>}</div>
-    <div class="meta"><span>{c.modules.length} modules</span><span>{c.videos} videos</span><span>{hm(c.seconds)}</span></div>
+    <div class="badges">{c.pending ? <span class="badge accent">Study notes</span> : <span class="badge accent">Video course</span>}{c.pending ? <span class="badge">Videos soon</span> : c.notes ? <span class="badge">Study notes</span> : <span class="badge">Notes later</span>}</div>
+    <div class="meta">{c.pending ? <><span>{c.notes?.length ?? 0} study notes</span><span>Videos coming soon</span></> : <><span>{c.modules.length} modules</span><span>{c.videos} videos</span><span>{hm(c.seconds)}</span></>}</div>
     <div class="resume" data-resume={c.slug} hidden></div>
   </div>
 </a>

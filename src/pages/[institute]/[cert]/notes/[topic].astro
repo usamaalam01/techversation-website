@@ -67,7 +67,7 @@ const legal: Record<string, string> = {
         <dl class="glance" data-pagefind-ignore>
           {cells.map(([k, v]) => <div><dt>{k}</dt><dd class={k === kind ? 'mono' : ''}>{v}</dd></div>)}
           <div><dt>Read time</dt><dd class="mono">{n.minutes} min<br /><span class="muted" style="font-weight:400;font-family:var(--font-body)">{after}</span></dd></div>
-          <div><dt>Watch</dt><dd>{mod ? <a href={moduleUrl(c, mod)}>Module {mod.num} · {mmss(mod.seconds)}</a> : '—'}<br />{mod && <span class="muted" style="font-weight:400">{mod.title}</span>}</dd></div>
+          <div><dt>Watch</dt><dd>{mod ? <a href={moduleUrl(c, mod)}>Module {mod.num} · {mmss(mod.seconds)}</a> : (c.pending ? 'Video coming soon' : '—')}<br />{mod && <span class="muted" style="font-weight:400">{mod.title}</span>}</dd></div>
         </dl>
 
         {header.length > 0 && (

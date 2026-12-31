@@ -17,17 +17,18 @@ const domains: Record<string, typeof c.notes> = {};
 (c.notes ?? []).forEach((n) => { (domains[n.domain || 'Other'] ??= []).push(n); });
 const byDomain = (c.notes ?? []).some((n) => n.domain);
 const first = c.modules[0];
+const pending = !!c.pending;
 const training = c.kind === 'training';
 const unit = c.slug === 'cdmp' ? 'chapters' : c.slug === 'togaf' ? 'weekly guides' : ['kcna', 'aigp', 'clf', 'aif', 'saa', 'dea'].includes(c.slug) ? 'modules' : 'topics';
 const ld = {
   '@context': 'https://schema.org', '@type': 'Course', name: c.title, description: c.desc,
   provider: { '@type': 'Organization', name: 'Techversation', url: Astro.site?.href },
   educationalLevel: 'Exam preparation', inLanguage: 'en', isAccessibleForFree: true,
-  hasCourseInstance: { '@type': 'CourseInstance', courseMode: 'online', courseWorkload: `PT${Math.round(c.seconds / 60)}M` },
+  hasCourseInstance: { '@type': 'CourseInstance', courseMode: 'online', ...(pending ? {} : { courseWorkload: `PT${Math.round(c.seconds / 60)}M` }) },
 };
 const modData = c.modules.map((m) => ({ num: m.num, url: moduleUrl(c, m) }));
 ---
-<Base title={`${c.title}: ${c.name} exam prep`} description={`${c.desc} ${c.modules.length} modules, ${c.videos} video lectures, free.`} image={u(c.cover)} accent={c.accent} page="cert">
+<Base title={`${c.title}: ${c.name} exam prep`} description={pending ? `${c.desc} ${c.notes?.length ?? 0} study notes, free. The video lectures are coming soon.` : `${c.desc} ${c.modules.length} modules, ${c.videos} video lectures, free.`} image={u(c.cover)} accent={c.accent} page="cert">
   <script type="application/ld+json" slot="head" set:html={JSON.stringify(ld)} />
   <main id="main" class="wrap" data-pagefind-body>
     <span hidden data-pagefind-filter="type[data-v]" data-v="Course"></span>
@@ -41,15 +42,21 @@ const modData = c.modules.map((m) => ({ num: m.num, url: moduleUrl(c, m) }));
         <h1 data-pagefind-meta="title">{c.title}</h1>
         <p class="lede">{c.desc}</p>
         <div class="badges">
-          <span class="badge accent">Free</span><span class="badge">{c.modules.length} modules</span><span class="badge">{c.videos} videos</span><span class="badge">{hm(c.seconds)}</span>
-          {c.notes && <span class="badge">Study notes</span>}
+          <span class="badge accent">Free</span>
+          {pending ? <><span class="badge">{c.notes?.length ?? 0} study notes</span><span class="badge">Videos coming soon</span></> : <><span class="badge">{c.modules.length} modules</span><span class="badge">{c.videos} videos</span><span class="badge">{hm(c.seconds)}</span>{c.notes && <span class="badge">Study notes</span>}</>}
         </div>
         <div class="actions">
-          <a class="btn btn-primary btn-lg" id="go" href={moduleUrl(c, first)}>Start with Module {first.num} <Icon name="arrow" size={16} /></a>
-          {c.notes && <a class="btn btn-ghost btn-lg" href={courseUrl(c) + '#notes'} id="to-notes">Read the {c.slug === 'togaf' ? 'weekly study guides' : 'study notes'}</a>}
-          <a class="btn btn-ghost btn-lg" href={playlistUrl(c)} target="_blank" rel="noopener">Watch the playlist on YouTube</a>
+          {pending ? (
+            c.notes && <a class="btn btn-primary btn-lg" href={notesUrl(c, c.notes[0])} id="go">Start reading the study notes <Icon name="arrow" size={16} /></a>
+          ) : (
+            <>
+              <a class="btn btn-primary btn-lg" id="go" href={moduleUrl(c, first)}>Start with Module {first.num} <Icon name="arrow" size={16} /></a>
+              {c.notes && <a class="btn btn-ghost btn-lg" href={courseUrl(c) + '#notes'} id="to-notes">Read the {c.slug === 'togaf' ? 'weekly study guides' : 'study notes'}</a>}
+              <a class="btn btn-ghost btn-lg" href={playlistUrl(c)} target="_blank" rel="noopener">Watch the playlist on YouTube</a>
+            </>
+          )}
         </div>
-        <div class="progress-line"><div class="bar-track"><div class="bar-fill" id="bar"></div></div><span id="pcount">Your progress is saved in this browser.</span></div>
+        {!pending && <div class="progress-line"><div class="bar-track"><div class="bar-fill" id="bar"></div></div><span id="pcount">Your progress is saved in this browser.</span></div>}
       </div>
       <aside class="ticket" aria-label={training ? 'Course facts' : 'Exam facts'}>
         <div class="ticket-top"><b>{training ? 'Course facts' : 'Exam facts'}</b><span class="badge accent">{c.short}</span></div>
@@ -78,14 +85,15 @@ const modData = c.modules.map((m) => ({ num: m.num, url: moduleUrl(c, m) }));
 
     <section aria-label="Course content">
       <div class="tabs" id="tabs" role="tablist" data-pagefind-ignore>
-        <button class="tab" role="tab" id="t-video" aria-controls="p-video" data-tab="video" aria-selected="true">Video course <span class="count">{c.modules.length}</span></button>
-        <button class="tab" role="tab" id="t-notes" aria-controls="p-notes" data-tab="notes" aria-selected="false">Study notes {c.notes && <span class="count">{c.notes.length}</span>}</button>
+        {pending ? <button class="tab" role="tab" id="t-video" aria-controls="p-video" data-tab="video" aria-selected="false">Video course <span class="count">soon</span></button> : <button class="tab" role="tab" id="t-video" aria-controls="p-video" data-tab="video" aria-selected="true">Video course <span class="count">{c.modules.length}</span></button>}
+        <button class="tab" role="tab" id="t-notes" aria-controls="p-notes" data-tab="notes" aria-selected={pending ? 'true' : 'false'}>Study notes {c.notes && <span class="count">{c.notes.length}</span>}</button>
         <button class="tab" role="tab" id="t-gloss" aria-controls="p-gloss" data-tab="gloss" aria-selected="false">Glossary {gl && <span class="count">{gl.terms.length}</span>}</button>
         <button class="tab" role="tab" id="t-dl" aria-controls="p-dl" data-tab="dl" aria-selected="false">Downloads</button>
         <button class="tab" role="tab" id="t-plan" aria-controls="p-plan" data-tab="plan" aria-selected="false">Study plan</button>
       </div>
 
-      <div class="tabpanel" id="p-video" role="tabpanel" aria-labelledby="t-video">
+      <div class="tabpanel" id="p-video" role="tabpanel" aria-labelledby="t-video" hidden={pending}>
+        {pending && <div class="empty"><b>The {c.short} video lectures are coming soon</b><span>The study notes are ready to read now. Subscribe to the channel to be told when the first lecture goes up.</span></div>}
         <div class="mods">
           {c.modules.map((m) => (
             <a class="mod" href={moduleUrl(c, m)} data-num={m.num}>
@@ -98,7 +106,7 @@ const modData = c.modules.map((m) => ({ num: m.num, url: moduleUrl(c, m) }));
         </div>
       </div>
 
-      <div class="tabpanel" id="p-notes" role="tabpanel" aria-labelledby="t-notes" hidden>
+      <div class="tabpanel" id="p-notes" role="tabpanel" aria-labelledby="t-notes" hidden={!pending}>
         {c.notes ? (
           <>
             <div class="notes-tools">
@@ -177,6 +185,6 @@ const modData = c.modules.map((m) => ({ num: m.num, url: moduleUrl(c, m) }));
       <div><h3>About this course</h3><p>{training ? 'Made by Techversation, with its own examples and a running case. It teaches the topics in its own words.' : `Made by Techversation. It is independent: not affiliated with or endorsed by ${i.name}. It teaches the exam topics in its own words and does not reproduce exam questions.`}</p></div>
     </section>
   </main>
-  <script type="application/json" id="course-data" set:html={JSON.stringify({ slug: c.slug, modules: modData })} />
+  <script type="application/json" id="course-data" set:html={JSON.stringify({ slug: c.slug, pending, modules: modData })} />
   <script>import '../../../scripts/cert.ts';</script>
 </Base>
