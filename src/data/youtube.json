@@ -28281,6 +28281,5618 @@
    ]
   ]
  },
+ "whXR7uSgZNA": {
+  "course": "ace",
+  "key": "20-Managing-Cloud-Storage-Lifecycle-and-CMEK-part-1",
+  "title": "ACE Exam Prep Module 20 Part 1 of 2: Managing and Securing Cloud Storage Objects | ACE",
+  "seconds": 624,
+  "published": "2026-12-31T08:21:32Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Managing and securing objects"
+   ],
+   [
+    85,
+    "Managing and securing objects, continued"
+   ],
+   [
+    95,
+    "Managing and securing objects, continued"
+   ],
+   [
+    109,
+    "Managing and securing objects, continued"
+   ],
+   [
+    161,
+    "Managing and securing objects, continued"
+   ],
+   [
+    205,
+    "Managing and securing objects, continued"
+   ],
+   [
+    234,
+    "Managing and securing objects, continued"
+   ],
+   [
+    278,
+    "Object lifecycle management"
+   ],
+   [
+    328,
+    "Object lifecycle management, continued"
+   ],
+   [
+    355,
+    "Object lifecycle management, continued"
+   ],
+   [
+    377,
+    "Object lifecycle management, continued"
+   ],
+   [
+    414,
+    "Object lifecycle management, continued"
+   ],
+   [
+    441,
+    "Object lifecycle management, continued"
+   ],
+   [
+    473,
+    "Estimating storage costs"
+   ],
+   [
+    525,
+    "Estimating storage costs, continued"
+   ],
+   [
+    566,
+    "Estimating storage costs, continued"
+   ]
+  ]
+ },
+ "bRwXBhZ9aP4": {
+  "course": "ace",
+  "key": "20-Managing-Cloud-Storage-Lifecycle-and-CMEK-part-2",
+  "title": "ACE Exam Prep Module 20 Part 2 of 2: Lifecycle Rules, Costs and CMEK | Associate Cloud Engineer",
+  "seconds": 589,
+  "published": "2026-12-31T08:21:36Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Customer-managed encryption keys (CMEK)"
+   ],
+   [
+    30,
+    "Customer-managed encryption keys (CMEK), continued"
+   ],
+   [
+    74,
+    "Customer-managed encryption keys (CMEK), continued"
+   ],
+   [
+    88,
+    "Customer-managed encryption keys (CMEK), continued"
+   ],
+   [
+    125,
+    "Customer-managed encryption keys (CMEK), continued"
+   ]
+  ]
+ },
+ "YX7mFKDlRg0": {
+  "course": "ace",
+  "key": "21-Managing-Databases-Backups-and-Jobs-part-1",
+  "title": "ACE Exam Prep Module 21 Part 1 of 2: Querying Data in Each Database Product | ACE",
+  "seconds": 674,
+  "published": "2026-12-31T08:22:04Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Querying data in each database product"
+   ],
+   [
+    89,
+    "Querying data in each database product, continued"
+   ],
+   [
+    100,
+    "Querying data in each database product, continued"
+   ],
+   [
+    150,
+    "Querying data in each database product, continued"
+   ],
+   [
+    175,
+    "Querying data in each database product, continued"
+   ],
+   [
+    201,
+    "Querying data in each database product, continued"
+   ],
+   [
+    227,
+    "Querying data in each database product, continued"
+   ],
+   [
+    257,
+    "Querying data in each database product, continued"
+   ],
+   [
+    281,
+    "Querying data in each database product, continued"
+   ],
+   [
+    325,
+    "Backing up and restoring database instances"
+   ],
+   [
+    347,
+    "Backing up and restoring database instances, continued"
+   ],
+   [
+    396,
+    "Backing up and restoring database instances, continued"
+   ],
+   [
+    431,
+    "Backing up and restoring database instances, continued"
+   ],
+   [
+    444,
+    "Backing up and restoring database instances, continued"
+   ],
+   [
+    474,
+    "Backing up and restoring database instances, continued"
+   ],
+   [
+    511,
+    "Backing up and restoring database instances, continued"
+   ],
+   [
+    525,
+    "Backing up and restoring database instances, continued"
+   ],
+   [
+    557,
+    "Backing up and restoring database instances, continued"
+   ],
+   [
+    571,
+    "Backing up and restoring database instances, continued"
+   ],
+   [
+    615,
+    "Reviewing job status: BigQuery and Dataflow"
+   ],
+   [
+    659,
+    "Reviewing job status: BigQuery and Dataflow, continued"
+   ]
+  ]
+ },
+ "8peY1GxBgF4": {
+  "course": "ace",
+  "key": "21-Managing-Databases-Backups-and-Jobs-part-2",
+  "title": "ACE Exam Prep Module 21 Part 2 of 2: Backups, Restores and Job Status | Associate Cloud Engineer",
+  "seconds": 721,
+  "published": "2026-12-31T08:22:35Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Reviewing job status: BigQuery and Dataflow, continued"
+   ],
+   [
+    40,
+    "Reviewing job status: BigQuery and Dataflow, continued"
+   ],
+   [
+    69,
+    "Reviewing job status: BigQuery and Dataflow, continued"
+   ],
+   [
+    105,
+    "Database Center"
+   ],
+   [
+    149,
+    "Database Center, continued"
+   ],
+   [
+    183,
+    "Database Center, continued"
+   ],
+   [
+    235,
+    "Putting it together: which answer fits"
+   ]
+  ]
+ },
+ "Zx1fmIDP1gI": {
+  "course": "ace",
+  "key": "22-Managing-Networks-Routes-DNS-and-NAT-part-1",
+  "title": "ACE Exam Prep Module 22 Part 1 of 2: Day-Two Networking: Subnets, IPs and Routes | ACE",
+  "seconds": 680,
+  "published": "2026-12-31T08:22:50Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Day-two networking at a glance"
+   ],
+   [
+    102,
+    "Day-two networking at a glance, continued"
+   ],
+   [
+    114,
+    "Day-two networking at a glance, continued"
+   ],
+   [
+    176,
+    "Resizing a subnet's IPv4 range"
+   ],
+   [
+    199,
+    "Resizing a subnet's IPv4 range, continued"
+   ],
+   [
+    213,
+    "Resizing a subnet's IPv4 range, continued"
+   ],
+   [
+    257,
+    "Resizing a subnet's IPv4 range, continued"
+   ],
+   [
+    281,
+    "Reserving static IP addresses"
+   ],
+   [
+    330,
+    "Reserving static IP addresses, continued"
+   ],
+   [
+    343,
+    "Reserving static IP addresses, continued"
+   ],
+   [
+    376,
+    "Reserving static IP addresses, continued"
+   ],
+   [
+    407,
+    "Custom static routes"
+   ],
+   [
+    433,
+    "Custom static routes, continued"
+   ],
+   [
+    446,
+    "Custom static routes, continued"
+   ],
+   [
+    501,
+    "Custom static routes, continued"
+   ],
+   [
+    534,
+    "Cloud DNS"
+   ],
+   [
+    586,
+    "Cloud DNS, continued"
+   ],
+   [
+    598,
+    "Cloud DNS, continued"
+   ],
+   [
+    647,
+    "Cloud NAT"
+   ],
+   [
+    668,
+    "Cloud NAT, continued"
+   ]
+  ]
+ },
+ "CmIim7DmcI0": {
+  "course": "ace",
+  "key": "22-Managing-Networks-Routes-DNS-and-NAT-part-2",
+  "title": "ACE Exam Prep Module 22 Part 2 of 2: Cloud DNS and Cloud NAT | Associate Cloud Engineer",
+  "seconds": 682,
+  "published": "2026-12-31T08:23:20Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Cloud NAT, continued"
+   ],
+   [
+    32,
+    "Cloud NAT, continued"
+   ],
+   [
+    72,
+    "Managing VPC firewall rules and Cloud NGFW policies"
+   ],
+   [
+    105,
+    "Managing VPC firewall rules and Cloud NGFW policies, continued"
+   ],
+   [
+    121,
+    "Managing VPC firewall rules and Cloud NGFW policies, continued"
+   ],
+   [
+    163,
+    "Managing VPC firewall rules and Cloud NGFW policies, continued"
+   ],
+   [
+    202,
+    "Managing VPC firewall rules and Cloud NGFW policies, continued"
+   ]
+  ]
+ },
+ "9yLGeDvmO6M": {
+  "course": "ace",
+  "key": "23-Cloud-Monitoring-Alerts-and-Ops-Agent-part-1",
+  "title": "ACE Exam Prep Module 23 Part 1 of 2: How Cloud Monitoring Fits Together | Associate Cloud Engineer",
+  "seconds": 649,
+  "published": "2026-12-31T08:23:39Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "How Cloud Monitoring fits together"
+   ],
+   [
+    106,
+    "How Cloud Monitoring fits together, continued"
+   ],
+   [
+    128,
+    "How Cloud Monitoring fits together, continued"
+   ],
+   [
+    155,
+    "Alerting policies"
+   ],
+   [
+    204,
+    "Alerting policies, continued"
+   ],
+   [
+    241,
+    "Alerting policies, continued"
+   ],
+   [
+    253,
+    "Alerting policies, continued"
+   ],
+   [
+    277,
+    "Alerting policies, continued"
+   ],
+   [
+    324,
+    "Custom metrics"
+   ],
+   [
+    367,
+    "Custom metrics, continued"
+   ],
+   [
+    412,
+    "Custom metrics, continued"
+   ],
+   [
+    424,
+    "Custom metrics, continued"
+   ],
+   [
+    448,
+    "Ops Agent"
+   ],
+   [
+    492,
+    "Ops Agent, continued"
+   ],
+   [
+    514,
+    "Ops Agent, continued"
+   ],
+   [
+    557,
+    "Ops Agent, continued"
+   ],
+   [
+    569,
+    "Ops Agent, continued"
+   ],
+   [
+    596,
+    "Managed Service for Prometheus"
+   ],
+   [
+    626,
+    "Managed Service for Prometheus, continued"
+   ]
+  ]
+ },
+ "Oxiuqxrk7O4": {
+  "course": "ace",
+  "key": "23-Cloud-Monitoring-Alerts-and-Ops-Agent-part-2",
+  "title": "ACE Exam Prep Module 23 Part 2 of 2: Ops Agent, Prometheus and Service Health | ACE",
+  "seconds": 696,
+  "published": "2026-12-31T08:24:05Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Managed Service for Prometheus, continued"
+   ],
+   [
+    13,
+    "Managed Service for Prometheus, continued"
+   ],
+   [
+    33,
+    "Managed Service for Prometheus, continued"
+   ],
+   [
+    70,
+    "Service health, Gemini, Active Assist and Cloud Hub"
+   ],
+   [
+    115,
+    "Service health, Gemini, Active Assist and Cloud Hub, continued"
+   ],
+   [
+    159,
+    "Service health, Gemini, Active Assist and Cloud Hub, continued"
+   ],
+   [
+    195,
+    "Service health, Gemini, Active Assist and Cloud Hub, continued"
+   ],
+   [
+    226,
+    "Service health, Gemini, Active Assist and Cloud Hub, continued"
+   ]
+  ]
+ },
+ "irFqKD4pw8o": {
+  "course": "ace",
+  "key": "24-Cloud-Logging-Audit-Logs-and-Routers-part-1",
+  "title": "ACE Exam Prep Module 24 Part 1 of 2: The Cloud Logging Pipeline and Audit Logs | ACE",
+  "seconds": 680,
+  "published": "2026-12-31T08:24:29Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "The Cloud Logging pipeline"
+   ],
+   [
+    118,
+    "The Cloud Logging pipeline, continued"
+   ],
+   [
+    133,
+    "The Cloud Logging pipeline, continued"
+   ],
+   [
+    155,
+    "Configuring audit logs, flow logs and firewall logs"
+   ],
+   [
+    205,
+    "Configuring audit logs, flow logs and firewall logs, continued"
+   ],
+   [
+    229,
+    "Configuring audit logs, flow logs and firewall logs, continued"
+   ],
+   [
+    243,
+    "Configuring audit logs, flow logs and firewall logs, continued"
+   ],
+   [
+    288,
+    "Configuring audit logs, flow logs and firewall logs, continued"
+   ],
+   [
+    302,
+    "Configuring audit logs, flow logs and firewall logs, continued"
+   ],
+   [
+    354,
+    "Exporting logs with sinks"
+   ],
+   [
+    416,
+    "Exporting logs with sinks, continued"
+   ],
+   [
+    429,
+    "Exporting logs with sinks, continued"
+   ],
+   [
+    470,
+    "Exporting logs with sinks, continued"
+   ],
+   [
+    513,
+    "Log buckets, Log Analytics and the router"
+   ],
+   [
+    546,
+    "Log buckets, Log Analytics and the router, continued"
+   ],
+   [
+    578,
+    "Log buckets, Log Analytics and the router, continued"
+   ],
+   [
+    591,
+    "Log buckets, Log Analytics and the router, continued"
+   ],
+   [
+    606,
+    "Log buckets, Log Analytics and the router, continued"
+   ],
+   [
+    638,
+    "Log buckets, Log Analytics and the router, continued"
+   ]
+  ]
+ },
+ "A8RTnZPxoCM": {
+  "course": "ace",
+  "key": "24-Cloud-Logging-Audit-Logs-and-Routers-part-2",
+  "title": "ACE Exam Prep Module 24 Part 2 of 2: Log Buckets, Routers, Filters and Diagnostics | ACE",
+  "seconds": 717,
+  "published": "2026-12-31T08:24:53Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Viewing, filtering and reading log entries"
+   ],
+   [
+    26,
+    "Viewing, filtering and reading log entries, continued"
+   ],
+   [
+    72,
+    "Viewing, filtering and reading log entries, continued"
+   ],
+   [
+    86,
+    "Viewing, filtering and reading log entries, continued"
+   ],
+   [
+    133,
+    "Viewing, filtering and reading log entries, continued"
+   ],
+   [
+    162,
+    "Diagnostic tools: Trace, Profiler, Query Insights and index advisor"
+   ],
+   [
+    206,
+    "Diagnostic tools: Trace, Profiler, Query Insights and index advisor, continued"
+   ],
+   [
+    232,
+    "Diagnostic tools: Trace, Profiler, Query Insights and index advisor, continued"
+   ],
+   [
+    270,
+    "Diagnostic tools: Trace, Profiler, Query Insights and index advisor, continued"
+   ]
+  ]
+ },
+ "Dl3Ta66JZMw": {
+  "course": "ace",
+  "key": "25-IAM-Policies-Inheritance-and-Roles-part-1",
+  "title": "ACE Exam Prep Module 25 Part 1 of 2: The IAM Model: Who, Which Role, Which Resource | ACE",
+  "seconds": 642,
+  "published": "2026-12-31T08:25:14Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "The IAM model: who, can do what, on which resource"
+   ],
+   [
+    104,
+    "The IAM model: who, can do what, on which resource, continued"
+   ],
+   [
+    127,
+    "The IAM model: who, can do what, on which resource, continued"
+   ],
+   [
+    143,
+    "The IAM model: who, can do what, on which resource, continued"
+   ],
+   [
+    182,
+    "Viewing and creating IAM policies (4.1.1)"
+   ],
+   [
+    206,
+    "Viewing and creating IAM policies (4.1.1), continued"
+   ],
+   [
+    247,
+    "The policy file"
+   ],
+   [
+    268,
+    "The policy file, continued"
+   ],
+   [
+    309,
+    "The policy file, continued"
+   ],
+   [
+    365,
+    "Attaching roles and inheritance (4.1.2)"
+   ],
+   [
+    388,
+    "Attaching roles and inheritance (4.1.2), continued"
+   ],
+   [
+    436,
+    "Attaching roles and inheritance (4.1.2), continued"
+   ],
+   [
+    472,
+    "Attaching roles and inheritance (4.1.2), continued"
+   ],
+   [
+    505,
+    "Attaching roles and inheritance (4.1.2), continued"
+   ],
+   [
+    519,
+    "Attaching roles and inheritance (4.1.2), continued"
+   ],
+   [
+    556,
+    "Role types and custom roles (4.1.3)"
+   ],
+   [
+    604,
+    "Basic roles"
+   ]
+  ]
+ },
+ "7xl2Kge1IVQ": {
+  "course": "ace",
+  "key": "25-IAM-Policies-Inheritance-and-Roles-part-2",
+  "title": "ACE Exam Prep Module 25 Part 2 of 2: Role Types, Inheritance and Custom Roles | ACE",
+  "seconds": 655,
+  "published": "2026-12-31T08:25:44Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Predefined roles"
+   ],
+   [
+    38,
+    "Predefined roles, continued"
+   ],
+   [
+    51,
+    "Predefined roles, continued"
+   ],
+   [
+    60,
+    "Custom roles"
+   ],
+   [
+    81,
+    "Custom roles, continued"
+   ],
+   [
+    123,
+    "Custom roles, continued"
+   ],
+   [
+    160,
+    "Custom roles, continued"
+   ]
+  ]
+ },
+ "Z5toDC5NAHA": {
+  "course": "ace",
+  "key": "26-Service-Accounts-Impersonation-and-Federation-part-1",
+  "title": "ACE Exam Prep Module 26 Part 1 of 2: Service Accounts and Impersonation | Associate Cloud Engineer",
+  "seconds": 708,
+  "published": "2026-12-31T08:26:23Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Service accounts and their types (4.2.1)"
+   ],
+   [
+    91,
+    "Service accounts and their types (4.2.1), continued"
+   ],
+   [
+    110,
+    "Service accounts and their types (4.2.1), continued"
+   ],
+   [
+    168,
+    "Service accounts and their types (4.2.1), continued"
+   ],
+   [
+    195,
+    "Service accounts and their types (4.2.1), continued"
+   ],
+   [
+    231,
+    "Service accounts and their types (4.2.1), continued"
+   ],
+   [
+    275,
+    "Roles for service accounts, attaching them and minimum permissions (4.2.2, 4.2.3, 4.2.4)"
+   ],
+   [
+    307,
+    "Minimum permissions"
+   ],
+   [
+    336,
+    "Minimum permissions, continued"
+   ],
+   [
+    347,
+    "Assigning (attaching) a service account to a resource"
+   ],
+   [
+    374,
+    "Assigning (attaching) a service account to a resource, continued"
+   ],
+   [
+    428,
+    "Managing a service account's permissions"
+   ],
+   [
+    468,
+    "Impersonation and short-lived credentials (4.2.5, 4.2.6)"
+   ],
+   [
+    490,
+    "Impersonation and short-lived credentials (4.2.5, 4.2.6), continued"
+   ],
+   [
+    544,
+    "Impersonation and short-lived credentials (4.2.5, 4.2.6), continued"
+   ],
+   [
+    560,
+    "Impersonation and short-lived credentials (4.2.5, 4.2.6), continued"
+   ],
+   [
+    597,
+    "Short-lived credentials"
+   ],
+   [
+    663,
+    "Short-lived credentials, continued"
+   ]
+  ]
+ },
+ "SA9_kUFQVMY": {
+  "course": "ace",
+  "key": "26-Service-Accounts-Impersonation-and-Federation-part-2",
+  "title": "ACE Exam Prep Module 26 Part 2 of 2: Short-Lived Credentials and Workload Identity Federation | ACE",
+  "seconds": 726,
+  "published": "2026-12-31T08:26:32Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Workload Identity Federation for GKE"
+   ],
+   [
+    45,
+    "Workload Identity Federation for GKE, continued"
+   ],
+   [
+    59,
+    "Workload Identity Federation for GKE, continued"
+   ],
+   [
+    100,
+    "Workload Identity Federation for external workloads (4.2.8)"
+   ],
+   [
+    151,
+    "Workload Identity Federation for external workloads (4.2.8), continued"
+   ],
+   [
+    182,
+    "Workload Identity Federation for external workloads (4.2.8), continued"
+   ],
+   [
+    211,
+    "Workload Identity Federation for external workloads (4.2.8), continued"
+   ]
+  ]
+ },
+ "h8tiSBHH_yw": {
+  "course": "ace",
+  "key": "27-Review-and-Practice-Sections-1-and-2-part-1",
+  "title": "ACE Exam Prep Module 27 Part 1 of 2: Review: Hierarchy, Policies, Billing, Compute and Data | ACE",
+  "seconds": 730,
+  "published": "2026-12-31T08:27:01Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "How to use this review: hierarchy, policies and billing"
+   ],
+   [
+    82,
+    "How to use this review: hierarchy, policies and billing, continued"
+   ],
+   [
+    94,
+    "How to use this review: hierarchy, policies and billing, continued"
+   ],
+   [
+    154,
+    "How to use this review: hierarchy, policies and billing, continued"
+   ],
+   [
+    215,
+    "How to use this review: hierarchy, policies and billing, continued"
+   ],
+   [
+    275,
+    "Compute, disks, MIGs, GKE and serverless"
+   ],
+   [
+    329,
+    "Compute, disks, MIGs, GKE and serverless, continued"
+   ],
+   [
+    397,
+    "Compute, disks, MIGs, GKE and serverless, continued"
+   ],
+   [
+    435,
+    "Compute, disks, MIGs, GKE and serverless, continued"
+   ],
+   [
+    478,
+    "Data products and storage classes"
+   ],
+   [
+    528,
+    "Data products and storage classes, continued"
+   ],
+   [
+    565,
+    "Data products and storage classes, continued"
+   ],
+   [
+    616,
+    "Networking and infrastructure as code"
+   ],
+   [
+    673,
+    "Networking and infrastructure as code, continued"
+   ]
+  ]
+ },
+ "SBDjOAxPZw8": {
+  "course": "ace",
+  "key": "27-Review-and-Practice-Sections-1-and-2-part-2",
+  "title": "ACE Exam Prep Module 27 Part 2 of 2: Review: Networking, IaC, Traps and Mixed Scenarios | ACE",
+  "seconds": 642,
+  "published": "2026-12-31T08:27:17Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Networking and infrastructure as code, continued"
+   ],
+   [
+    43,
+    "Common traps and mixed scenarios"
+   ],
+   [
+    92,
+    "Common traps and mixed scenarios, continued"
+   ]
+  ]
+ },
+ "jZQONErC7tQ": {
+  "course": "ace",
+  "key": "28-Review-and-Practice-Sections-3-and-4-and-Mixed-part-1",
+  "title": "ACE Exam Prep Module 28 Part 1 of 2: Review: Decision Tables for Sections 3 and 4 | ACE",
+  "seconds": 624,
+  "published": "2026-12-31T08:27:44Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Decision tables: compute, GKE and Cloud Run"
+   ],
+   [
+    71,
+    "Decision tables: compute, GKE and Cloud Run, continued"
+   ],
+   [
+    84,
+    "Decision tables: compute, GKE and Cloud Run, continued"
+   ],
+   [
+    130,
+    "Decision tables: compute, GKE and Cloud Run, continued"
+   ],
+   [
+    165,
+    "Decision tables: compute, GKE and Cloud Run, continued"
+   ],
+   [
+    226,
+    "Decision tables: storage, databases and networks"
+   ],
+   [
+    277,
+    "Decision tables: storage, databases and networks, continued"
+   ],
+   [
+    319,
+    "Decision tables: storage, databases and networks, continued"
+   ],
+   [
+    378,
+    "Decision tables: observability, access and credentials"
+   ],
+   [
+    423,
+    "Decision tables: observability, access and credentials, continued"
+   ],
+   [
+    474,
+    "Decision tables: observability, access and credentials, continued"
+   ],
+   [
+    540,
+    "Common traps and the final week"
+   ],
+   [
+    581,
+    "Common traps and the final week, continued"
+   ]
+  ]
+ },
+ "4TfvHIKwa34": {
+  "course": "ace",
+  "key": "28-Review-and-Practice-Sections-3-and-4-and-Mixed-part-2",
+  "title": "ACE Exam Prep Module 28 Part 2 of 2: Practice Questions and the Final Week | ACE",
+  "seconds": 559,
+  "published": "2026-12-31T08:27:53Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    372,
+    "Recall check"
+   ],
+   [
+    475,
+    "Module recap"
+   ]
+  ]
+ },
+ "YGElzvGHEG0": {
+  "course": "psm1",
+  "key": "00-Exam-Orientation-and-Study-Plan-part-1",
+  "title": "PSM I Exam Prep Introduction: The Exam at a Glance | PSM I",
+  "seconds": 495,
+  "published": "2026-12-31T08:30:59Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "The exam at a glance"
+   ],
+   [
+    83,
+    "The exam at a glance, continued"
+   ],
+   [
+    93,
+    "The exam at a glance, continued"
+   ],
+   [
+    133,
+    "The exam at a glance, continued"
+   ],
+   [
+    162,
+    "The exam at a glance, continued"
+   ],
+   [
+    216,
+    "The Guide is your main source"
+   ],
+   [
+    255,
+    "The Guide is your main source, continued"
+   ],
+   [
+    283,
+    "How to read and answer questions"
+   ],
+   [
+    327,
+    "How to read and answer questions, continued"
+   ],
+   [
+    360,
+    "Multiple-answer questions"
+   ],
+   [
+    383,
+    "True or false questions"
+   ],
+   [
+    401,
+    "Time"
+   ],
+   [
+    412,
+    "Study plan and practice"
+   ],
+   [
+    455,
+    "Study plan and practice, continued"
+   ]
+  ]
+ },
+ "nkiCpNF3qyg": {
+  "course": "psm1",
+  "key": "00-Exam-Orientation-and-Study-Plan-part-2",
+  "title": "PSM I Exam Prep Introduction: Study Plan and How This Course Works | PSM I",
+  "seconds": 498,
+  "published": "2026-12-31T08:31:17Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Study plan and practice, continued"
+   ],
+   [
+    26,
+    "How this course is organized"
+   ],
+   [
+    76,
+    "How this course is organized, continued"
+   ]
+  ]
+ },
+ "rL6cAEb0qgU": {
+  "course": "psm1",
+  "key": "01-Scrum-Empiricism-and-Lean-Thinking-part-1",
+  "title": "PSM I Exam Prep Module 1 Part 1 of 2: What Scrum Is: Empiricism and Lean | PSM I",
+  "seconds": 546,
+  "published": "2026-12-31T08:32:07Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "What Scrum is"
+   ],
+   [
+    103,
+    "What Scrum is, continued"
+   ],
+   [
+    138,
+    "What Scrum is, continued"
+   ],
+   [
+    147,
+    "What Scrum is, continued"
+   ],
+   [
+    174,
+    "Empiricism and lean thinking"
+   ],
+   [
+    194,
+    "Empiricism and lean thinking, continued"
+   ],
+   [
+    224,
+    "Empiricism and lean thinking, continued"
+   ],
+   [
+    258,
+    "Empiricism and lean thinking, continued"
+   ],
+   [
+    285,
+    "Why complex work needs empiricism"
+   ],
+   [
+    338,
+    "The three pillars"
+   ],
+   [
+    389,
+    "The three pillars, continued"
+   ],
+   [
+    439,
+    "The three pillars, continued"
+   ],
+   [
+    467,
+    "Scrum Values and trust"
+   ],
+   [
+    480,
+    "The five events and the three artifacts"
+   ],
+   [
+    515,
+    "The five events and the three artifacts, continued"
+   ]
+  ]
+ },
+ "XiZpIvbcnCY": {
+  "course": "psm1",
+  "key": "01-Scrum-Empiricism-and-Lean-Thinking-part-2",
+  "title": "PSM I Exam Prep Module 1 Part 2 of 2: The Events, the Artifacts and the Framework | PSM I",
+  "seconds": 560,
+  "published": "2026-12-31T08:31:59Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "The five events and the three artifacts, continued"
+   ],
+   [
+    25,
+    "A framework you must take as it is"
+   ],
+   [
+    72,
+    "A framework you must take as it is, continued"
+   ],
+   [
+    125,
+    "Typical trap statements"
+   ]
+  ]
+ },
+ "BhpHv6BP-S0": {
+  "course": "psm1",
+  "key": "02-Scrum-Values-and-the-Agile-Mindset-part-1",
+  "title": "PSM I Exam Prep Module 2 Part 1 of 2: The Five Scrum Values | PSM I",
+  "seconds": 527,
+  "published": "2026-12-31T08:32:25Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "The five Scrum Values"
+   ],
+   [
+    102,
+    "The five Scrum Values, continued"
+   ],
+   [
+    111,
+    "The five Scrum Values, continued"
+   ],
+   [
+    147,
+    "The five Scrum Values, continued"
+   ],
+   [
+    187,
+    "The five Scrum Values, continued"
+   ],
+   [
+    209,
+    "How each value shows up"
+   ],
+   [
+    254,
+    "How each value shows up, continued"
+   ],
+   [
+    278,
+    "How each value shows up, continued"
+   ],
+   [
+    323,
+    "How each value shows up, continued"
+   ],
+   [
+    365,
+    "What the Scrum Master does about the values"
+   ],
+   [
+    409,
+    "When values pull against each other"
+   ],
+   [
+    450,
+    "The values and the Scrum framework"
+   ],
+   [
+    491,
+    "The values and the Scrum framework, continued"
+   ]
+  ]
+ },
+ "5ACulXGZ5lU": {
+  "course": "psm1",
+  "key": "02-Scrum-Values-and-the-Agile-Mindset-part-2",
+  "title": "PSM I Exam Prep Module 2 Part 2 of 2: Values in Practice and the Agile Mindset | PSM I",
+  "seconds": 574,
+  "published": "2026-12-31T08:32:44Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "The values and the Scrum framework, continued"
+   ],
+   [
+    49,
+    "The agile mindset behind the values"
+   ],
+   [
+    92,
+    "The agile mindset behind the values, continued"
+   ],
+   [
+    143,
+    "The agile mindset behind the values, continued"
+   ]
+  ]
+ },
+ "kuy9PvwCw9I": {
+  "course": "psm1",
+  "key": "03-The-Scrum-Team-part-1",
+  "title": "PSM I Exam Prep Module 3 Part 1 of 2: What a Scrum Team Is | PSM I",
+  "seconds": 569,
+  "published": "2026-12-31T08:33:08Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "What a Scrum Team is"
+   ],
+   [
+    91,
+    "What a Scrum Team is, continued"
+   ],
+   [
+    102,
+    "What a Scrum Team is, continued"
+   ],
+   [
+    153,
+    "What a Scrum Team is, continued"
+   ],
+   [
+    200,
+    "Cross-functional and self-managing"
+   ],
+   [
+    232,
+    "Cross-functional and self-managing, continued"
+   ],
+   [
+    270,
+    "Cross-functional and self-managing, continued"
+   ],
+   [
+    307,
+    "Size and scaling"
+   ],
+   [
+    343,
+    "Size and scaling, continued"
+   ],
+   [
+    368,
+    "Size and scaling, continued"
+   ],
+   [
+    398,
+    "Size and scaling, continued"
+   ],
+   [
+    439,
+    "Responsibility and accountability"
+   ],
+   [
+    478,
+    "Responsibility and accountability, continued"
+   ],
+   [
+    516,
+    "Responsibility and accountability, continued"
+   ]
+  ]
+ },
+ "KwCRlj7iBnE": {
+  "course": "psm1",
+  "key": "03-The-Scrum-Team-part-2",
+  "title": "PSM I Exam Prep Module 3 Part 2 of 2: True or False Statements the Exam Likes | PSM I",
+  "seconds": 542,
+  "published": "2026-12-31T08:33:32Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "True or false: statements the exam likes"
+   ],
+   [
+    48,
+    "True or false: statements the exam likes, continued"
+   ],
+   [
+    89,
+    "True or false: statements the exam likes, continued"
+   ]
+  ]
+ },
+ "DjxEwkYbsD8": {
+  "course": "psm1",
+  "key": "04-The-Developers-part-1",
+  "title": "PSM I Exam Prep Module 4 Part 1 of 2: Who the Developers Are | PSM I",
+  "seconds": 557,
+  "published": "2026-12-31T08:33:53Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Who the Developers are"
+   ],
+   [
+    96,
+    "Who the Developers are, continued"
+   ],
+   [
+    107,
+    "Who the Developers are, continued"
+   ],
+   [
+    136,
+    "Who the Developers are, continued"
+   ],
+   [
+    181,
+    "The four accountabilities in detail"
+   ],
+   [
+    203,
+    "The four accountabilities in detail, continued"
+   ],
+   [
+    230,
+    "The four accountabilities in detail, continued"
+   ],
+   [
+    266,
+    "The four accountabilities in detail, continued"
+   ],
+   [
+    301,
+    "The four accountabilities in detail, continued"
+   ],
+   [
+    326,
+    "Developers in the events and artifacts"
+   ],
+   [
+    374,
+    "Developers in the events and artifacts, continued"
+   ],
+   [
+    416,
+    "Developers in the events and artifacts, continued"
+   ],
+   [
+    452,
+    "What the Developers do not own"
+   ],
+   [
+    496,
+    "What the Developers do not own, continued"
+   ],
+   [
+    517,
+    "What the Developers do not own, continued"
+   ]
+  ]
+ },
+ "kwcAGDieHyQ": {
+  "course": "psm1",
+  "key": "04-The-Developers-part-2",
+  "title": "PSM I Exam Prep Module 4 Part 2 of 2: What Developers Do Not Own | PSM I",
+  "seconds": 543,
+  "published": "2026-12-31T08:34:10Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "What the Developers do not own, continued"
+   ],
+   [
+    30,
+    "Developers and the people around them"
+   ],
+   [
+    71,
+    "Developers and the people around them, continued"
+   ],
+   [
+    110,
+    "Developers and the people around them, continued"
+   ]
+  ]
+ },
+ "ag8GP_mmzGc": {
+  "course": "psm1",
+  "key": "05-The-Product-Owner-part-1",
+  "title": "PSM I Exam Prep Module 5 Part 1 of 2: What the Product Owner Is Accountable For | PSM I",
+  "seconds": 574,
+  "published": "2026-12-31T08:34:31Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "What the Product Owner is accountable for"
+   ],
+   [
+    98,
+    "What the Product Owner is accountable for, continued"
+   ],
+   [
+    109,
+    "What the Product Owner is accountable for, continued"
+   ],
+   [
+    140,
+    "What the Product Owner is accountable for, continued"
+   ],
+   [
+    192,
+    "Delegation and the one person rule"
+   ],
+   [
+    227,
+    "Delegation and the one person rule, continued"
+   ],
+   [
+    269,
+    "Delegation and the one person rule, continued"
+   ],
+   [
+    298,
+    "Delegation and the one person rule, continued"
+   ],
+   [
+    327,
+    "The Product Owner in the Scrum events"
+   ],
+   [
+    365,
+    "The Product Owner in the Scrum events, continued"
+   ],
+   [
+    381,
+    "The Product Owner in the Scrum events, continued"
+   ],
+   [
+    418,
+    "The Product Owner in the Scrum events, continued"
+   ],
+   [
+    464,
+    "What the Guide does not give the Product Owner"
+   ],
+   [
+    508,
+    "What the Guide does not give the Product Owner, continued"
+   ],
+   [
+    538,
+    "What the Guide does not give the Product Owner, continued"
+   ]
+  ]
+ },
+ "P1diH4qRe9c": {
+  "course": "psm1",
+  "key": "05-The-Product-Owner-part-2",
+  "title": "PSM I Exam Prep Module 5 Part 2 of 2: Product Owner Limits and Exam Questions | PSM I",
+  "seconds": 563,
+  "published": "2026-12-31T08:35:09Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "What the Guide does not give the Product Owner, continued"
+   ],
+   [
+    30,
+    "How to spot Product Owner questions on the exam"
+   ],
+   [
+    67,
+    "How to spot Product Owner questions on the exam, continued"
+   ],
+   [
+    99,
+    "How to spot Product Owner questions on the exam, continued"
+   ],
+   [
+    138,
+    "How to spot Product Owner questions on the exam, continued"
+   ]
+  ]
+ },
+ "Vmy3Y6glipE": {
+  "course": "psm1",
+  "key": "06-The-Scrum-Master-part-1",
+  "title": "PSM I Exam Prep Module 6 Part 1 of 2: What the Scrum Master Is Accountable For | PSM I",
+  "seconds": 583,
+  "published": "2026-12-31T08:35:14Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "What the Scrum Master is accountable for"
+   ],
+   [
+    76,
+    "What the Scrum Master is accountable for, continued"
+   ],
+   [
+    87,
+    "What the Scrum Master is accountable for, continued"
+   ],
+   [
+    122,
+    "What the Scrum Master is accountable for, continued"
+   ],
+   [
+    173,
+    "How the Scrum Master serves the Scrum Team"
+   ],
+   [
+    207,
+    "How the Scrum Master serves the Scrum Team, continued"
+   ],
+   [
+    245,
+    "How the Scrum Master serves the Scrum Team, continued"
+   ],
+   [
+    289,
+    "Serving the Product Owner and the organization"
+   ],
+   [
+    327,
+    "Serving the Product Owner and the organization, continued"
+   ],
+   [
+    360,
+    "Serving the Product Owner and the organization, continued"
+   ],
+   [
+    405,
+    "Serving the Product Owner and the organization, continued"
+   ],
+   [
+    438,
+    "What the Scrum Master is not"
+   ],
+   [
+    492,
+    "What the Scrum Master is not, continued"
+   ],
+   [
+    522,
+    "What the Scrum Master is not, continued"
+   ],
+   [
+    556,
+    "What the Scrum Master is not, continued"
+   ]
+  ]
+ },
+ "ZG-Y4TOnjBc": {
+  "course": "psm1",
+  "key": "06-The-Scrum-Master-part-2",
+  "title": "PSM I Exam Prep Module 6 Part 2 of 2: Reading Scrum Master Questions | PSM I",
+  "seconds": 533,
+  "published": "2026-12-31T08:35:28Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Reading Scrum Master questions"
+   ],
+   [
+    36,
+    "Reading Scrum Master questions, continued"
+   ],
+   [
+    74,
+    "Reading Scrum Master questions, continued"
+   ],
+   [
+    109,
+    "Reading Scrum Master questions, continued"
+   ]
+  ]
+ },
+ "tTEBYfMRbgg": {
+  "course": "psm1",
+  "key": "07-The-Sprint-and-the-Scrum-Events-part-1",
+  "title": "PSM I Exam Prep Module 7 Part 1 of 2: The Sprint as a Container | PSM I",
+  "seconds": 494,
+  "published": "2026-12-31T08:35:51Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "The Sprint as a container"
+   ],
+   [
+    87,
+    "The Sprint as a container, continued"
+   ],
+   [
+    99,
+    "The Sprint as a container, continued"
+   ],
+   [
+    133,
+    "The Sprint as a container, continued"
+   ],
+   [
+    178,
+    "What may and may not happen during the Sprint"
+   ],
+   [
+    219,
+    "What may and may not happen during the Sprint, continued"
+   ],
+   [
+    257,
+    "What may and may not happen during the Sprint, continued"
+   ],
+   [
+    293,
+    "Cancelling a Sprint"
+   ],
+   [
+    327,
+    "Cancelling a Sprint, continued"
+   ],
+   [
+    364,
+    "The five events and their timeboxes"
+   ],
+   [
+    390,
+    "The five events and their timeboxes, continued"
+   ],
+   [
+    453,
+    "The five events and their timeboxes, continued"
+   ]
+  ]
+ },
+ "NLbQa2Au_Ew": {
+  "course": "psm1",
+  "key": "07-The-Sprint-and-the-Scrum-Events-part-2",
+  "title": "PSM I Exam Prep Module 7 Part 2 of 2: The Five Events and Their Timeboxes | PSM I",
+  "seconds": 537,
+  "published": "2026-12-31T08:36:12Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "The five events and their timeboxes, continued"
+   ],
+   [
+    28,
+    "The five events and their timeboxes, continued"
+   ],
+   [
+    63,
+    "The five events and their timeboxes, continued"
+   ],
+   [
+    102,
+    "The five events and their timeboxes, continued"
+   ]
+  ]
+ },
+ "NOD8G2LyFKk": {
+  "course": "psm1",
+  "key": "08-Sprint-Planning-part-1",
+  "title": "PSM I Exam Prep Module 8 Part 1 of 2: Sprint Planning: Purpose, Attendees and Timebox | PSM I",
+  "seconds": 508,
+  "published": "2026-12-31T08:36:28Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Purpose, attendees and timebox"
+   ],
+   [
+    96,
+    "Purpose, attendees and timebox, continued"
+   ],
+   [
+    107,
+    "Purpose, attendees and timebox, continued"
+   ],
+   [
+    145,
+    "Purpose, attendees and timebox, continued"
+   ],
+   [
+    193,
+    "Topic one: why is this Sprint valuable?"
+   ],
+   [
+    222,
+    "Topic one: why is this Sprint valuable?, continued"
+   ],
+   [
+    260,
+    "Topic one: why is this Sprint valuable?, continued"
+   ],
+   [
+    296,
+    "Topic two: what can be Done this Sprint?"
+   ],
+   [
+    329,
+    "Topic two: what can be Done this Sprint?, continued"
+   ],
+   [
+    375,
+    "Topic two: what can be Done this Sprint?, continued"
+   ],
+   [
+    409,
+    "Topic two: what can be Done this Sprint?, continued"
+   ],
+   [
+    441,
+    "Topic three: how will the chosen work get done?"
+   ],
+   [
+    472,
+    "Topic three: how will the chosen work get done?, continued"
+   ]
+  ]
+ },
+ "idHKcvvvzZs": {
+  "course": "psm1",
+  "key": "08-Sprint-Planning-part-2",
+  "title": "PSM I Exam Prep Module 8 Part 2 of 2: Sprint Planning: How the Work Gets Done | PSM I",
+  "seconds": 555,
+  "published": "2027-01-01T08:12:21Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Topic three: how will the chosen work get done?, continued"
+   ],
+   [
+    37,
+    "Topic three: how will the chosen work get done?, continued"
+   ],
+   [
+    70,
+    "Topic three: how will the chosen work get done?, continued"
+   ],
+   [
+    109,
+    "Topic three: how will the chosen work get done?, continued"
+   ]
+  ]
+ },
+ "-vPQ5Nlx6NQ": {
+  "course": "psm1",
+  "key": "09-The-Daily-Scrum-part-1",
+  "title": "PSM I Exam Prep Module 9 Part 1 of 2: The Daily Scrum: Purpose and Rules | PSM I",
+  "seconds": 491,
+  "published": "2027-01-01T08:12:33Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Purpose and basic rules"
+   ],
+   [
+    80,
+    "Purpose and basic rules, continued"
+   ],
+   [
+    91,
+    "Purpose and basic rules, continued"
+   ],
+   [
+    125,
+    "Purpose and basic rules, continued"
+   ],
+   [
+    167,
+    "Who takes part"
+   ],
+   [
+    197,
+    "Who takes part, continued"
+   ],
+   [
+    219,
+    "Who takes part, continued"
+   ],
+   [
+    243,
+    "Who takes part, continued"
+   ],
+   [
+    268,
+    "Who takes part, continued"
+   ],
+   [
+    297,
+    "Structure and techniques"
+   ],
+   [
+    319,
+    "Structure and techniques, continued"
+   ],
+   [
+    354,
+    "Structure and techniques, continued"
+   ],
+   [
+    384,
+    "Structure and techniques, continued"
+   ],
+   [
+    417,
+    "Adapting, impediments and detail talks"
+   ],
+   [
+    449,
+    "Adapting, impediments and detail talks, continued"
+   ]
+  ]
+ },
+ "dlACNpk1TSg": {
+  "course": "psm1",
+  "key": "09-The-Daily-Scrum-part-2",
+  "title": "PSM I Exam Prep Module 9 Part 2 of 2: Adapting and Impediments | PSM I",
+  "seconds": 524,
+  "published": "2027-01-01T08:12:54Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Adapting, impediments and detail talks, continued"
+   ],
+   [
+    30,
+    "Adapting, impediments and detail talks, continued"
+   ],
+   [
+    55,
+    "Adapting, impediments and detail talks, continued"
+   ],
+   [
+    97,
+    "Adapting, impediments and detail talks, continued"
+   ]
+  ]
+ },
+ "jIeAFvPT_RE": {
+  "course": "psm1",
+  "key": "10-Sprint-Review-and-Sprint-Retrospective-part-1",
+  "title": "PSM I Exam Prep Module 10 Part 1 of 2: Sprint Review and Retrospective Compared | PSM I",
+  "seconds": 541,
+  "published": "2027-01-01T08:13:21Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Two events, two different questions"
+   ],
+   [
+    121,
+    "Two events, two different questions, continued"
+   ],
+   [
+    134,
+    "Two events, two different questions, continued"
+   ],
+   [
+    177,
+    "The Sprint Review"
+   ],
+   [
+    209,
+    "The Sprint Review, continued"
+   ],
+   [
+    242,
+    "The Sprint Review, continued"
+   ],
+   [
+    264,
+    "The Sprint Review, continued"
+   ],
+   [
+    285,
+    "The Sprint Review, continued"
+   ],
+   [
+    319,
+    "The Sprint Retrospective"
+   ],
+   [
+    360,
+    "The Sprint Retrospective, continued"
+   ],
+   [
+    396,
+    "The Sprint Retrospective, continued"
+   ],
+   [
+    439,
+    "The Sprint Retrospective, continued"
+   ],
+   [
+    470,
+    "Linking the events to the artifacts"
+   ],
+   [
+    506,
+    "Linking the events to the artifacts, continued"
+   ]
+  ]
+ },
+ "1e2q-N1RGu0": {
+  "course": "psm1",
+  "key": "10-Sprint-Review-and-Sprint-Retrospective-part-2",
+  "title": "PSM I Exam Prep Module 10 Part 2 of 2: Linking the Events to the Artifacts | PSM I",
+  "seconds": 525,
+  "published": "2027-01-01T08:13:40Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Linking the events to the artifacts, continued"
+   ],
+   [
+    26,
+    "Linking the events to the artifacts, continued"
+   ],
+   [
+    59,
+    "Linking the events to the artifacts, continued"
+   ],
+   [
+    103,
+    "Linking the events to the artifacts, continued"
+   ]
+  ]
+ },
+ "xeoW3tvp7vI": {
+  "course": "psm1",
+  "key": "11-Product-Backlog-Product-Goal-and-Management-part-1",
+  "title": "PSM I Exam Prep Module 11 Part 1 of 2: The Product Backlog and Product Goal | PSM I",
+  "seconds": 546,
+  "published": "2027-01-01T08:15:35Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "The Product Backlog"
+   ],
+   [
+    98,
+    "The Product Backlog, continued"
+   ],
+   [
+    109,
+    "The Product Backlog, continued"
+   ],
+   [
+    145,
+    "The Product Backlog, continued"
+   ],
+   [
+    184,
+    "The Product Backlog, continued"
+   ],
+   [
+    206,
+    "The Product Goal"
+   ],
+   [
+    244,
+    "The Product Goal, continued"
+   ],
+   [
+    285,
+    "The Product Goal, continued"
+   ],
+   [
+    335,
+    "The Product Goal, continued"
+   ],
+   [
+    356,
+    "Refinement and sizing"
+   ],
+   [
+    395,
+    "Refinement and sizing, continued"
+   ],
+   [
+    434,
+    "Refinement and sizing, continued"
+   ],
+   [
+    476,
+    "Refinement and sizing, continued"
+   ],
+   [
+    504,
+    "Product Backlog management"
+   ]
+  ]
+ },
+ "oj0B9Phpuok": {
+  "course": "psm1",
+  "key": "11-Product-Backlog-Product-Goal-and-Management-part-2",
+  "title": "PSM I Exam Prep Module 11 Part 2 of 2: Product Backlog Management | PSM I",
+  "seconds": 593,
+  "published": "2027-01-01T08:15:57Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Product Backlog management, continued"
+   ],
+   [
+    36,
+    "Product Backlog management, continued"
+   ],
+   [
+    85,
+    "Product Backlog management, continued"
+   ],
+   [
+    136,
+    "Product Backlog management, continued"
+   ]
+  ]
+ },
+ "YtOnsspN0vA": {
+  "course": "psm1",
+  "key": "12-Sprint-Backlog-and-Sprint-Goal-part-1",
+  "title": "PSM I Exam Prep Module 12 Part 1 of 2: What the Sprint Backlog Is | PSM I",
+  "seconds": 489,
+  "published": "2027-01-01T08:16:16Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "What the Sprint Backlog is"
+   ],
+   [
+    88,
+    "What the Sprint Backlog is, continued"
+   ],
+   [
+    101,
+    "What the Sprint Backlog is, continued"
+   ],
+   [
+    161,
+    "What the Sprint Backlog is, continued"
+   ],
+   [
+    180,
+    "How the Sprint Backlog is built and used"
+   ],
+   [
+    221,
+    "How the Sprint Backlog is built and used, continued"
+   ],
+   [
+    249,
+    "How the Sprint Backlog is built and used, continued"
+   ],
+   [
+    286,
+    "How the Sprint Backlog is built and used, continued"
+   ],
+   [
+    321,
+    "How the Sprint Backlog is built and used, continued"
+   ],
+   [
+    354,
+    "The Sprint Goal"
+   ],
+   [
+    400,
+    "The Sprint Goal, continued"
+   ],
+   [
+    425,
+    "The Sprint Goal, continued"
+   ],
+   [
+    446,
+    "The Sprint Goal, continued"
+   ]
+  ]
+ },
+ "zbPiwGrpbiM": {
+  "course": "psm1",
+  "key": "12-Sprint-Backlog-and-Sprint-Goal-part-2",
+  "title": "PSM I Exam Prep Module 12 Part 2 of 2: When Work Changes During the Sprint | PSM I",
+  "seconds": 537,
+  "published": "2027-01-01T08:16:27Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "When work changes during the Sprint"
+   ],
+   [
+    35,
+    "When work changes during the Sprint, continued"
+   ],
+   [
+    70,
+    "When work changes during the Sprint, continued"
+   ],
+   [
+    86,
+    "When work changes during the Sprint, continued"
+   ],
+   [
+    118,
+    "When work changes during the Sprint, continued"
+   ]
+  ]
+ },
+ "9NrapcFTKHg": {
+  "course": "psm1",
+  "key": "13-Increment-Definition-of-Done-and-Quality-part-1",
+  "title": "PSM I Exam Prep Module 13 Part 1 of 2: The Increment and the Definition of Done | PSM I",
+  "seconds": 508,
+  "published": "2027-01-01T08:17:00Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "The Increment"
+   ],
+   [
+    90,
+    "The Increment, continued"
+   ],
+   [
+    101,
+    "The Increment, continued"
+   ],
+   [
+    144,
+    "The Increment, continued"
+   ],
+   [
+    186,
+    "The Increment, continued"
+   ],
+   [
+    222,
+    "The Definition of Done"
+   ],
+   [
+    255,
+    "The Definition of Done, continued"
+   ],
+   [
+    285,
+    "The Definition of Done, continued"
+   ],
+   [
+    313,
+    "The Definition of Done, continued"
+   ],
+   [
+    353,
+    "Who sets the Definition of Done"
+   ],
+   [
+    389,
+    "Who sets the Definition of Done, continued"
+   ],
+   [
+    421,
+    "Who sets the Definition of Done, continued"
+   ],
+   [
+    448,
+    "Who sets the Definition of Done, continued"
+   ],
+   [
+    473,
+    "Quality and trading it off"
+   ]
+  ]
+ },
+ "Igv0mSXkRKs": {
+  "course": "psm1",
+  "key": "13-Increment-Definition-of-Done-and-Quality-part-2",
+  "title": "PSM I Exam Prep Module 13 Part 2 of 2: Quality and Trade-Offs | PSM I",
+  "seconds": 547,
+  "published": "2027-01-01T08:17:19Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Quality and trading it off, continued"
+   ],
+   [
+    33,
+    "Quality and trading it off, continued"
+   ],
+   [
+    53,
+    "Quality and trading it off, continued"
+   ],
+   [
+    90,
+    "Quality and trading it off, continued"
+   ],
+   [
+    130,
+    "Quality and trading it off, continued"
+   ]
+  ]
+ },
+ "3V65mNEA18s": {
+  "course": "psm1",
+  "key": "14-Forecasting-and-Release-Planning-part-1",
+  "title": "PSM I Exam Prep Module 14 Part 1 of 2: Forecasting in Scrum | PSM I",
+  "seconds": 546,
+  "published": "2027-01-01T08:17:42Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Forecasting in Scrum: what the Guide says and does not say"
+   ],
+   [
+    114,
+    "Forecasting in Scrum: what the Guide says and does not say, continued"
+   ],
+   [
+    148,
+    "Forecasting in Scrum: what the Guide says and does not say, continued"
+   ],
+   [
+    176,
+    "Forecasting in Scrum: what the Guide says and does not say, continued"
+   ],
+   [
+    200,
+    "Burn-down, burn-up and cumulative flow"
+   ],
+   [
+    215,
+    "Burn-down, burn-up and cumulative flow, continued"
+   ],
+   [
+    267,
+    "Burn-down, burn-up and cumulative flow, continued"
+   ],
+   [
+    306,
+    "Burn-down, burn-up and cumulative flow, continued"
+   ],
+   [
+    336,
+    "Velocity, estimates and forecasting with ranges"
+   ],
+   [
+    376,
+    "Velocity, estimates and forecasting with ranges, continued"
+   ],
+   [
+    405,
+    "Velocity, estimates and forecasting with ranges, continued"
+   ],
+   [
+    450,
+    "Velocity, estimates and forecasting with ranges, continued"
+   ],
+   [
+    504,
+    "Release planning in Scrum"
+   ]
+  ]
+ },
+ "1-7rRIb-TGI": {
+  "course": "psm1",
+  "key": "14-Forecasting-and-Release-Planning-part-2",
+  "title": "PSM I Exam Prep Module 14 Part 2 of 2: Release Planning in Scrum | PSM I",
+  "seconds": 557,
+  "published": "2027-01-01T08:18:10Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Release planning in Scrum, continued"
+   ],
+   [
+    33,
+    "Release planning in Scrum, continued"
+   ],
+   [
+    65,
+    "Release planning in Scrum, continued"
+   ]
+  ]
+ },
+ "jhJDSXCgrlw": {
+  "course": "psm1",
+  "key": "15-Product-Value-Stakeholders-and-Customers-part-1",
+  "title": "PSM I Exam Prep Module 15 Part 1 of 2: Product Value and Evidence-Based Management | PSM I",
+  "seconds": 556,
+  "published": "2027-01-01T08:18:38Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Product value and Evidence-Based Management"
+   ],
+   [
+    99,
+    "Product value and Evidence-Based Management, continued"
+   ],
+   [
+    139,
+    "Product value and Evidence-Based Management, continued"
+   ],
+   [
+    152,
+    "Product value and Evidence-Based Management, continued"
+   ],
+   [
+    182,
+    "Product value and Evidence-Based Management, continued"
+   ],
+   [
+    220,
+    "Product value and Evidence-Based Management, continued"
+   ],
+   [
+    264,
+    "Goals, experiments and value in the Product Backlog"
+   ],
+   [
+    308,
+    "Goals, experiments and value in the Product Backlog, continued"
+   ],
+   [
+    346,
+    "Goals, experiments and value in the Product Backlog, continued"
+   ],
+   [
+    396,
+    "Product vision, strategy and the Product Goal"
+   ],
+   [
+    432,
+    "Product vision, strategy and the Product Goal, continued"
+   ],
+   [
+    461,
+    "Product vision, strategy and the Product Goal, continued"
+   ],
+   [
+    488,
+    "Stakeholders and customers"
+   ],
+   [
+    517,
+    "Stakeholders and customers, continued"
+   ]
+  ]
+ },
+ "lLB3hREc-tY": {
+  "course": "psm1",
+  "key": "15-Product-Value-Stakeholders-and-Customers-part-2",
+  "title": "PSM I Exam Prep Module 15 Part 2 of 2: Stakeholders and Customers | PSM I",
+  "seconds": 550,
+  "published": "2027-01-01T08:18:52Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Stakeholders and customers, continued"
+   ],
+   [
+    18,
+    "Stakeholders and customers, continued"
+   ],
+   [
+    57,
+    "Stakeholders and customers, continued"
+   ]
+  ]
+ },
+ "qV_aUgYvquQ": {
+  "course": "psm1",
+  "key": "16-Self-Managing-Teams-and-Servant-Leadership-part-1",
+  "title": "PSM I Exam Prep Module 16 Part 1 of 2: Self-Managing and Cross-Functional Teams | PSM I",
+  "seconds": 605,
+  "published": "2027-01-01T08:19:15Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Self-managing and cross-functional: what the Guide says"
+   ],
+   [
+    96,
+    "Self-managing and cross-functional: what the Guide says, continued"
+   ],
+   [
+    110,
+    "Self-managing and cross-functional: what the Guide says, continued"
+   ],
+   [
+    140,
+    "Self-managing and cross-functional: what the Guide says, continued"
+   ],
+   [
+    183,
+    "Self-managing and cross-functional: what the Guide says, continued"
+   ],
+   [
+    221,
+    "Self-managing versus self-organizing"
+   ],
+   [
+    248,
+    "Self-managing versus self-organizing, continued"
+   ],
+   [
+    307,
+    "Self-managing versus self-organizing, continued"
+   ],
+   [
+    344,
+    "Servant leadership and the Scrum Master stances"
+   ],
+   [
+    390,
+    "Servant leadership and the Scrum Master stances, continued"
+   ],
+   [
+    424,
+    "Servant leadership and the Scrum Master stances, continued"
+   ],
+   [
+    471,
+    "Servant leadership and the Scrum Master stances, continued"
+   ],
+   [
+    515,
+    "Conflict: levels and handling"
+   ],
+   [
+    540,
+    "Conflict: levels and handling, continued"
+   ],
+   [
+    562,
+    "Conflict: levels and handling, continued"
+   ]
+  ]
+ },
+ "FBv_jxav0UY": {
+  "course": "psm1",
+  "key": "16-Self-Managing-Teams-and-Servant-Leadership-part-2",
+  "title": "PSM I Exam Prep Module 16 Part 2 of 2: Conflict: Levels and Handling | PSM I",
+  "seconds": 584,
+  "published": "2027-01-01T08:19:33Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Conflict: levels and handling, continued"
+   ],
+   [
+    40,
+    "Conflict: levels and handling, continued"
+   ],
+   [
+    72,
+    "Working with the organization"
+   ],
+   [
+    117,
+    "Working with the organization, continued"
+   ],
+   [
+    151,
+    "Working with the organization, continued"
+   ]
+  ]
+ },
+ "aOs79xYLe9Q": {
+  "course": "psm1",
+  "key": "17-Facilitation-Coaching-Teaching-and-Mentoring-part-1",
+  "title": "PSM I Exam Prep Module 17 Part 1 of 2: Facilitation | PSM I",
+  "seconds": 546,
+  "published": "2027-01-01T08:20:00Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Facilitation: what the Guide says and what it means"
+   ],
+   [
+    85,
+    "Facilitation: what the Guide says and what it means, continued"
+   ],
+   [
+    97,
+    "Facilitation: what the Guide says and what it means, continued"
+   ],
+   [
+    132,
+    "Facilitation: what the Guide says and what it means, continued"
+   ],
+   [
+    156,
+    "Facilitation: what the Guide says and what it means, continued"
+   ],
+   [
+    189,
+    "Facilitation: what the Guide says and what it means, continued"
+   ],
+   [
+    223,
+    "Facilitation techniques and powerful questions"
+   ],
+   [
+    267,
+    "Facilitation techniques and powerful questions, continued"
+   ],
+   [
+    288,
+    "Facilitation techniques and powerful questions, continued"
+   ],
+   [
+    316,
+    "Facilitation techniques and powerful questions, continued"
+   ],
+   [
+    350,
+    "Facilitation techniques and powerful questions, continued"
+   ],
+   [
+    381,
+    "Coaching, teaching and mentoring"
+   ],
+   [
+    415,
+    "Coaching, teaching and mentoring, continued"
+   ],
+   [
+    462,
+    "Coaching, teaching and mentoring, continued"
+   ],
+   [
+    477,
+    "Coaching, teaching and mentoring, continued"
+   ],
+   [
+    517,
+    "Coaching, teaching and mentoring, continued"
+   ]
+  ]
+ },
+ "RD_qVGaA0vw": {
+  "course": "psm1",
+  "key": "17-Facilitation-Coaching-Teaching-and-Mentoring-part-2",
+  "title": "PSM I Exam Prep Module 17 Part 2 of 2: Coaching, Teaching and Mentoring | PSM I",
+  "seconds": 592,
+  "published": "2027-01-01T08:20:26Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Coaching, teaching and mentoring, continued"
+   ],
+   [
+    32,
+    "Coaching, teaching and facilitating for the whole organization"
+   ],
+   [
+    81,
+    "Coaching, teaching and facilitating for the whole organization, continued"
+   ],
+   [
+    105,
+    "Coaching, teaching and facilitating for the whole organization, continued"
+   ],
+   [
+    145,
+    "Coaching, teaching and facilitating for the whole organization, continued"
+   ]
+  ]
+ },
+ "Giq8URv306A": {
+  "course": "psm1",
+  "key": "18-Review-and-Practice-Framework-Events-Artifacts-part-1",
+  "title": "PSM I Exam Prep Module 18 Part 1 of 2: The Framework in One Checklist | PSM I",
+  "seconds": 642,
+  "published": "2027-01-01T08:21:00Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "The framework in one checklist"
+   ],
+   [
+    88,
+    "The framework in one checklist, continued"
+   ],
+   [
+    101,
+    "The framework in one checklist, continued"
+   ],
+   [
+    173,
+    "Timeboxes, accountabilities and commitments"
+   ],
+   [
+    237,
+    "Timeboxes, accountabilities and commitments, continued"
+   ],
+   [
+    287,
+    "Timeboxes, accountabilities and commitments, continued"
+   ],
+   [
+    304,
+    "Timeboxes, accountabilities and commitments, continued"
+   ],
+   [
+    344,
+    "Timeboxes, accountabilities and commitments, continued"
+   ],
+   [
+    377,
+    "The pairs the exam likes to confuse"
+   ],
+   [
+    413,
+    "The pairs the exam likes to confuse, continued"
+   ],
+   [
+    442,
+    "The pairs the exam likes to confuse, continued"
+   ],
+   [
+    484,
+    "The pairs the exam likes to confuse, continued"
+   ],
+   [
+    516,
+    "The 12 true or false traps"
+   ],
+   [
+    551,
+    "The 12 true or false traps, continued"
+   ],
+   [
+    583,
+    "The 12 true or false traps, continued"
+   ],
+   [
+    614,
+    "The 12 true or false traps, continued"
+   ]
+  ]
+ },
+ "Y7x0j5zBglg": {
+  "course": "psm1",
+  "key": "18-Review-and-Practice-Framework-Events-Artifacts-part-2",
+  "title": "PSM I Exam Prep Module 18 Part 2 of 2: The 12 True or False Traps | PSM I",
+  "seconds": 579,
+  "published": "2027-01-01T08:21:06Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    403,
+    "Recall check"
+   ],
+   [
+    505,
+    "Module recap"
+   ]
+  ]
+ },
+ "8Og7eQXPfD0": {
+  "course": "psm1",
+  "key": "19-Review-and-Practice-People-Products-and-Traps-part-1",
+  "title": "PSM I Exam Prep Module 19 Part 1 of 2: Who Decides What | PSM I",
+  "seconds": 683,
+  "published": "2027-01-01T08:21:27Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Who decides what: the accountabilities table"
+   ],
+   [
+    85,
+    "Who decides what: the accountabilities table, continued"
+   ],
+   [
+    97,
+    "Who decides what: the accountabilities table, continued"
+   ],
+   [
+    141,
+    "Who decides what: the accountabilities table, continued"
+   ],
+   [
+    187,
+    "Who decides what: the accountabilities table, continued"
+   ],
+   [
+    234,
+    "The Scrum Master: stances, services and limits"
+   ],
+   [
+    259,
+    "The Scrum Master: stances, services and limits, continued"
+   ],
+   [
+    306,
+    "The Scrum Master: stances, services and limits, continued"
+   ],
+   [
+    339,
+    "The Scrum Master: stances, services and limits, continued"
+   ],
+   [
+    370,
+    "The Scrum Master: stances, services and limits, continued"
+   ],
+   [
+    412,
+    "Forecasting, value, EBM and stakeholders"
+   ],
+   [
+    436,
+    "Forecasting, value, EBM and stakeholders, continued"
+   ],
+   [
+    487,
+    "Forecasting, value, EBM and stakeholders, continued"
+   ],
+   [
+    538,
+    "The current Guide versus earlier wording, and how to answer"
+   ],
+   [
+    596,
+    "The current Guide versus earlier wording, and how to answer, continued"
+   ],
+   [
+    631,
+    "The current Guide versus earlier wording, and how to answer, continued"
+   ]
+  ]
+ },
+ "MMOAarRbG9Y": {
+  "course": "psm1",
+  "key": "19-Review-and-Practice-People-Products-and-Traps-part-2",
+  "title": "PSM I Exam Prep Module 19 Part 2 of 2: The Current Guide Versus Earlier Wording | PSM I",
+  "seconds": 607,
+  "published": "2027-01-01T08:22:14Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "The current Guide versus earlier wording, and how to answer, continued"
+   ],
+   [
+    44,
+    "The current Guide versus earlier wording, and how to answer, continued"
+   ],
+   [
+    70,
+    "The final-week checklist"
+   ],
+   [
+    114,
+    "The final-week checklist, continued"
+   ]
+  ]
+ },
+ "ftpyQTzqjyY": {
+  "course": "pspo",
+  "key": "00-Exam-Orientation-and-Study-Plan-part-1",
+  "title": "PSPO I Exam Prep Introduction: The Exam at a Glance | PSPO I",
+  "seconds": 473,
+  "published": "2027-01-01T08:43:22Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "The exam at a glance"
+   ],
+   [
+    88,
+    "The exam at a glance, continued"
+   ],
+   [
+    98,
+    "The exam at a glance, continued"
+   ],
+   [
+    132,
+    "The exam at a glance, continued"
+   ],
+   [
+    155,
+    "The exam at a glance, continued"
+   ],
+   [
+    211,
+    "What is in the Guide and what is not"
+   ],
+   [
+    249,
+    "What is in the Guide and what is not, continued"
+   ],
+   [
+    281,
+    "What is in the Guide and what is not, continued"
+   ],
+   [
+    307,
+    "How to read Product Owner questions"
+   ],
+   [
+    346,
+    "How to read Product Owner questions, continued"
+   ],
+   [
+    380,
+    "How to read Product Owner questions, continued"
+   ],
+   [
+    405,
+    "Multiple-answer and true or false questions"
+   ],
+   [
+    456,
+    "Study plan and how this course is organized"
+   ]
+  ]
+ },
+ "H968yU7UQ_w": {
+  "course": "pspo",
+  "key": "00-Exam-Orientation-and-Study-Plan-part-2",
+  "title": "PSPO I Exam Prep Introduction: Study Plan and How This Course Works | PSPO I",
+  "seconds": 512,
+  "published": "2027-01-01T08:44:01Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Study plan and how this course is organized, continued"
+   ],
+   [
+    55,
+    "Study plan and how this course is organized, continued"
+   ],
+   [
+    82,
+    "Study plan and how this course is organized, continued"
+   ]
+  ]
+ },
+ "2td2D3m0B2M": {
+  "course": "pspo",
+  "key": "01-Scrum-Theory-Empiricism-and-Values-part-1",
+  "title": "PSPO I Exam Prep Module 1 Part 1 of 2: What Scrum Is: Empiricism and Theory | PSPO I",
+  "seconds": 578,
+  "published": "2027-01-01T08:44:33Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "What Scrum is and the theory behind it"
+   ],
+   [
+    111,
+    "What Scrum is and the theory behind it, continued"
+   ],
+   [
+    122,
+    "What Scrum is and the theory behind it, continued"
+   ],
+   [
+    154,
+    "What Scrum is and the theory behind it, continued"
+   ],
+   [
+    194,
+    "What Scrum is and the theory behind it, continued"
+   ],
+   [
+    225,
+    "The three pillars from the Product Owner view"
+   ],
+   [
+    266,
+    "The three pillars from the Product Owner view, continued"
+   ],
+   [
+    284,
+    "Transparency"
+   ],
+   [
+    319,
+    "Inspection"
+   ],
+   [
+    353,
+    "Adaptation"
+   ],
+   [
+    384,
+    "Where the pillars show up in the events"
+   ],
+   [
+    436,
+    "Where the pillars show up in the events, continued"
+   ],
+   [
+    464,
+    "Forecasts do not replace empiricism"
+   ],
+   [
+    503,
+    "Forecasts do not replace empiricism, continued"
+   ],
+   [
+    541,
+    "Forecasts do not replace empiricism, continued"
+   ]
+  ]
+ },
+ "01BXslLyL5M": {
+  "course": "pspo",
+  "key": "01-Scrum-Theory-Empiricism-and-Values-part-2",
+  "title": "PSPO I Exam Prep Module 1 Part 2 of 2: The Five Scrum Values | PSPO I",
+  "seconds": 578,
+  "published": "2027-01-01T08:44:46Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "The five Scrum Values"
+   ],
+   [
+    40,
+    "The five Scrum Values, continued"
+   ],
+   [
+    78,
+    "The five Scrum Values, continued"
+   ],
+   [
+    107,
+    "The five Scrum Values, continued"
+   ],
+   [
+    137,
+    "The five Scrum Values, continued"
+   ],
+   [
+    166,
+    "The five Scrum Values, continued"
+   ]
+  ]
+ },
+ "AJaftsC1Z48": {
+  "course": "pspo",
+  "key": "02-The-Scrum-Team-and-Its-Accountabilities-part-1",
+  "title": "PSPO I Exam Prep Module 2 Part 1 of 2: One Team, One Goal | PSPO I",
+  "seconds": 561,
+  "published": "2027-01-01T08:45:08Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "One team, one goal"
+   ],
+   [
+    86,
+    "One team, one goal, continued"
+   ],
+   [
+    96,
+    "One team, one goal, continued"
+   ],
+   [
+    130,
+    "One team, one goal, continued"
+   ],
+   [
+    180,
+    "One team, one goal, continued"
+   ],
+   [
+    218,
+    "The three accountabilities side by side"
+   ],
+   [
+    264,
+    "Developers"
+   ],
+   [
+    316,
+    "Product Owner"
+   ],
+   [
+    340,
+    "Scrum Master"
+   ],
+   [
+    372,
+    "How the accountabilities work together"
+   ],
+   [
+    416,
+    "How the accountabilities work together, continued"
+   ],
+   [
+    443,
+    "How the accountabilities work together, continued"
+   ],
+   [
+    479,
+    "How the accountabilities work together, continued"
+   ],
+   [
+    515,
+    "How the accountabilities work together, continued"
+   ]
+  ]
+ },
+ "CVv2w1w9kgk": {
+  "course": "pspo",
+  "key": "02-The-Scrum-Team-and-Its-Accountabilities-part-2",
+  "title": "PSPO I Exam Prep Module 2 Part 2 of 2: Patterns That Look Right but Are Wrong | PSPO I",
+  "seconds": 598,
+  "published": "2027-01-01T08:45:31Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Patterns that look right but are wrong"
+   ],
+   [
+    51,
+    "Patterns that look right but are wrong, continued"
+   ],
+   [
+    92,
+    "Patterns that look right but are wrong, continued"
+   ],
+   [
+    122,
+    "Patterns that look right but are wrong, continued"
+   ],
+   [
+    160,
+    "Patterns that look right but are wrong, continued"
+   ],
+   [
+    193,
+    "Patterns that look right but are wrong, continued"
+   ]
+  ]
+ },
+ "T-2g52TfekA": {
+  "course": "pspo",
+  "key": "03-The-Product-Owner-Accountability-part-1",
+  "title": "PSPO I Exam Prep Module 3 Part 1 of 2: One Accountability, Four Duties | PSPO I",
+  "seconds": 589,
+  "published": "2027-01-01T08:45:45Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "One accountability, four duties"
+   ],
+   [
+    107,
+    "One accountability, four duties, continued"
+   ],
+   [
+    119,
+    "One accountability, four duties, continued"
+   ],
+   [
+    152,
+    "One accountability, four duties, continued"
+   ],
+   [
+    191,
+    "One accountability, four duties, continued"
+   ],
+   [
+    217,
+    "Authority and decision rights"
+   ],
+   [
+    242,
+    "Authority and decision rights, continued"
+   ],
+   [
+    284,
+    "Authority and decision rights, continued"
+   ],
+   [
+    322,
+    "Authority and decision rights, continued"
+   ],
+   [
+    363,
+    "Authority and decision rights, continued"
+   ],
+   [
+    394,
+    "Authority and decision rights, continued"
+   ],
+   [
+    427,
+    "Delegation and the one person rule"
+   ],
+   [
+    481,
+    "Delegation and the one person rule, continued"
+   ],
+   [
+    502,
+    "Delegation and the one person rule, continued"
+   ],
+   [
+    538,
+    "Delegation and the one person rule, continued"
+   ]
+  ]
+ },
+ "n541q40fuJk": {
+  "course": "pspo",
+  "key": "03-The-Product-Owner-Accountability-part-2",
+  "title": "PSPO I Exam Prep Module 3 Part 2 of 2: Boundaries with Developers and Scrum Master | PSPO I",
+  "seconds": 557,
+  "published": "2027-01-01T08:46:14Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Boundaries with the Developers and the Scrum Master"
+   ],
+   [
+    44,
+    "Boundaries with the Developers and the Scrum Master, continued"
+   ],
+   [
+    70,
+    "Boundaries with the Developers and the Scrum Master, continued"
+   ],
+   [
+    104,
+    "Boundaries with the Developers and the Scrum Master, continued"
+   ],
+   [
+    131,
+    "Boundaries with the Developers and the Scrum Master, continued"
+   ]
+  ]
+ },
+ "RXlqfq6cAPY": {
+  "course": "pspo",
+  "key": "04-Product-Owner-Stances-and-Anti-Patterns-part-1",
+  "title": "PSPO I Exam Prep Module 4 Part 1 of 2: What a Stance Is | PSPO I",
+  "seconds": 555,
+  "published": "2027-01-01T08:46:27Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "What a stance is"
+   ],
+   [
+    89,
+    "What a stance is, continued"
+   ],
+   [
+    114,
+    "What a stance is, continued"
+   ],
+   [
+    124,
+    "What a stance is, continued"
+   ],
+   [
+    174,
+    "What a stance is, continued"
+   ],
+   [
+    200,
+    "The three stances in practice"
+   ],
+   [
+    248,
+    "The three stances in practice, continued"
+   ],
+   [
+    290,
+    "The three stances in practice, continued"
+   ],
+   [
+    328,
+    "The three stances in practice, continued"
+   ],
+   [
+    368,
+    "The six anti-patterns"
+   ],
+   [
+    388,
+    "The six anti-patterns, continued"
+   ],
+   [
+    424,
+    "The six anti-patterns, continued"
+   ],
+   [
+    459,
+    "The six anti-patterns, continued"
+   ],
+   [
+    501,
+    "The six anti-patterns, continued"
+   ]
+  ]
+ },
+ "6lc5JaoUbgI": {
+  "course": "pspo",
+  "key": "04-Product-Owner-Stances-and-Anti-Patterns-part-2",
+  "title": "PSPO I Exam Prep Module 4 Part 2 of 2: Stances and Anti-Patterns in Scenarios | PSPO I",
+  "seconds": 590,
+  "published": "2027-01-01T08:46:55Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Telling stances from anti-patterns in scenarios"
+   ],
+   [
+    49,
+    "Telling stances from anti-patterns in scenarios, continued"
+   ],
+   [
+    74,
+    "Telling stances from anti-patterns in scenarios, continued"
+   ],
+   [
+    110,
+    "Telling stances from anti-patterns in scenarios, continued"
+   ],
+   [
+    150,
+    "Telling stances from anti-patterns in scenarios, continued"
+   ]
+  ]
+ },
+ "oV4xCqzE0kQ": {
+  "course": "pspo",
+  "key": "05-Product-Vision-and-Product-Goal-part-1",
+  "title": "PSPO I Exam Prep Module 5 Part 1 of 2: Product Vision and Product Goal | PSPO I",
+  "seconds": 575,
+  "published": "2027-01-01T08:47:22Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Vision and goal: two different things"
+   ],
+   [
+    90,
+    "Vision and goal: two different things, continued"
+   ],
+   [
+    111,
+    "Vision and goal: two different things, continued"
+   ],
+   [
+    123,
+    "Vision and goal: two different things, continued"
+   ],
+   [
+    162,
+    "Vision and goal: two different things, continued"
+   ],
+   [
+    177,
+    "Vision and goal: two different things, continued"
+   ],
+   [
+    210,
+    "Vision and goal: two different things, continued"
+   ],
+   [
+    241,
+    "The Product Goal in the Guide"
+   ],
+   [
+    272,
+    "The Product Goal in the Guide, continued"
+   ],
+   [
+    291,
+    "The Product Goal in the Guide, continued"
+   ],
+   [
+    332,
+    "The Product Goal in the Guide, continued"
+   ],
+   [
+    373,
+    "The Product Goal in the Guide, continued"
+   ],
+   [
+    403,
+    "Developing and communicating direction"
+   ],
+   [
+    448,
+    "Developing and communicating direction, continued"
+   ],
+   [
+    496,
+    "Developing and communicating direction, continued"
+   ],
+   [
+    533,
+    "Developing and communicating direction, continued"
+   ]
+  ]
+ },
+ "BLnHlpYK1ak": {
+  "course": "pspo",
+  "key": "05-Product-Vision-and-Product-Goal-part-2",
+  "title": "PSPO I Exam Prep Module 5 Part 2 of 2: Product Goal, Sprint Goal and Product Backlog | PSPO I",
+  "seconds": 549,
+  "published": "2027-01-01T08:47:42Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Product Goal, Sprint Goal and the Product Backlog together"
+   ],
+   [
+    60,
+    "Product Goal, Sprint Goal and the Product Backlog together, continued"
+   ],
+   [
+    96,
+    "Product Goal, Sprint Goal and the Product Backlog together, continued"
+   ],
+   [
+    131,
+    "Product Goal, Sprint Goal and the Product Backlog together, continued"
+   ]
+  ]
+ },
+ "saOZa1yA54M": {
+  "course": "pspo",
+  "key": "06-Business-Strategy-and-Product-Strategy-part-1",
+  "title": "PSPO I Exam Prep Module 6 Part 1 of 2: Where Strategy Fits | PSPO I",
+  "seconds": 501,
+  "published": "2027-01-01T08:48:34Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Where strategy fits, and what the Guide does not say"
+   ],
+   [
+    104,
+    "Where strategy fits, and what the Guide does not say, continued"
+   ],
+   [
+    134,
+    "Where strategy fits, and what the Guide does not say, continued"
+   ],
+   [
+    182,
+    "Where strategy fits, and what the Guide does not say, continued"
+   ],
+   [
+    194,
+    "Where strategy fits, and what the Guide does not say, continued"
+   ],
+   [
+    237,
+    "Business strategy for Product Owners"
+   ],
+   [
+    271,
+    "Business strategy for Product Owners, continued"
+   ],
+   [
+    317,
+    "Business strategy for Product Owners, continued"
+   ],
+   [
+    363,
+    "Product strategy and how it becomes work"
+   ],
+   [
+    395,
+    "Product strategy and how it becomes work, continued"
+   ],
+   [
+    432,
+    "Product strategy and how it becomes work, continued"
+   ],
+   [
+    457,
+    "Product strategy and how it becomes work, continued"
+   ]
+  ]
+ },
+ "izn68ExsfFo": {
+  "course": "pspo",
+  "key": "06-Business-Strategy-and-Product-Strategy-part-2",
+  "title": "PSPO I Exam Prep Module 6 Part 2 of 2: Strategy Traps and Decision Rules | PSPO I",
+  "seconds": 553,
+  "published": "2027-01-01T08:48:20Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Strategy traps and decision rules"
+   ],
+   [
+    42,
+    "Strategy traps and decision rules, continued"
+   ],
+   [
+    65,
+    "Strategy traps and decision rules, continued"
+   ],
+   [
+    93,
+    "Strategy traps and decision rules, continued"
+   ]
+  ]
+ },
+ "vUXv67BRf9Y": {
+  "course": "pspo",
+  "key": "07-Forecasting-Roadmaps-and-Release-Planning-part-1",
+  "title": "PSPO I Exam Prep Module 7 Part 1 of 2: Forecasting and Roadmaps | PSPO I",
+  "seconds": 531,
+  "published": "2027-01-01T08:48:45Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Forecasting from the Product Owner's seat"
+   ],
+   [
+    118,
+    "Forecasting from the Product Owner's seat, continued"
+   ],
+   [
+    142,
+    "Forecasting from the Product Owner's seat, continued"
+   ],
+   [
+    179,
+    "Forecasting from the Product Owner's seat, continued"
+   ],
+   [
+    190,
+    "Forecasting from the Product Owner's seat, continued"
+   ],
+   [
+    246,
+    "Roadmaps"
+   ],
+   [
+    282,
+    "Roadmaps, continued"
+   ],
+   [
+    322,
+    "Roadmaps, continued"
+   ],
+   [
+    368,
+    "Release planning"
+   ],
+   [
+    398,
+    "Release planning, continued"
+   ],
+   [
+    433,
+    "Release planning, continued"
+   ],
+   [
+    463,
+    "Release planning, continued"
+   ],
+   [
+    492,
+    "Release planning, continued"
+   ]
+  ]
+ },
+ "8KcCmJMTdOI": {
+  "course": "pspo",
+  "key": "07-Forecasting-Roadmaps-and-Release-Planning-part-2",
+  "title": "PSPO I Exam Prep Module 7 Part 2 of 2: Release Planning and Pressure on Dates | PSPO I",
+  "seconds": 532,
+  "published": "2027-01-01T08:49:00Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Handling pressure on dates"
+   ],
+   [
+    40,
+    "Handling pressure on dates, continued"
+   ],
+   [
+    62,
+    "Handling pressure on dates, continued"
+   ],
+   [
+    100,
+    "Handling pressure on dates, continued"
+   ]
+  ]
+ },
+ "0KF8bzDKgcY": {
+  "course": "pspo",
+  "key": "08-Ordering-the-Product-Backlog-and-Writing-Items-part-1",
+  "title": "PSPO I Exam Prep Module 8 Part 1 of 2: The Product Backlog and Ordering It | PSPO I",
+  "seconds": 505,
+  "published": "2027-01-01T08:49:26Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "The Product Backlog and the Product Owner's duties"
+   ],
+   [
+    104,
+    "The Product Backlog and the Product Owner's duties, continued"
+   ],
+   [
+    124,
+    "The Product Backlog and the Product Owner's duties, continued"
+   ],
+   [
+    168,
+    "The Product Backlog and the Product Owner's duties, continued"
+   ],
+   [
+    180,
+    "The Product Backlog and the Product Owner's duties, continued"
+   ],
+   [
+    223,
+    "Ordering the Product Backlog"
+   ],
+   [
+    261,
+    "Ordering the Product Backlog, continued"
+   ],
+   [
+    298,
+    "Ordering the Product Backlog, continued"
+   ],
+   [
+    344,
+    "Ordering the Product Backlog, continued"
+   ],
+   [
+    396,
+    "Writing Product Backlog items"
+   ],
+   [
+    438,
+    "Writing Product Backlog items, continued"
+   ],
+   [
+    473,
+    "Writing Product Backlog items, continued"
+   ]
+  ]
+ },
+ "4kDvmF_OdoM": {
+  "course": "pspo",
+  "key": "08-Ordering-the-Product-Backlog-and-Writing-Items-part-2",
+  "title": "PSPO I Exam Prep Module 8 Part 2 of 2: Writing Items and Product Backlog Traps | PSPO I",
+  "seconds": 557,
+  "published": "2027-01-01T08:49:43Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Writing Product Backlog items, continued"
+   ],
+   [
+    42,
+    "Product Backlog traps"
+   ],
+   [
+    75,
+    "Product Backlog traps, continued"
+   ],
+   [
+    102,
+    "Product Backlog traps, continued"
+   ],
+   [
+    131,
+    "Product Backlog traps, continued"
+   ]
+  ]
+ },
+ "uAbYwoCrMJc": {
+  "course": "pspo",
+  "key": "09-Product-Backlog-Refinement-part-1",
+  "title": "PSPO I Exam Prep Module 9 Part 1 of 2: What Refinement Is | PSPO I",
+  "seconds": 501,
+  "published": "2027-01-01T08:50:03Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "What refinement is"
+   ],
+   [
+    86,
+    "What refinement is, continued"
+   ],
+   [
+    110,
+    "What refinement is, continued"
+   ],
+   [
+    120,
+    "What refinement is, continued"
+   ],
+   [
+    139,
+    "What refinement is, continued"
+   ],
+   [
+    183,
+    "What refinement is, continued"
+   ],
+   [
+    199,
+    "Who does what"
+   ],
+   [
+    244,
+    "Who does what, continued"
+   ],
+   [
+    273,
+    "Who does what, continued"
+   ],
+   [
+    316,
+    "Who does what, continued"
+   ],
+   [
+    341,
+    "Ready for selection"
+   ],
+   [
+    381,
+    "Ready for selection, continued"
+   ],
+   [
+    398,
+    "Ready for selection, continued"
+   ],
+   [
+    431,
+    "Ready for selection, continued"
+   ],
+   [
+    468,
+    "Refinement in practice"
+   ]
+  ]
+ },
+ "ePwFlCuDXg0": {
+  "course": "pspo",
+  "key": "09-Product-Backlog-Refinement-part-2",
+  "title": "PSPO I Exam Prep Module 9 Part 2 of 2: Refinement in Practice | PSPO I",
+  "seconds": 536,
+  "published": "2027-01-01T08:50:22Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Refinement in practice, continued"
+   ],
+   [
+    42,
+    "Refinement in practice, continued"
+   ],
+   [
+    80,
+    "What the Product Owner should do"
+   ]
+  ]
+ },
+ "8fuDkPyifOs": {
+  "course": "pspo",
+  "key": "10-Product-Discovery-and-Experimentation-part-1",
+  "title": "PSPO I Exam Prep Module 10 Part 1 of 2: Why Discovery Matters | PSPO I",
+  "seconds": 490,
+  "published": "2027-01-01T08:50:35Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Why discovery matters"
+   ],
+   [
+    88,
+    "Why discovery matters, continued"
+   ],
+   [
+    118,
+    "Why discovery matters, continued"
+   ],
+   [
+    130,
+    "Why discovery matters, continued"
+   ],
+   [
+    173,
+    "Why discovery matters, continued"
+   ],
+   [
+    205,
+    "Assumptions and hypotheses"
+   ],
+   [
+    248,
+    "Assumptions and hypotheses, continued"
+   ],
+   [
+    288,
+    "Assumptions and hypotheses, continued"
+   ],
+   [
+    304,
+    "Experiments and how they connect to Scrum"
+   ],
+   [
+    319,
+    "Experiments and how they connect to Scrum, continued"
+   ],
+   [
+    359,
+    "Experiments and how they connect to Scrum, continued"
+   ],
+   [
+    390,
+    "Experiments and how they connect to Scrum, continued"
+   ],
+   [
+    421,
+    "Experiments and how they connect to Scrum, continued"
+   ],
+   [
+    456,
+    "Learning from results"
+   ]
+  ]
+ },
+ "ndJaCrp8evw": {
+  "course": "pspo",
+  "key": "10-Product-Discovery-and-Experimentation-part-2",
+  "title": "PSPO I Exam Prep Module 10 Part 2 of 2: Experiments and Learning from Results | PSPO I",
+  "seconds": 542,
+  "published": "2027-01-01T08:51:03Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Learning from results, continued"
+   ],
+   [
+    44,
+    "Learning from results, continued"
+   ],
+   [
+    72,
+    "Learning from results, continued"
+   ],
+   [
+    112,
+    "Learning from results, continued"
+   ]
+  ]
+ },
+ "EP8finMJNbI": {
+  "course": "pspo",
+  "key": "11-Product-Value-and-Evidence-Based-Management-part-1",
+  "title": "PSPO I Exam Prep Module 11 Part 1 of 2: What Value Means for a Product Owner | PSPO I",
+  "seconds": 576,
+  "published": "2027-01-01T08:51:26Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "What value means for a Product Owner"
+   ],
+   [
+    112,
+    "What value means for a Product Owner, continued"
+   ],
+   [
+    138,
+    "What value means for a Product Owner, continued"
+   ],
+   [
+    152,
+    "What value means for a Product Owner, continued"
+   ],
+   [
+    216,
+    "Current Value and Unrealized Value"
+   ],
+   [
+    263,
+    "Current Value and Unrealized Value, continued"
+   ],
+   [
+    307,
+    "Current Value and Unrealized Value, continued"
+   ],
+   [
+    376,
+    "Time-to-Market and Ability to Innovate"
+   ],
+   [
+    425,
+    "Time-to-Market and Ability to Innovate, continued"
+   ],
+   [
+    474,
+    "Time-to-Market and Ability to Innovate, continued"
+   ],
+   [
+    496,
+    "Time-to-Market and Ability to Innovate, continued"
+   ],
+   [
+    550,
+    "Using the Key Value Areas"
+   ]
+  ]
+ },
+ "exz2axtKbxE": {
+  "course": "pspo",
+  "key": "11-Product-Value-and-Evidence-Based-Management-part-2",
+  "title": "PSPO I Exam Prep Module 11 Part 2 of 2: Using the Key Value Areas | PSPO I",
+  "seconds": 555,
+  "published": "2027-01-01T08:51:47Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Using the Key Value Areas, continued"
+   ],
+   [
+    38,
+    "Using the Key Value Areas, continued"
+   ],
+   [
+    74,
+    "Using the Key Value Areas, continued"
+   ],
+   [
+    111,
+    "Using the Key Value Areas, continued"
+   ],
+   [
+    131,
+    "Using the Key Value Areas, continued"
+   ]
+  ]
+ },
+ "y960F7j7Cxk": {
+  "course": "pspo",
+  "key": "12-EBM-Goals-Measures-and-the-Experiment-Loop-part-1",
+  "title": "PSPO I Exam Prep Module 12 Part 1 of 2: EBM Goals and Measures | PSPO I",
+  "seconds": 627,
+  "published": "2027-01-01T08:52:10Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Goals, evidence and where this fits"
+   ],
+   [
+    100,
+    "Goals, evidence and where this fits, continued"
+   ],
+   [
+    132,
+    "Goals, evidence and where this fits, continued"
+   ],
+   [
+    144,
+    "Goals, evidence and where this fits, continued"
+   ],
+   [
+    172,
+    "Goals, evidence and where this fits, continued"
+   ],
+   [
+    188,
+    "Goals, evidence and where this fits, continued"
+   ],
+   [
+    216,
+    "Goals, evidence and where this fits, continued"
+   ],
+   [
+    252,
+    "Measures: what to measure and what the guide says about them"
+   ],
+   [
+    302,
+    "Measures: what to measure and what the guide says about them, continued"
+   ],
+   [
+    332,
+    "Measures: what to measure and what the guide says about them, continued"
+   ],
+   [
+    402,
+    "Measures: what to measure and what the guide says about them, continued"
+   ],
+   [
+    453,
+    "The experiment loop"
+   ],
+   [
+    469,
+    "The experiment loop, continued"
+   ],
+   [
+    510,
+    "The experiment loop, continued"
+   ],
+   [
+    545,
+    "The experiment loop, continued"
+   ],
+   [
+    585,
+    "The experiment loop, continued"
+   ]
+  ]
+ },
+ "q0J5vG89KhM": {
+  "course": "pspo",
+  "key": "12-EBM-Goals-Measures-and-the-Experiment-Loop-part-2",
+  "title": "PSPO I Exam Prep Module 12 Part 2 of 2: The Experiment Loop in Scrum | PSPO I",
+  "seconds": 598,
+  "published": "2027-01-01T08:52:25Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "How the Product Owner uses goals, measures and experiments in Scrum"
+   ],
+   [
+    39,
+    "How the Product Owner uses goals, measures and experiments in Scrum, continued"
+   ],
+   [
+    62,
+    "How the Product Owner uses goals, measures and experiments in Scrum, continued"
+   ],
+   [
+    105,
+    "How the Product Owner uses goals, measures and experiments in Scrum, continued"
+   ],
+   [
+    159,
+    "How the Product Owner uses goals, measures and experiments in Scrum, continued"
+   ]
+  ]
+ },
+ "QB51Z_z8bnE": {
+  "course": "pspo",
+  "key": "13-Stakeholders-and-Customers-part-1",
+  "title": "PSPO I Exam Prep Module 13 Part 1 of 2: Stakeholders, Customers and Users | PSPO I",
+  "seconds": 624,
+  "published": "2027-01-01T08:52:55Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Who is who: stakeholders, customers and users"
+   ],
+   [
+    92,
+    "Who is who: stakeholders, customers and users, continued"
+   ],
+   [
+    129,
+    "Who is who: stakeholders, customers and users, continued"
+   ],
+   [
+    170,
+    "Who is who: stakeholders, customers and users, continued"
+   ],
+   [
+    190,
+    "Who is who: stakeholders, customers and users, continued"
+   ],
+   [
+    203,
+    "Who is who: stakeholders, customers and users, continued"
+   ],
+   [
+    245,
+    "What the Guide says about working with stakeholders"
+   ],
+   [
+    287,
+    "What the Guide says about working with stakeholders, continued"
+   ],
+   [
+    322,
+    "What the Guide says about working with stakeholders, continued"
+   ],
+   [
+    342,
+    "What the Guide says about working with stakeholders, continued"
+   ],
+   [
+    374,
+    "What the Guide says about working with stakeholders, continued"
+   ],
+   [
+    410,
+    "What the Guide says about working with stakeholders, continued"
+   ],
+   [
+    440,
+    "Techniques for engaging stakeholders and customers"
+   ],
+   [
+    488,
+    "Techniques for engaging stakeholders and customers, continued"
+   ],
+   [
+    520,
+    "Techniques for engaging stakeholders and customers, continued"
+   ],
+   [
+    557,
+    "Techniques for engaging stakeholders and customers, continued"
+   ],
+   [
+    580,
+    "Techniques for engaging stakeholders and customers, continued"
+   ]
+  ]
+ },
+ "s5UGdJ0EhL8": {
+  "course": "pspo",
+  "key": "13-Stakeholders-and-Customers-part-2",
+  "title": "PSPO I Exam Prep Module 13 Part 2 of 2: Conflicting Needs and Saying No | PSPO I",
+  "seconds": 584,
+  "published": "2027-01-01T08:53:14Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Conflicting needs, saying no and the traps"
+   ],
+   [
+    51,
+    "Conflicting needs, saying no and the traps, continued"
+   ],
+   [
+    87,
+    "Conflicting needs, saying no and the traps, continued"
+   ],
+   [
+    119,
+    "Conflicting needs, saying no and the traps, continued"
+   ],
+   [
+    152,
+    "Conflicting needs, saying no and the traps, continued"
+   ]
+  ]
+ },
+ "88PogazQhh8": {
+  "course": "pspo",
+  "key": "14-Sprint-Planning-Sprint-Goal-and-Sprint-Backlog-part-1",
+  "title": "PSPO I Exam Prep Module 14 Part 1 of 2: The Product Owner at Sprint Planning | PSPO I",
+  "seconds": 542,
+  "published": "2027-01-01T08:53:35Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "The Product Owner at Sprint Planning"
+   ],
+   [
+    107,
+    "The Product Owner at Sprint Planning, continued"
+   ],
+   [
+    118,
+    "The Product Owner at Sprint Planning, continued"
+   ],
+   [
+    165,
+    "The Product Owner at Sprint Planning, continued"
+   ],
+   [
+    186,
+    "The Product Owner at Sprint Planning, continued"
+   ],
+   [
+    223,
+    "The Sprint Goal from the Product Owner view"
+   ],
+   [
+    261,
+    "The Sprint Goal from the Product Owner view, continued"
+   ],
+   [
+    309,
+    "The Sprint Goal from the Product Owner view, continued"
+   ],
+   [
+    348,
+    "The Sprint Goal from the Product Owner view, continued"
+   ],
+   [
+    398,
+    "The Sprint Backlog: a plan by and for the Developers"
+   ],
+   [
+    434,
+    "The Sprint Backlog: a plan by and for the Developers, continued"
+   ],
+   [
+    464,
+    "The Sprint Backlog: a plan by and for the Developers, continued"
+   ],
+   [
+    506,
+    "The Sprint Backlog: a plan by and for the Developers, continued"
+   ]
+  ]
+ },
+ "SOHusa6GR94": {
+  "course": "pspo",
+  "key": "14-Sprint-Planning-Sprint-Goal-and-Sprint-Backlog-part-2",
+  "title": "PSPO I Exam Prep Module 14 Part 2 of 2: Selection, Forecasting and Changes in the Sprint | PSPO I",
+  "seconds": 575,
+  "published": "2027-01-01T08:53:44Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Selection, forecasting and changes during the Sprint"
+   ],
+   [
+    29,
+    "Selection, forecasting and changes during the Sprint, continued"
+   ],
+   [
+    80,
+    "Selection, forecasting and changes during the Sprint, continued"
+   ],
+   [
+    115,
+    "Selection, forecasting and changes during the Sprint, continued"
+   ],
+   [
+    151,
+    "Selection, forecasting and changes during the Sprint, continued"
+   ]
+  ]
+ },
+ "N0ISyYvuaLs": {
+  "course": "pspo",
+  "key": "15-The-Sprint-Sprint-Review-and-Retrospective-part-1",
+  "title": "PSPO I Exam Prep Module 15 Part 1 of 2: The Sprint, Cancellation and the Daily Scrum | PSPO I",
+  "seconds": 521,
+  "published": "2027-01-01T08:54:15Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "The Sprint from the Product Owner view"
+   ],
+   [
+    102,
+    "The Sprint from the Product Owner view, continued"
+   ],
+   [
+    114,
+    "The Sprint from the Product Owner view, continued"
+   ],
+   [
+    145,
+    "The Sprint from the Product Owner view, continued"
+   ],
+   [
+    191,
+    "Sprint cancellation and Sprint changes"
+   ],
+   [
+    214,
+    "Sprint cancellation and Sprint changes, continued"
+   ],
+   [
+    244,
+    "Sprint cancellation and Sprint changes, continued"
+   ],
+   [
+    279,
+    "Sprint cancellation and Sprint changes, continued"
+   ],
+   [
+    316,
+    "The Daily Scrum, as a Product Owner"
+   ],
+   [
+    353,
+    "The Daily Scrum, as a Product Owner, continued"
+   ],
+   [
+    399,
+    "The Sprint Review"
+   ],
+   [
+    425,
+    "The Sprint Review, continued"
+   ],
+   [
+    459,
+    "The Sprint Review, continued"
+   ],
+   [
+    491,
+    "The Sprint Review, continued"
+   ]
+  ]
+ },
+ "v9COsHynYyk": {
+  "course": "pspo",
+  "key": "15-The-Sprint-Sprint-Review-and-Retrospective-part-2",
+  "title": "PSPO I Exam Prep Module 15 Part 2 of 2: Sprint Review and Sprint Retrospective | PSPO I",
+  "seconds": 566,
+  "published": "2027-01-01T08:55:09Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "The Sprint Retrospective and the Product Owner"
+   ],
+   [
+    36,
+    "The Sprint Retrospective and the Product Owner, continued"
+   ],
+   [
+    64,
+    "The Sprint Retrospective and the Product Owner, continued"
+   ]
+  ]
+ },
+ "0wS-X9q07n4": {
+  "course": "pspo",
+  "key": "16-Self-Managing-Teams-and-One-Product-Many-Teams-part-1",
+  "title": "PSPO I Exam Prep Module 16 Part 1 of 2: Self-Managing Teams | PSPO I",
+  "seconds": 566,
+  "published": "2027-01-01T08:55:04Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "What a self-managing team is"
+   ],
+   [
+    98,
+    "What a self-managing team is, continued"
+   ],
+   [
+    109,
+    "What a self-managing team is, continued"
+   ],
+   [
+    151,
+    "What a self-managing team is, continued"
+   ],
+   [
+    193,
+    "The Product Owner and the Developers"
+   ],
+   [
+    219,
+    "The Product Owner and the Developers, continued"
+   ],
+   [
+    277,
+    "The Product Owner and the Developers, continued"
+   ],
+   [
+    317,
+    "The Product Owner and the Developers, continued"
+   ],
+   [
+    344,
+    "The Product Owner and the Developers, continued"
+   ],
+   [
+    380,
+    "One product, one Product Owner, one Product Backlog"
+   ],
+   [
+    408,
+    "One product, one Product Owner, one Product Backlog, continued"
+   ],
+   [
+    460,
+    "One product, one Product Owner, one Product Backlog, continued"
+   ],
+   [
+    485,
+    "One product, one Product Owner, one Product Backlog, continued"
+   ],
+   [
+    522,
+    "Done, quality and integration across teams"
+   ]
+  ]
+ },
+ "u1NAogXDO8o": {
+  "course": "pspo",
+  "key": "16-Self-Managing-Teams-and-One-Product-Many-Teams-part-2",
+  "title": "PSPO I Exam Prep Module 16 Part 2 of 2: One Product with Many Teams | PSPO I",
+  "seconds": 521,
+  "published": "2027-01-01T08:55:16Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    354,
+    "Recall check"
+   ],
+   [
+    456,
+    "Module recap"
+   ]
+  ]
+ },
+ "zY8DSvfdPnY": {
+  "course": "pspo",
+  "key": "17-Increment-Definition-of-Done-and-Technical-Debt-part-1",
+  "title": "PSPO I Exam Prep Module 17 Part 1 of 2: The Increment and the Definition of Done | PSPO I",
+  "seconds": 505,
+  "published": "2027-01-01T08:55:35Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "The Increment"
+   ],
+   [
+    108,
+    "The Increment, continued"
+   ],
+   [
+    129,
+    "The Increment, continued"
+   ],
+   [
+    139,
+    "The Increment, continued"
+   ],
+   [
+    170,
+    "The Increment, continued"
+   ],
+   [
+    210,
+    "The Definition of Done"
+   ],
+   [
+    236,
+    "The Definition of Done, continued"
+   ],
+   [
+    273,
+    "The Definition of Done, continued"
+   ],
+   [
+    310,
+    "The Definition of Done, continued"
+   ],
+   [
+    351,
+    "The Definition of Done, continued"
+   ],
+   [
+    386,
+    "Quality, scope and trade-offs"
+   ],
+   [
+    407,
+    "Quality, scope and trade-offs, continued"
+   ],
+   [
+    445,
+    "Quality, scope and trade-offs, continued"
+   ],
+   [
+    477,
+    "Technical debt and the Product Owner"
+   ]
+  ]
+ },
+ "_DRo7mL4A1s": {
+  "course": "pspo",
+  "key": "17-Increment-Definition-of-Done-and-Technical-Debt-part-2",
+  "title": "PSPO I Exam Prep Module 17 Part 2 of 2: Quality and Technical Debt | PSPO I",
+  "seconds": 540,
+  "published": "2027-01-01T08:55:54Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Technical debt and the Product Owner, continued"
+   ],
+   [
+    22,
+    "Technical debt and the Product Owner, continued"
+   ],
+   [
+    68,
+    "Technical debt and the Product Owner, continued"
+   ],
+   [
+    94,
+    "Technical debt and the Product Owner, continued"
+   ]
+  ]
+ },
+ "EAaxkv41dII": {
+  "course": "pspo",
+  "key": "18-Review-and-Practice-Framework-and-Accountabilities-part-1",
+  "title": "PSPO I Exam Prep Module 18 Part 1 of 2: The Framework in One Checklist | PSPO I",
+  "seconds": 608,
+  "published": "2027-01-01T08:56:18Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "The framework in one checklist"
+   ],
+   [
+    113,
+    "The framework in one checklist, continued"
+   ],
+   [
+    125,
+    "The framework in one checklist, continued"
+   ],
+   [
+    189,
+    "Timeboxes and what the Product Owner does in each event"
+   ],
+   [
+    239,
+    "Timeboxes and what the Product Owner does in each event, continued"
+   ],
+   [
+    281,
+    "Timeboxes and what the Product Owner does in each event, continued"
+   ],
+   [
+    313,
+    "Timeboxes and what the Product Owner does in each event, continued"
+   ],
+   [
+    330,
+    "Timeboxes and what the Product Owner does in each event, continued"
+   ],
+   [
+    380,
+    "Product Owner authority, delegation and many teams"
+   ],
+   [
+    417,
+    "Product Owner authority, delegation and many teams, continued"
+   ],
+   [
+    468,
+    "Product Owner authority, delegation and many teams, continued"
+   ],
+   [
+    509,
+    "Pairs and traps for the framework"
+   ],
+   [
+    550,
+    "Pairs and traps for the framework, continued"
+   ],
+   [
+    566,
+    "Pairs and traps for the framework, continued"
+   ]
+  ]
+ },
+ "Ii3tSSAI7tg": {
+  "course": "pspo",
+  "key": "18-Review-and-Practice-Framework-and-Accountabilities-part-2",
+  "title": "PSPO I Exam Prep Module 18 Part 2 of 2: Pairs and Traps for the Framework | PSPO I",
+  "seconds": 559,
+  "published": "2027-01-01T08:56:36Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    391,
+    "Recall check"
+   ],
+   [
+    486,
+    "Module recap"
+   ]
+  ]
+ },
+ "HNdTmhBE1qw": {
+  "course": "pspo",
+  "key": "19-Review-and-Practice-Product-Management-and-Traps-part-1",
+  "title": "PSPO I Exam Prep Module 19 Part 1 of 2: From Vision to the Product Backlog | PSPO I",
+  "seconds": 597,
+  "published": "2027-01-01T08:56:58Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "From vision to the Product Backlog"
+   ],
+   [
+    96,
+    "From vision to the Product Backlog, continued"
+   ],
+   [
+    108,
+    "From vision to the Product Backlog, continued"
+   ],
+   [
+    138,
+    "From vision to the Product Backlog, continued"
+   ],
+   [
+    166,
+    "From vision to the Product Backlog, continued"
+   ],
+   [
+    199,
+    "From vision to the Product Backlog, continued"
+   ],
+   [
+    237,
+    "The Product Backlog, refinement and discovery"
+   ],
+   [
+    257,
+    "The Product Backlog, refinement and discovery, continued"
+   ],
+   [
+    298,
+    "The Product Backlog, refinement and discovery, continued"
+   ],
+   [
+    325,
+    "The Product Backlog, refinement and discovery, continued"
+   ],
+   [
+    359,
+    "Value, Evidence-Based Management and stakeholders"
+   ],
+   [
+    378,
+    "Value, Evidence-Based Management and stakeholders, continued"
+   ],
+   [
+    450,
+    "Value, Evidence-Based Management and stakeholders, continued"
+   ],
+   [
+    498,
+    "Stances, anti-patterns and the final traps"
+   ],
+   [
+    528,
+    "Stances, anti-patterns and the final traps, continued"
+   ],
+   [
+    555,
+    "Stances, anti-patterns and the final traps, continued"
+   ]
+  ]
+ },
+ "6bj5v4Y7i_I": {
+  "course": "pspo",
+  "key": "19-Review-and-Practice-Product-Management-and-Traps-part-2",
+  "title": "PSPO I Exam Prep Module 19 Part 2 of 2: Stances, Anti-Patterns and the Final Traps | PSPO I",
+  "seconds": 589,
+  "published": "2027-01-01T08:57:17Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    412,
+    "Recall check"
+   ],
+   [
+    514,
+    "Module recap"
+   ]
+  ]
+ },
+ "3cs9ogACSoA": {
+  "course": "cism",
+  "key": "00-Exam-Orientation-and-Security-Manager-Mindset-part-1",
+  "title": "CISM Exam Prep Introduction: The Exam, Its Format and the Four Domains | CISM",
+  "seconds": 554,
+  "published": "2027-01-01T08:58:19Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "What the Exam Tests"
+   ],
+   [
+    93,
+    "What the Exam Tests, continued"
+   ],
+   [
+    105,
+    "What the Exam Tests, continued"
+   ],
+   [
+    146,
+    "Exam Format"
+   ],
+   [
+    194,
+    "Exam Format, continued"
+   ],
+   [
+    223,
+    "The Four Domains and Their Weights"
+   ],
+   [
+    289,
+    "The Four Domains and Their Weights, continued"
+   ],
+   [
+    318,
+    "How to Think Like an Information Security Manager"
+   ],
+   [
+    364,
+    "How to Think Like an Information Security Manager, continued"
+   ],
+   [
+    414,
+    "Answering Technique"
+   ],
+   [
+    467,
+    "Reading the key words"
+   ],
+   [
+    520,
+    "Reading the key words, continued"
+   ]
+  ]
+ },
+ "vpbLBJ9rEl0": {
+  "course": "cism",
+  "key": "00-Exam-Orientation-and-Security-Manager-Mindset-part-2",
+  "title": "CISM Exam Prep Introduction: Answering Technique and Using the Weights | CISM",
+  "seconds": 482,
+  "published": "2027-01-01T08:58:25Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    311,
+    "Recall check"
+   ],
+   [
+    416,
+    "Module recap"
+   ]
+  ]
+ },
+ "N1RDSx_wSxA": {
+  "course": "cism",
+  "key": "01-Culture-Legal-Requirements-and-Security-Roles-part-1",
+  "title": "CISM Exam Prep Module 1 Part 1 of 2: Culture, Legal Requirements and Structures | CISM",
+  "seconds": 562,
+  "published": "2027-01-01T08:58:56Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Organizational Purpose and Culture"
+   ],
+   [
+    98,
+    "Organizational Purpose and Culture, continued"
+   ],
+   [
+    111,
+    "Organizational Purpose and Culture, continued"
+   ],
+   [
+    157,
+    "Organizational Purpose and Culture, continued"
+   ],
+   [
+    226,
+    "Legal, Regulatory and Contractual Requirements"
+   ],
+   [
+    274,
+    "Legal, Regulatory and Contractual Requirements, continued"
+   ],
+   [
+    321,
+    "Legal, Regulatory and Contractual Requirements, continued"
+   ],
+   [
+    346,
+    "Legal, Regulatory and Contractual Requirements, continued"
+   ],
+   [
+    388,
+    "Organizational Structures, Roles and Responsibilities"
+   ],
+   [
+    432,
+    "Organizational Structures, Roles and Responsibilities, continued"
+   ],
+   [
+    459,
+    "Organizational Structures, Roles and Responsibilities, continued"
+   ],
+   [
+    507,
+    "Organizational Structures, Roles and Responsibilities, continued"
+   ]
+  ]
+ },
+ "E14fA6ze0N4": {
+  "course": "cism",
+  "key": "01-Culture-Legal-Requirements-and-Security-Roles-part-2",
+  "title": "CISM Exam Prep Module 1 Part 2 of 2: Defining and Monitoring Responsibility | CISM",
+  "seconds": 504,
+  "published": "2027-01-01T08:59:07Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Defining, Communicating and Monitoring Responsibility"
+   ],
+   [
+    51,
+    "Defining, Communicating and Monitoring Responsibility, continued"
+   ],
+   [
+    70,
+    "Defining, Communicating and Monitoring Responsibility, continued"
+   ]
+  ]
+ },
+ "Bsjg4b4wNJs": {
+  "course": "cism",
+  "key": "02-Security-Strategy-and-Governance-Frameworks-part-1",
+  "title": "CISM Exam Prep Module 2 Part 1 of 2: Strategy and Governance Frameworks | CISM",
+  "seconds": 553,
+  "published": "2027-01-01T08:59:39Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Developing the Information Security Strategy"
+   ],
+   [
+    92,
+    "Developing the Information Security Strategy, continued"
+   ],
+   [
+    105,
+    "Developing the Information Security Strategy, continued"
+   ],
+   [
+    145,
+    "Developing the Information Security Strategy, continued"
+   ],
+   [
+    190,
+    "Developing the Information Security Strategy, continued"
+   ],
+   [
+    218,
+    "Developing the Information Security Strategy, continued"
+   ],
+   [
+    271,
+    "Governance Frameworks and Standards"
+   ],
+   [
+    325,
+    "Governance Frameworks and Standards, continued"
+   ],
+   [
+    381,
+    "Governance Frameworks and Standards, continued"
+   ],
+   [
+    394,
+    "Governance Frameworks and Standards, continued"
+   ],
+   [
+    438,
+    "Governance Frameworks and Standards, continued"
+   ],
+   [
+    497,
+    "Integrating Security into Enterprise Governance"
+   ]
+  ]
+ },
+ "W4pSme4L0Ko": {
+  "course": "cism",
+  "key": "02-Security-Strategy-and-Governance-Frameworks-part-2",
+  "title": "CISM Exam Prep Module 2 Part 2 of 2: Enterprise Governance and Policy Direction | CISM",
+  "seconds": 557,
+  "published": "2027-01-01T08:59:51Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Integrating Security into Enterprise Governance, continued"
+   ],
+   [
+    56,
+    "Policy Direction"
+   ],
+   [
+    102,
+    "Policy Direction, continued"
+   ]
+  ]
+ },
+ "WMijC9EI4_A": {
+  "course": "cism",
+  "key": "03-Enterprise-Architecture-Planning-and-Business-Cases-part-1",
+  "title": "CISM Exam Prep Module 3 Part 1 of 2: Architecture, Planning and Business Cases | CISM",
+  "seconds": 532,
+  "published": "2027-01-01T09:00:17Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Enterprise Architecture and Where Security Fits"
+   ],
+   [
+    89,
+    "Enterprise Architecture and Where Security Fits, continued"
+   ],
+   [
+    101,
+    "Enterprise Architecture and Where Security Fits, continued"
+   ],
+   [
+    128,
+    "Enterprise Architecture and Where Security Fits, continued"
+   ],
+   [
+    176,
+    "Enterprise Architecture and Where Security Fits, continued"
+   ],
+   [
+    229,
+    "Strategic Planning"
+   ],
+   [
+    291,
+    "Strategic Planning, continued"
+   ],
+   [
+    356,
+    "Budgets and Business Cases"
+   ],
+   [
+    402,
+    "Budgets and Business Cases, continued"
+   ],
+   [
+    429,
+    "Budgets and Business Cases, continued"
+   ],
+   [
+    482,
+    "Senior Leadership and Stakeholder Commitment"
+   ]
+  ]
+ },
+ "Wfxis8D9SV4": {
+  "course": "cism",
+  "key": "03-Enterprise-Architecture-Planning-and-Business-Cases-part-2",
+  "title": "CISM Exam Prep Module 3 Part 2 of 2: Leadership Commitment and Practice | CISM",
+  "seconds": 476,
+  "published": "2027-01-01T09:00:34Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    294,
+    "Recall check"
+   ],
+   [
+    403,
+    "Module recap"
+   ]
+  ]
+ },
+ "vFJrpTh-m7o": {
+  "course": "cism",
+  "key": "04-Emerging-Threats-Vulnerabilities-and-Deficiencies-part-1",
+  "title": "CISM Exam Prep Module 4 Part 1 of 2: Threats, Vulnerabilities and Deficiencies | CISM",
+  "seconds": 561,
+  "published": "2027-01-01T09:01:39Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "The Threat Landscape"
+   ],
+   [
+    91,
+    "The Threat Landscape, continued"
+   ],
+   [
+    103,
+    "The Threat Landscape, continued"
+   ],
+   [
+    136,
+    "The Threat Landscape, continued"
+   ],
+   [
+    188,
+    "The Threat Landscape, continued"
+   ],
+   [
+    219,
+    "Threat Management"
+   ],
+   [
+    270,
+    "Threat Management, continued"
+   ],
+   [
+    330,
+    "Vulnerability Management"
+   ],
+   [
+    378,
+    "Vulnerability Management, continued"
+   ],
+   [
+    420,
+    "Vulnerability Management, continued"
+   ],
+   [
+    456,
+    "Control Deficiency Analysis"
+   ],
+   [
+    498,
+    "Control Deficiency Analysis, continued"
+   ],
+   [
+    535,
+    "Control Deficiency Analysis, continued"
+   ]
+  ]
+ },
+ "7cyK7jqzAHQ": {
+  "course": "cism",
+  "key": "04-Emerging-Threats-Vulnerabilities-and-Deficiencies-part-2",
+  "title": "CISM Exam Prep Module 4 Part 2 of 2: Emerging Technology and Practice | CISM",
+  "seconds": 510,
+  "published": "2027-01-01T09:01:39Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    329,
+    "Recall check"
+   ],
+   [
+    439,
+    "Module recap"
+   ]
+  ]
+ },
+ "GKGGP2uWmTU": {
+  "course": "cism",
+  "key": "05-Risk-Assessment-Analysis-and-Life-Cycle-part-1",
+  "title": "CISM Exam Prep Module 5 Part 1 of 2: The Risk Life Cycle and Risk Assessment | CISM",
+  "seconds": 530,
+  "published": "2027-01-01T09:02:22Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "The Risk Management Life Cycle"
+   ],
+   [
+    84,
+    "The Risk Management Life Cycle, continued"
+   ],
+   [
+    96,
+    "The Risk Management Life Cycle, continued"
+   ],
+   [
+    150,
+    "The Risk Management Life Cycle, continued"
+   ],
+   [
+    209,
+    "Risk Assessment and Analysis"
+   ],
+   [
+    236,
+    "Risk Assessment and Analysis, continued"
+   ],
+   [
+    295,
+    "Risk Assessment and Analysis, continued"
+   ],
+   [
+    343,
+    "Risk Assessment and Analysis, continued"
+   ],
+   [
+    399,
+    "Integrating Risk Management into Business and IT Processes"
+   ],
+   [
+    446,
+    "Integrating Risk Management into Business and IT Processes, continued"
+   ],
+   [
+    498,
+    "Integrating Risk Management into Business and IT Processes, continued"
+   ]
+  ]
+ },
+ "SIdNAOR4urg": {
+  "course": "cism",
+  "key": "05-Risk-Assessment-Analysis-and-Life-Cycle-part-2",
+  "title": "CISM Exam Prep Module 5 Part 2 of 2: Choosing the Right Analysis | CISM",
+  "seconds": 526,
+  "published": "2027-01-01T09:02:53Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    348,
+    "Recall check"
+   ],
+   [
+    452,
+    "Module recap"
+   ]
+  ]
+ },
+ "ATBbnMMpLL0": {
+  "course": "cism",
+  "key": "06-Risk-Treatment-Ownership-and-Exceptions-part-1",
+  "title": "CISM Exam Prep Module 6 Part 1 of 2: Risk Treatment, Ownership and Controls | CISM",
+  "seconds": 532,
+  "published": "2027-01-01T09:34:19Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Risk Treatment Options and Risk Appetite"
+   ],
+   [
+    91,
+    "Risk Treatment Options and Risk Appetite, continued"
+   ],
+   [
+    102,
+    "Risk Treatment Options and Risk Appetite, continued"
+   ],
+   [
+    128,
+    "Risk Treatment Options and Risk Appetite, continued"
+   ],
+   [
+    168,
+    "Risk Treatment Options and Risk Appetite, continued"
+   ],
+   [
+    182,
+    "Risk Treatment Options and Risk Appetite, continued"
+   ],
+   [
+    224,
+    "Risk Treatment Options and Risk Appetite, continued"
+   ],
+   [
+    270,
+    "Risk and Control Ownership"
+   ],
+   [
+    319,
+    "Risk and Control Ownership, continued"
+   ],
+   [
+    358,
+    "Risk and Control Ownership, continued"
+   ],
+   [
+    384,
+    "Control Appropriateness and Effectiveness"
+   ],
+   [
+    428,
+    "Control Appropriateness and Effectiveness, continued"
+   ],
+   [
+    479,
+    "Monitoring, Reassessment and Reporting"
+   ]
+  ]
+ },
+ "9RcUBo5b_S8": {
+  "course": "cism",
+  "key": "06-Risk-Treatment-Ownership-and-Exceptions-part-2",
+  "title": "CISM Exam Prep Module 6 Part 2 of 2: Monitoring Risk and Exceptions | CISM",
+  "seconds": 583,
+  "published": "2027-01-01T09:34:46Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Monitoring, Reassessment and Reporting, continued"
+   ],
+   [
+    57,
+    "The Exception Process"
+   ],
+   [
+    99,
+    "The Exception Process, continued"
+   ]
+  ]
+ },
+ "Oz6t92XKpjs": {
+  "course": "cism",
+  "key": "07-Program-Resources-Frameworks-and-Alignment-part-1",
+  "title": "CISM Exam Prep Module 7 Part 1 of 2: Program Resources and Frameworks | CISM",
+  "seconds": 590,
+  "published": "2027-01-01T09:35:30Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "From Strategy to Program"
+   ],
+   [
+    95,
+    "From Strategy to Program, continued"
+   ],
+   [
+    106,
+    "From Strategy to Program, continued"
+   ],
+   [
+    163,
+    "From Strategy to Program, continued"
+   ],
+   [
+    203,
+    "Program Resources"
+   ],
+   [
+    264,
+    "Program Resources, continued"
+   ],
+   [
+    309,
+    "Program Resources, continued"
+   ],
+   [
+    360,
+    "Industry Standards and Frameworks"
+   ],
+   [
+    381,
+    "Industry Standards and Frameworks, continued"
+   ],
+   [
+    417,
+    "Industry Standards and Frameworks, continued"
+   ],
+   [
+    453,
+    "Industry Standards and Frameworks, continued"
+   ],
+   [
+    496,
+    "Industry Standards and Frameworks, continued"
+   ],
+   [
+    536,
+    "Alignment with Other Business Functions"
+   ]
+  ]
+ },
+ "Vbpe7cnzw4E": {
+  "course": "cism",
+  "key": "07-Program-Resources-Frameworks-and-Alignment-part-2",
+  "title": "CISM Exam Prep Module 7 Part 2 of 2: Business Alignment and Practice | CISM",
+  "seconds": 533,
+  "published": "2027-01-01T09:35:45Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Alignment with Other Business Functions, continued"
+   ],
+   [
+    23,
+    "Alignment with Other Business Functions, continued"
+   ],
+   [
+    77,
+    "Keeping the Program Aligned"
+   ]
+  ]
+ },
+ "Tcdh3VL2pZ8": {
+  "course": "cism",
+  "key": "08-Information-Security-Architecture-part-1",
+  "title": "CISM Exam Prep Module 8 Part 1 of 2: Security Architecture and Frameworks | CISM",
+  "seconds": 544,
+  "published": "2027-01-01T09:36:27Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "What Security Architecture Is"
+   ],
+   [
+    90,
+    "What Security Architecture Is, continued"
+   ],
+   [
+    103,
+    "What Security Architecture Is, continued"
+   ],
+   [
+    151,
+    "What Security Architecture Is, continued"
+   ],
+   [
+    203,
+    "Architecture Frameworks"
+   ],
+   [
+    243,
+    "Architecture Frameworks, continued"
+   ],
+   [
+    259,
+    "Architecture Frameworks, continued"
+   ],
+   [
+    308,
+    "Architecture Frameworks, continued"
+   ],
+   [
+    332,
+    "Design Principles and Architecture Components"
+   ],
+   [
+    376,
+    "Design Principles and Architecture Components, continued"
+   ],
+   [
+    409,
+    "Design Principles and Architecture Components, continued"
+   ],
+   [
+    461,
+    "Design Principles and Architecture Components, continued"
+   ],
+   [
+    495,
+    "Aligning and Updating Architecture"
+   ]
+  ]
+ },
+ "jzeBxOTCtU0": {
+  "course": "cism",
+  "key": "08-Information-Security-Architecture-part-2",
+  "title": "CISM Exam Prep Module 8 Part 2 of 2: Aligning and Updating Architecture | CISM",
+  "seconds": 517,
+  "published": "2027-01-01T09:36:43Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": [
+   [
+    0,
+    "Practice questions"
+   ],
+   [
+    339,
+    "Recall check"
+   ],
+   [
+    444,
+    "Module recap"
+   ]
+  ]
+ },
  "AFZb5N3_s_I": {
   "course": "az104",
   "key": "00-Exam-Orientation-and-How-to-Study-part-1",
@@ -51280,6 +56892,16 @@
   "title": "TOGAF 10 Associate Masterclass #00 — Course Introduction",
   "seconds": 1206,
   "published": "2026-06-24T18:47:44Z",
+  "privacy": "public",
+  "embeddable": true,
+  "chapters": []
+ },
+ "IPOGQh-gsyI": {
+  "course": "togaf",
+  "key": "01-Introduction-to-EA-and-TOGAF",
+  "title": "TOGAF 10 Associate Masterclass #01 — Introduction to EA & TOGAF",
+  "seconds": 1586,
+  "published": "2026-06-24T18:48:07Z",
   "privacy": "public",
   "embeddable": true,
   "chapters": []
